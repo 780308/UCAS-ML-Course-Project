@@ -1,5 +1,7 @@
 # UCAS Machine Learning Course Project
 
+> **Research branch** · [English guide and reproduction steps](research/README.md) · [RTX 4090 pilot report](research/records/20261212-venice-01.md) · [Stage measurements](research/records/20261212-venice-01-stages.csv)
+
 国科大机器学习课程大作业 · 视频空间理解与多模态模型微调
 
 本项目旨在探索**训练数据的构建与选择如何影响多模态大模型的空间理解能力**。在统一的训练预算和评测协议下，同学们可以自行收集视频、构建空间问答数据、设计数据筛选策略，并通过模型微调与实验分析，研究不同训练数据带来的性能差异。

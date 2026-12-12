@@ -1,0 +1,10 @@
+# Project defaults for the trusted UCAS course repository.
+model = "gpt-6.3-astra"
+model_reasoning_effort = "xhigh"
+
+# Codex discovers the four roles in .codex/agents/ by name.
+# This limit excludes the primary thread. GPU allocations are separate.
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+max_depth = 1

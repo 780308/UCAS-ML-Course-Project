@@ -1,0 +1,31 @@
+# Project status
+
+Updated 2026-12-12, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
+
+## Course and baseline
+
+- **Goal** — Study annotation quality, construction and selection of spatial Video-QA training data under matched fine-tuning and evaluation conditions. Use the course pedestrian-view task. The student reports Zhang Tong's UCAS Machine Learning grading weights as 10% proposal, 20% report, 30% presentation and 40% final examination.
+- **Latest checked and used teacher revision** — [mingrui-wu/main at ec26c02](https://github.com/mingrui-wu/UCAS-ML-Course-Project/commit/ec26c02abfe30bec18208610210369c81e43fae5), full SHA `ec26c02abfe30bec18208610210369c81e43fae5`. Verified on 2026-12-12 against public HEAD. Local `main`, personal `origin/main` at `780308/UCAS-ML-Course-Project` and the reported PC revision matched at inspection. No separate teacher clone or remote is needed.
+- **Published** — [Release checklist](readme.md) lines 9–21 and 52–77, [annotation](spatial_pipeline/README.md), [QA and export](spatial_pipeline/docs/spatial-qa.md) and [Gemini demo](gemini_demo/README.md). The newer repository supplies code that the early tutorial still marks as forthcoming.
+- **Pending** — Source video package, validation data, test arrangements, final checkpoint specification, training configuration, budget, step count and definitive evaluation protocol. Recheck before committing to formal experiments.
+- **Tutorial** — [PDF](ML_Course_Project_Tutorial.pdf) p. 1 specifies RGB video plus text and numerical or single-choice answers, planned public validation with answers and private testing by submitting weights. Page 2 shows time and text references without boxes, allows source, question, annotation and cleaning improvements, and specifies a common Qwen2.5-VL family, major settings and step budget. Page 3 covers the alternate topic route with prior TA consultation and the report for both tracks. Document the problem, processing, training, controlled comparisons, results and failure analysis.
+
+## Evidence and boundaries
+
+- **Research branch** — `research/venice-4090-pilot` packages the workspace, profiler, environment inventory and sanitized measurements. The [English branch guide](research/README.md) explains how to reproduce the pilot without the original host's private helpers. The course implementation and Gemini demo remain at the instructor revision.
+- **Codex workspace** — Configured and verified on CLI 0.177.1. Fresh read-only sessions loaded the project instructions. All four named roles returned results with the configured model and effort. Independent re-review passed after corrections. Use a new conversation in this trusted checkout to pick up the project defaults.
+- **Lab** — Eight RTX 4090 cards verified. The owner confirmed on 2026-12-12 that idle cards may be used in descending physical index order, starting at 7. Recheck immediately before use, respect existing scheduler allocations and bind only one card for the pilot. The owner assigned the Conda environment to home and weights and data to the private `/data/$USER/UCAS-ML-Course-Project/` tree. See the [initial workspace check](research/records/2026-12-12-workspace.md) and the [Venice pilot](research/records/20261212-venice-01.md). Other lab resources (eight RTX 5090s and a 6000 Pro host) are user-reported and unverified here.
+- **Gemini** — The demo specifies `ml-course-llamafactory:20261104194308`, H20-8G-small and Qwen2.5-VL-3B-Instruct. Its two-step and one-epoch 4-bit QLoRA presets cap video at two frames. No formal training settings have been inferred from these examples. Keep the shared image unchanged.
+- **Personal PC history, reported by the student** — Course material reviewed, two-step and one-epoch lightweight training tested, three independent video sources with nine preliminary QA items reviewed by AI, human review pending, proposal drafted. Files and logs have not been reconciled here. The Gemini web terminal worked and SSH was set aside because the course image lacked an OpenSSH server. No current platform access was tested.
+- **Owner decisions** — Chinese conversation and English project files. The student confirmed `gpt-6.3-astra` with `xhigh` for both architecture and independent review on 2026-12-12. Use the lab for dataset construction, Gemini for formal training and evaluation, and the PC for human review and deliverables.
+
+## Lab pilot completed on 2026-12-12
+
+- The isolated `spatial-course` environment passed `pip check`, the teacher's setup, all four model imports and GPU attention with Python 3.12.16, torch 2.7.1+cu126, torchvision 0.22.1+cu126 and xformers 0.0.31. Verified 18 model files. The [pilot record](research/records/20261212-venice-01.md) documents the FFmpeg and DA3 fixes. All 155 tests passed including both real-input checks.
+- One original Venice example clip, 29.996633 s at 1080p, ran on physical RTX 4090 number 7. The course call took 273.00 s, peak sampled device memory was 19.08 GiB and net output file growth was 732.68 MiB. SAM tracking took 177.12 s. See [stage data](research/records/20261212-venice-01-stages.csv). The process exited and released the device. Availability and storage must be rechecked next time. Personal quota remains unconfirmed.
+- One completed clip, no failures or resumes, two rows in `$DATA/runs/20261212-venice-01/course-output/dataset/`. One T3 and one T4, no T1 or T2. The package passed decoding and Gemini preflight. Automated evidence checks passed. T3 is near the direction margin. Human review is pending. No fine-tuning or held-out evaluation occurred.
+
+## Next steps
+
+1. Review the two Venice questions with the student. Prioritize the T3 direction margin and check actual training-frame visibility. Before scaling, assess static-object false motion and T1/T2 coverage on a distinct authorized clip with separable references.
+2. Reconcile PC QA IDs and collect actual human decisions. A candidate experiment compares random and quality-filtered samples at matched counts, task mix and training budget using frozen source groups. This is a hypothesis for design review. Formal settings remain open.

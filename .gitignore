@@ -1,1 +1,34 @@
 /gemini_demo/outputs/
+
+# Local research artifacts, machine-specific settings and secrets
+/artifacts/
+/.local/
+/.env
+/.env.*
+!/.env.example
+/.venv/
+/.cache/
+/.vscode/settings.json
+/gemini_demo/.venv/
+/gemini_demo/models/
+/gemini_demo/model_export/
+/gemini_demo/configs/generated/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# New weights and raw media anywhere in this workspace
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.gguf
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
