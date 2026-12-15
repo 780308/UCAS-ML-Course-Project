@@ -1,0 +1,16 @@
+stage,depth,seconds,allocated_mib,reserved_mib,card_peak_mib,sample_count,disk_delta_bytes
+course_run,0,275.167,16494.54,19062.0,19558,1100,724955136
+video_duration,1,0.0083,,,,0,0
+clip,1,258.7045,,,19558,1034,676630528
+sample_frames,2,28.2625,,,16,113,128933888
+discover_objects,2,17.9005,16494.54,17164.0,17654,71,0
+track_video,2,184.2026,10901.15,19062.0,19558,737,1503232
+write_tracking_metadata,2,0.0319,,,,0,176128
+estimate_depth,2,9.7224,7952.19,8302.0,8806,39,248954880
+estimate_pose,2,17.8008,13637.62,18128.0,18672,71,248954880
+align_geometry,2,0.0007,,,,0,4096
+locate_objects,2,0.6353,,,18672,2,0
+export_object_metadata,2,0.0173,,,,0,69632
+dataset_build,1,14.6371,,,18672,58,48312320
+qa_generate,2,14.5837,,,18672,58,48242688
+training_export,2,0.0023,,,,0,69632

@@ -1,8 +1,15 @@
 # Single-GPU spatial Video-QA pilot
 
-On 12 December 2026, the course pipeline processed one 1080p Venice clip on one RTX 4090. The course call took **273.00 seconds** and the highest sampled device memory use was **19.08 GiB**. SAM 3.1 tracking accounted for 64.9% of the call. Two questions survived filtering. Both passed the export checks and still require human review.
+On 12 December 2026, two disjoint 30-second windows from the same Venice video were processed separately on one RTX 4090 with the instructor settings. The second window produced 57 distance and direction questions. All 18 direction questions reuse the same three tracks. A stationary dome generated 35 apparent motion labels. **Both exports remain diagnostic.** No human review, fine-tuning or held-out evaluation has been completed for these rows.
 
-[Full run record](records/20261212-venice-01.md) · [15 measured intervals](records/20261212-venice-01-stages.csv) · [Environment inventory](env/20261212-spatial-course.txt) · [Project status](../PROJECT_STATUS.md)
+| Run and source interval | T1 distance | T2 direction | T3 object motion | T4 ego-motion | Exported | Stage data |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| [Venice 01](records/20261212-venice-01.md) · 60–90 s | 0 | 0 | 1 | 1 | 2 | [CSV](records/20261212-venice-01-stages.csv) |
+| [Venice 02](records/20261212-venice-02.md) · 0–30 s | 39 | 18 | 83 | 0 | 140 | [CSV](records/20261212-venice-02-stages.csv) |
+
+The [Venice 01 replay](records/2026-12-12-venice-01-replay-r01.md) found no frame with three usable references. The [frame comparison](records/20261212-venice-02-timeline.svg) and [figure data](records/20261212-venice-02-timeline.csv) show how reference coverage changed. T2 uses a hypothetical viewpoint. The proposal studies answer corrections for viewer-relative position questions.
+
+[Environment inventory](env/20261212-spatial-course.txt) · [Project status](../PROJECT_STATUS.md) · [Experiment publication procedure](../AGENTS.md#publish-experiment-results)
 
 ## What changed
 
@@ -26,7 +33,7 @@ git diff --exit-code ec26c02abfe30bec18208610210369c81e43fae5 HEAD -- spatial_pi
 
 Generated inputs, model files, raw logs, private manifests and the pilot training package stay on the lab host. The historical run record mentions private helpers used there. The steps below use the files in this branch and the public course entry points.
 
-## Reading the results
+## Venice 01 resource measurements
 
 | Stage | Seconds | Peak whole-device GiB | Net output MiB |
 | --- | ---: | ---: | ---: |
@@ -50,10 +57,10 @@ The 29.996633 s clip yielded 150 tracking frames, 30 geometry frames, 13 tracks 
 | --- | ---: | --- |
 | T1 · Absolute distance | 0 | 30 candidates had ambiguous references. Six more had overlapping masks. |
 | T2 · Relative direction | 0 | All 102 rejected candidates had ambiguous references. |
-| T3 · Object motion | 1 | The yellow-shirt pedestrian was labeled `backward` relative to the initial camera frame. The angle cleared the ambiguity margin by only 0.526°. Prioritize this item for human review. |
-| T4 · Ego-motion | 1 | The estimated first and last travel headings differed by 0.810°, giving `straight`. The label describes translation, even if the camera pans. |
+| T3 · Object motion | 1 | The angle cleared the ambiguity margin by only 0.526°. Prioritize this item for human review. |
+| T4 · Ego-motion | 1 | The classifier uses travel headings and intervening translations. Camera panning alone cannot establish the label. |
 
-The pilot verifies execution and package structure for a single source. It provides no fine-tuning or held-out accuracy result. Treat geometry as model estimates. The next checks are human review, a static-object control for false motion, and confirmation that the training sampler will show the referenced frames.
+The first pilot verified execution and package structure. The [second window](records/20261212-venice-02.md#results-and-interpretation) supplied a static control. Actual training-frame coverage and independent human review remain open.
 
 ## Reproducing a single-clip run
 

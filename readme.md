@@ -1,6 +1,6 @@
 # UCAS Machine Learning Course Project
 
-> **Research branch** · [English guide and reproduction steps](research/README.md) · [RTX 4090 pilot report](research/records/20261212-venice-01.md) · [Stage measurements](research/records/20261212-venice-01-stages.csv)
+> **Research branch** · [Results and reproduction guide](research/README.md) · [Venice 02 report](research/records/20261212-venice-02.md) · [Window comparison](research/records/20261212-venice-02-timeline.svg) · [Venice 01 report](research/records/20261212-venice-01.md)
 
 国科大机器学习课程大作业 · 视频空间理解与多模态模型微调
 
