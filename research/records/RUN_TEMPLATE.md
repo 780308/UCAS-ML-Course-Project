@@ -28,9 +28,15 @@ Copy to `research/records/<run-id>.md`. Use English and replace placeholders. Ke
 
 - Input failures, duplicate sources, skipped reasons, completed clips, resumed subset, failed clips and retries
 - Distinct clip hashes, excluded clips, all parent sources and intervals, manifest reconciliation and cross-split matches
-- T1–T4 candidate, selected and rejected counts, unavailable contexts, QA IDs, failure reasons and distribution shifts
+- T1–T4 candidate, selected and rejected counts, unavailable contexts, QA ID reconciliation, failure reasons and distribution shifts. Keep item-level keys and labels private.
 - Media decode, provenance, split leakage, sampling coverage, export hashes, preflight and geometry checks
 - AI assistance by tool, model, role, task, outputs used, corrections and verification
 - Separate human review coverage, decisions, unresolved cases and review record
 - Measured results and uncertainty, failure diagnostics, interpretation, alternatives and next action
 - Independent reviewer findings, fixes, recheck outcome and release decision
+
+## Publication
+
+- Identify the related study, parent commit, selected research branch and reason to reuse or create it.
+- Link the sanitized record, report note and aggregate evidence in `PROJECT_STATUS.md`. Record limitations and keep raw artifacts private.
+- Follow [Publish experiment results](../../AGENTS.md#publish-experiment-results) after each experiment. Return the verified remote commit and links in the delivery message. Keep the original run SHA in this record.

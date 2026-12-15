@@ -9,7 +9,7 @@ This repository studies how video selection, annotation quality and training dat
 - Give a short plan for complex tasks. Proceed autonomously within authorized scope. Diagnose failures, fix them and retest. Explain consequential trade-offs and the underlying ML or vision principle at an undergraduate level. Evaluate proposals critically.
 - Separate course requirements, direct observations, user-reported history, hypotheses and open questions. Cite files and lines, PDF pages, commits or primary sources. Never fabricate results, requirements, reviews or citations.
 - Before destructive work, shared-resource contention, major compute or a change of research direction, explain the impact and resolve any missing authorization. Keep secrets and private media out of Git and external services.
-- After material changes, update `PROJECT_STATUS.md` with the date, evidence, decisions, open issues and next small action. Keep detailed, sanitized experiment and AI-assistance records under `research/records/`. Avoid status churn for simple questions.
+- After material changes, update `PROJECT_STATUS.md` with the date, evidence, decisions, open issues and next small action. Keep detailed, sanitized experiment and AI-assistance records under `research/records/`. After each experiment, follow [Publish experiment results](#publish-experiment-results). Avoid status churn for simple questions.
 
 ## Delegation requested by the project owner
 
@@ -28,7 +28,7 @@ The owner explicitly requests the following recurring subagent calls. The primar
 
 ## Upstream and course scope
 
-The official repository is [mingrui-wu/UCAS-ML-Course-Project](https://github.com/mingrui-wu/UCAS-ML-Course-Project). `origin` is the personal remote. Keep its URL and branch intact. Before a new phase, a formal run, a submission or a claim about current requirements, verify the public default branch and SHA. From the repository root run
+The official repository is [mingrui-wu/UCAS-ML-Course-Project](https://github.com/mingrui-wu/UCAS-ML-Course-Project). `origin` is the [owner's repository](https://github.com/780308/UCAS-ML-Course-Project). Preserve its URL and default branch. Before a new phase, a formal run, a submission or a claim about current requirements, verify the public default branch and SHA. From the repository root run
 
 ```bash
 git status --short --branch
@@ -36,9 +36,19 @@ git remote -v
 git ls-remote --symref https://github.com/mingrui-wu/UCAS-ML-Course-Project.git HEAD
 ```
 
-If the teacher SHA changed, record the previous verified SHA. The primary can fetch the advertised branch with `git fetch --no-tags https://github.com/mingrui-wu/UCAS-ML-Course-Project.git main` if it is still `main`. Verify `git rev-parse FETCH_HEAD` against the advertised SHA. Compare `git log --oneline OLD..FETCH_HEAD` and `git diff --stat OLD FETCH_HEAD` with the previous teacher SHA in place of `OLD`. Inspect the README, PDF, code, configs, dependencies and tests for changed requirements or interfaces. Review conflicts, revise plans, rerun affected tests and record both the latest verified revision and the one actually used. Preserve local edits. Do not automatically merge, reset, push or overwrite earlier results. If unreachable, date the last verification and flag uncertainty.
+If the teacher SHA changed, record the previous verified SHA. The primary can fetch the advertised branch with `git fetch --no-tags https://github.com/mingrui-wu/UCAS-ML-Course-Project.git main` if it is still `main`. Verify `git rev-parse FETCH_HEAD` against the advertised SHA. Compare `git log --oneline OLD..FETCH_HEAD` and `git diff --stat OLD FETCH_HEAD` with the previous teacher SHA in place of `OLD`. Inspect the README, PDF, code, configs, dependencies and tests for changed requirements or interfaces. Review conflicts, revise plans, rerun affected tests and record both the latest verified revision and the one actually used. Preserve local edits. Do not merge instructor changes automatically, reset local work, push to the instructor repository or overwrite earlier results. If unreachable, date the last verification and flag uncertainty.
 
 Use `readme.md` for release progress and `ML_Course_Project_Tutorial.pdf` pp. 1–3 for the task, fairness and report. Verify newer course announcements before fixing the base checkpoint, dataset size, step count, configuration or metric. Compare data strategies with matched budgets and controls. Record negative results and plausible confounders.
+
+## Publish experiment results
+
+The owner authorized a Git commit and push to [780308/UCAS-ML-Course-Project](https://github.com/780308/UCAS-ML-Course-Project) after **every completed experiment** on 2026-12-15. The primary handles publication as part of finishing the experiment without another permission prompt. Include negative results and finalized failure reports. Respect any later instruction to keep a run local. Publication of sanitized records grants no permission to distribute datasets, review packages or media.
+
+1. **Check the destination.** Run `git status --short --branch`, `git remote get-url --push --all origin`, `git fetch --no-tags origin` and `git branch -avv`. Verify the owner and repository for both fetch and push. Inspect the remote history, relevant run IDs, protocols and merge base. Check all outgoing commits for unrelated work. Preserve the user's staged and unstaged changes.
+2. **Choose by experiment lineage.** Continue an existing research branch for a replay, correction, follow-up window or replication of its study. For example, both Venice windows belong to `research/venice-4090-pilot`. A new date, machine, run ID or route alone does not require a branch. Create a descriptive branch from the nearest relevant verified commit when no branch fits, or a separate hypothesis, incompatible baseline or parallel line needs isolation. Record the reason and parent SHA. Keep the default branch and unrelated workstreams untouched unless the owner requests otherwise.
+3. **Prepare and review.** Link the dated English record, report note and aggregate evidence from `PROJECT_STATUS.md`. Distinguish the code SHA used to run the experiment from the later publication commit. Stage explicit reviewed paths. Check `git diff --cached --check`, the staged diff, tests and links. Complete the applicable independent review. Exclude archives, private manifests and paths, raw questions and answers, review keys, media, weights, caches, full logs and secrets, including in tracked files and commit metadata.
+4. **Push and verify.** Commit only the scoped changes. Push only the selected branch with `git push origin HEAD:refs/heads/<branch>`, using `-u` for a new local branch when appropriate. If the Git CLI lacks credentials, the authorized GitHub integration may publish the same reviewed Git tree with the verified parent and a non-forced ref update. Never force-push. If the remote moved, fetch and compare before retrying. Preserve both histories and report any unresolved conflict or access failure with the pending work.
+5. **Confirm delivery.** Compare `git ls-remote --heads origin refs/heads/<branch>` with the intended commit, check the fetched tree and run `git status --short --branch`. Report the branch choice, verified commit link, result links and any exclusions or pending sync. Avoid empty commits when the same evidence is already published.
 
 ## Platforms and storage
 

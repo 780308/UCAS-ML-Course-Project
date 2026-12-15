@@ -3,6 +3,8 @@
 # Local research artifacts, machine-specific settings and secrets
 /artifacts/
 /.local/
+# Private lab handoff archives supplied at the repository root
+/*-lab-kit.zip
 /.env
 /.env.*
 !/.env.example
