@@ -1,0 +1,4 @@
+route,planned,frozen,single_object,single_midline,dual_object,dual_midline,images,valid_initial,pending_initial,parse_failures,human_decisions,K,C,X,U,D,D_over_N,C_over_D
+Chiang Mai,10,10,3,2,2,3,15,10,0,0,0,0,0,0,10,0,0/10,NA
+Unfilled route 2,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+Unfilled route 3,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA

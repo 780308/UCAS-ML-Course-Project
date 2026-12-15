@@ -2,6 +2,14 @@
 
 Updated 2026-12-15, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
+## Current action · 2026-12-15 · Phase 3
+
+Both r01 events extend [Venice 02](research/records/20261212-venice-02.md) from `5230b96` on `research/venice-4090-pilot`. The instructor revision is unchanged. Chiang Mai is a single development group shared by the two studies. Keep all derivatives out of formal evaluation.
+
+- **Viewer-relative audit.** [Run and PC M12 note](research/records/20261215-viewer-audit-01.md#pc-m12-report-note--r01) · [Route coverage](research/records/20261215-viewer-audit-01-coverage.csv). One of three routes supplied 10 of 30 planned items. All first labels parsed. All ten await human decisions, so the answer-only change rate is undefined. Keep the blind packet in the lab. Obtain unexposed, locked human responses before revealing first labels. Two more eligible sources need authorization and checks.
+- **Instructor replication.** [Run and PC M12 note](research/records/20261215-chiangmai-01.md#pc-m12-report-note--r01) · [Frames](research/records/20261215-chiangmai-01-frames.csv) · [Stages](research/records/20261215-chiangmai-01-stages.csv). One 30 s call on RTX 4090 number 7 yielded 2/0/10/1 rows across T1–T4. All 13 replayed. One vehicle pair supplied both distances. All 42 T2 candidates failed reference checks. Neither sign had a credible track, leaving static false motion unmeasured. GPU released. Human review 0/13. Preserve these rows for diagnostics only.
+- **Decision.** Keep viewer-relative answer correction separate from hypothetical T2. Future screening needs a new authorized source and a frozen rule. No additional acquisition, training, evaluation or private transfer is underway.
+
 ## Course and baseline
 
 - **Goal** — Study annotation quality, construction and selection of spatial Video-QA training data under matched fine-tuning and evaluation conditions. Use the course pedestrian-view task. The student reports Zhang Tong's UCAS Machine Learning grading weights as 10% proposal, 20% report, 30% presentation and 40% final examination.
@@ -33,13 +41,15 @@ The public edition removes two item IDs and their labels from the original pilot
 - One original Venice example clip, 29.996633 s at 1080p, ran on physical RTX 4090 number 7. The course call took 273.00 s, peak sampled device memory was 19.08 GiB and net output file growth was 732.68 MiB. SAM tracking took 177.12 s. See [stage data](research/records/20261212-venice-01-stages.csv). The process exited and released the device. Availability and storage must be rechecked next time. Personal quota remains unconfirmed.
 - One completed clip, no failures or resumes, two rows in `$DATA/runs/20261212-venice-01/course-output/dataset/`. One T3 and one T4, no T1 or T2. The package passed decoding and Gemini preflight. Automated evidence checks passed. T3 is near the direction margin. Human review is pending. No fine-tuning or held-out evaluation occurred.
 
-## Current action · 2026-12-12 · Venice 02
+<a id="current-action--2026-12-12--venice-02"></a>
+
+## Venice 02 · 2026-12-12
 
 The owner approved the same-source follow-up. [Venice 02](research/records/20261212-venice-02.md) completed on one RTX 4090 using the first eligible disjoint window [0, 30) from the same source. The 29.996633 s input preserved all 150 tracking and 30 geometry samples. Only input and output locations changed in the resolved configuration. One new clip completed with no resume or failure. GPU 7 was released. [Stage CSV](research/records/20261212-venice-02-stages.csv) · [Frame comparison](research/records/20261212-venice-02-timeline.svg) · [Figure data](research/records/20261212-venice-02-timeline.csv)
 
 - **Generation.** T1 produced 39 rows and T2 produced 18, up from zero in the first window. All 140 records passed reconstruction and local export checks. No population or training effect is implied.
 - **Quality.** All T2 rows use the same three tracks and a canal viewpoint. One shared pixel collapsed a T1 distance. The 83 T3 rows include 35 apparent motions of one fixed dome and 32 waterway intervals. T4 failed path consistency. Keep this export diagnostic. No training release, human decisions or transfer. Human review remains 0/140 here and 0/2 for Venice 01.
-- **Next experiment.** Verify and allocate a separate pedestrian route under the [same controlled protocol](research/records/20261212-venice-02.md#decision-and-next-experiment). No independent-route run has been made. Keep the proposal on viewer-relative positions and answer-only corrections separate from teacher T2. Both Venice windows and all derivatives belong to one development group. A new route needs a source and license check and fresh storage and GPU checks. Training and media transfer remain outside the scope of this diagnostic.
+- **Earlier plan, completed in Phase 3.** Verify and allocate a separate pedestrian route under the [same controlled protocol](research/records/20261212-venice-02.md#decision-and-next-experiment). Keep the proposal on viewer-relative positions and answer-only corrections separate from teacher T2. Both Venice windows and all derivatives belong to one development group. A new route needs a source and license check and fresh storage and GPU checks. Training and media transfer remain outside the scope of this diagnostic.
 - **Report maintenance.** For each material design decision, run, failure or revision, append a dated report note using research/records/REPORT_NOTE_TEMPLATE.md and link it here. Use the [report template](research/records/REPORT_NOTE_TEMPLATE.md) with the [run template](research/records/RUN_TEMPLATE.md). Preserve predictions and prior revisions, including blocked or cancelled work.
 
 <a id="current-action--2026-12-12--venice-01"></a>
