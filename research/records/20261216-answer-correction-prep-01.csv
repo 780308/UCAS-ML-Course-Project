@@ -1,0 +1,4 @@
+scope,subset,n,correct_A,correct_B,correct_C,invalid_A,invalid_B,invalid_C,improved,regressed,both_correct,both_wrong,c_minus_b_pp
+synthetic_arithmetic_only,overall,4,2,1,2,1,1,0,2,1,0,1,25.0
+synthetic_arithmetic_only,fixture-route-2,2,1,0,2,0,1,0,2,0,0,0,100.0
+synthetic_arithmetic_only,fixture-route-3,2,1,1,0,1,0,0,0,1,0,1,-50.0

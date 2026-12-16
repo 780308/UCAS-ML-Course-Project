@@ -1,4 +1,8 @@
-# Single-GPU spatial Video-QA pilot
+# Viewer-relative answer correction
+
+The [A/B/C preparation protocol](ANSWER_CORRECTION.md) follows the [closed human audit](records/20261215-viewer-audit-01-r02.md). The [CPU rehearsal](records/20261216-answer-correction-prep-01.md) exercises matching, export checks and paired scoring on synthetic data. Formal training remains pending. This work lives on `research/viewer-answer-correction`.
+
+## Earlier single-GPU spatial Video-QA pilot
 
 On 12 December 2026, two disjoint 30-second windows from the same Venice video were processed separately on one RTX 4090 with the instructor settings. The second window produced 57 distance and direction questions. All 18 direction questions reuse the same three tracks. A stationary dome generated 35 apparent motion labels. **Both exports remain diagnostic.** No human review, fine-tuning or held-out evaluation has been completed for these rows.
 
@@ -13,7 +17,7 @@ The [Venice 01 replay](records/2026-12-12-venice-01-replay-r01.md) found no fram
 
 ## What changed
 
-This branch adds a project workspace and a profiler around the [instructor baseline at ec26c02](https://github.com/mingrui-wu/UCAS-ML-Course-Project/commit/ec26c02abfe30bec18208610210369c81e43fae5). The source trees in [spatial_pipeline](../spatial_pipeline/README.md) and [gemini_demo](../gemini_demo/README.md) are unchanged. To inspect the branch from an existing clone of the personal repository, start with a clean working tree.
+The pilot branch added a project workspace and a profiler around the [instructor baseline at ec26c02](https://github.com/mingrui-wu/UCAS-ML-Course-Project/commit/ec26c02abfe30bec18208610210369c81e43fae5). The source trees in [spatial_pipeline](../spatial_pipeline/README.md) and [gemini_demo](../gemini_demo/README.md) are unchanged. The commands below switch to the historical pilot branch. Stay on the current branch for A/B/C preparation.
 
 ```bash
 git fetch origin research/venice-4090-pilot

@@ -2,9 +2,18 @@
 
 Updated 2026-12-16, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
-<a id="current-action--2026-12-15--phase-3"></a>
+## Current action · 2026-12-16 · Phase 4
 
-## Current action · 2026-12-16 · Phase 3
+**Preparation only.** [A/B/C protocol](research/ANSWER_CORRECTION.md) · [Release inputs](research/configs/answer_correction.json) · [Run and report note](research/records/20261216-answer-correction-prep-01.md#report-note) · [Synthetic checks](research/records/20261216-answer-correction-prep-01.csv). The new `research/viewer-answer-correction` branch starts from the verified audit at `948d30b`. It isolates preparation for the training comparison from the completed diagnostic work on `research/venice-4090-pilot`.
+
+- A is the unmodified base. B and C start independently from the same initialization. Only the training answer may differ. Compare C minus B in percentage points on identical held-out questions. If no answers change on the eligible formal rows, the correction effect is unidentifiable.
+- The rehearsal used eight generated clips, two temporary packages, synthetic receipts and mock predictions. All 122 study tests, 31 selected pipeline tests and two Gemini package tests passed. No model, training job, new route, private audit input or formal data split was used. The code does not include a training command.
+- **Next decision.** Keep the development audit closed. Recheck the teacher release before choosing a model, paired budget, sampling or evaluation settings. Reconcile independent source groups and verify actual loader inputs and supervision before any formal run. The real-data adapter, matched execution evidence and human-reviewed holdout remain pending.
+
+<a id="current-action--2026-12-15--phase-3"></a>
+<a id="current-action--2026-12-16--phase-3"></a>
+
+## Development evidence · 2026-12-16 · Phase 3
 
 Both r01 events extend [Venice 02](research/records/20261212-venice-02.md) from `5230b96` on `research/venice-4090-pilot`. The instructor revision is unchanged. Chiang Mai is a single development group shared by the two studies. Keep all derivatives out of formal evaluation.
 

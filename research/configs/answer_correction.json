@@ -1,0 +1,40 @@
+{
+  "study": "viewer_relative_answer_correction",
+  "revision": "preparation-r01",
+  "scope": "synthetic_rehearsal_only",
+  "instructor_at_check": "ec26c02abfe30bec18208610210369c81e43fae5",
+  "teacher_inputs": {
+    "formal_release_evidence": null,
+    "base_checkpoint_and_revision": null,
+    "training_data_budget": null,
+    "optimizer_step_budget": null,
+    "resolved_training_configuration": null,
+    "evaluation_protocol": null
+  },
+  "study_inputs": {
+    "approved_independent_split_inventory": null,
+    "initial_labeler_and_prompt_freeze": null,
+    "locked_training_adjudications": null,
+    "independent_holdout_gold": null,
+    "actual_loader_and_initialization_evidence": null
+  },
+  "arms": {
+    "A": "unmodified_base",
+    "B": "initial_answers",
+    "C": "adjudicated_answers"
+  },
+  "primary": "100 * (correct_C - correct_B) / paired_questions",
+  "unit": "percentage_points",
+  "development_exclusions": {
+    "groups": ["Chiang Mai", "Venice", "Zurich Spiegelgasse", "Sousse El Kobba", "Mexico City Eje Central"],
+    "catalogue_ids": ["44473453", "44469489", "jyxIRzlkO_g"],
+    "known_sha256": [
+      "b72381a636814974642bb329e49ac7e8253db6476aec7967f95ec045b60f4ed6",
+      "19f1dab849866192b7dd1ffb6bf119148ece17eaf0cebed0c77b992af5201a9d",
+      "4166cba2019bc69cdf3a2d881a73ae9fad5a9df4e658077ef673a3707a5933cc",
+      "74036dc879b75991bf4675eb46afb6727ab948a0dfd71826606183358dd0c3e4",
+      "9dac2f58a34c5b1fbbfa45706f8b8c8d3d58de1cf090c960f5e9904a45de1145",
+      "a0e44bbf5d4cdd3502065a96bb35dcb189fece2b2752e92c21e6a982f39e18d7"
+    ]
+  }
+}
