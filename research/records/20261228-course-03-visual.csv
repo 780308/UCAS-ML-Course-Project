@@ -1,0 +1,3 @@
+scope,questions,components,one_sample,two_samples,exact_start,exact_end,agree,opposite_depth,cross_axis,opposite_components,R2_unique,R2_static,R2_deforming,R2_insufficient,full_unique,full_static,full_deforming,full_insufficient,both_unique_same,only_full_unique,only_R2_unique
+all,22,10,3,19,9,0,1,15,6,7,3,7,4,8,1,12,4,5,0,1,3
+timed,19,7,0,19,9,0,1,14,4,6,3,7,4,5,0,10,4,5,0,0,3
