@@ -4,6 +4,12 @@ Updated 2026-12-28, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). U
 
 ## Current action · 2026-12-28 · Phase 4
 
+[Paired evidence audit](research/records/20261228-course-02b.md) · [Structural table](research/records/20261228-course-02b.csv) · [Report note](research/records/20261228-course-02b.md#report-note). In the first five clips, 46 of 170 rows pass the timing rule. The two private human queues contain the unchanged 23 representatives and all 26 eligible extra prompts. Eleven of 12 extra motion windows reuse the representative frame pair. Human judgments remain pending. The registered offline packet is revision 2. Verify both full locks before any comparison. Keep all private content off GitHub.
+
+The owner has separately authorized the original inputs 6–20 with the prior time cutoff removed. The five copied caches and inherited 170 rows passed verification. Continue only under the single-card release checks, without substituting clips or changing settings. The new T3 prediction applies to inputs 6–20 alone. No formal fit or evaluation.
+
+## Earlier five-clip pilot · 2026-12-28 · Phase 4
+
 [Course video pilot](research/records/20261228-course-01.md) · [Report note](research/records/20261228-course-01.md#report-note) · [Counts](research/records/20261228-course-01.csv) · [Resource measurements](research/records/20261228-course-01-jobs.csv) · [Sampling and grouping](research/src/course_evidence.py).
 
 - **Round closed.** The 160-clip screen linked all 40 Venice and Chiang Mai clips to development originals. Zurich remains deferred. Five city blocks have unknown parent independence. No formal split. The time amendment retained the first complete five-city round including the first clip. The other 15 staged inputs never entered perception.
