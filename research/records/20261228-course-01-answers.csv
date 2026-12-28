@@ -1,0 +1,13 @@
+task,answer_or_range,selected
+T1,0_to_1,20
+T1,1_to_5,36
+T1,5_or_more,2
+T1,zero,11
+T2,back-left,4
+T2,back-right,4
+T2,front-left,7
+T2,front-right,7
+T3,backward,62
+T3,forward,15
+T4,right turn,1
+T4,straight,1

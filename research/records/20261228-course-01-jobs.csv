@@ -1,0 +1,5 @@
+attempt,physical_card,exit,process_s,course_s,fresh_completed,fresh_clip_s,reused,rss_KiB,peak_allocated_MiB,peak_reserved_MiB,sampled_device_MiB,samples,max_gap_s,allocated_delta_bytes
+first,6,0,238.91,236.69,1,231.26,0,16599272,16177.73,21098.0,21643,941,1.688,343875584
+oom,3,130,374.55,372.357,2,348.436,1,18412348,21058.2,23530.0,24073,1483,1.037,701173760
+gc,7,1,239.97,236.053,1,235.609,3,16787192,16177.73,21088.0,21632,943,0.29,307019776
+isolated,7,143,NA,NA,1,257.268,4,NA,16177.73,18788.0,19284,1032,0.254,NA
