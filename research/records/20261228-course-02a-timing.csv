@@ -1,0 +1,4 @@
+cohort,selected,zero,one,two_or_more,misses,miss_rate,at_least_half,matched_grid_rate,tracks,overlapping_pairs,identity_yes,identity_ambiguous,identity_absent,unique_pairs,unique_pairs_yes,anchored,anchored_twice,anchored_identity_yes,mixed_direction_groups,rep_moving,rep_fixed,rep_apparently_still,rep_deforming,rep_unclear
+first5,77,9,49,19,58,0.753247,True,0.848973,9,292,14,5,0,8,5,0,0,0,4,1,3,1,1,1
+new15,500,46,328,126,374,0.748,True,0.751143,27,6648,104,22,0,22,18,0,0,0,11,3,3,0,0,5
+all20,577,55,377,145,432,0.7487,True,0.764199,36,6940,118,27,0,30,23,0,0,0,15,4,6,1,1,6

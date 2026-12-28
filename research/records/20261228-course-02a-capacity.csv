@@ -1,0 +1,5 @@
+scenario,assumed_yield_per_clip,target,carryover,additional_clips,serial_fresh_hours,clip_cache_GiB,hours_at_one_min_per_group,hours_at_two_min_per_group
+time_eligible_groups,3.35,1000,0,299,20.38,92.47,25.2,50.3
+all_technical_pending_pass,1.25,1000,0,800,54.54,247.4,67.3,134.7
+provisional_only,0.55,1000,0,1819,124.01,562.52,153.1,306.2
+half_provisional,0.275,1000,0,3637,247.96,1124.73,306.1,612.2

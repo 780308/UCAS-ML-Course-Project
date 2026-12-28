@@ -1,0 +1,13 @@
+cohort,task,passing_groups,variants,groups_with_variants,changed_frames,changed_roles,changed_times,same_frames_and_roles,priority_extras,frame_extras,frame_or_role_extras
+first5,T1,9,10,5,10,0,10,0,5,5,5
+first5,T2,2,4,2,0,4,0,0,2,0,2
+first5,T3,7,12,6,1,0,12,11,6,1,1
+first5,T4,2,0,0,0,0,0,0,0,0,0
+new15,T1,22,7,5,7,0,7,0,5,5,5
+new15,T2,3,11,3,0,11,0,0,3,0,3
+new15,T3,11,115,11,76,0,115,39,11,6,6
+new15,T4,11,0,0,0,0,0,0,0,0,0
+all20,T1,31,17,10,17,0,17,0,10,10,10
+all20,T2,5,15,5,0,15,0,0,5,0,5
+all20,T3,18,127,17,77,0,127,50,17,7,7
+all20,T4,13,0,0,0,0,0,0,0,0,0

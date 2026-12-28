@@ -1,0 +1,13 @@
+cohort,clips,task,valid,selected,contributing_clips,time_pass_rows,groups,extra_rows,time_pass_groups,technical_reviewed,rgb_inspected,rgb_supported,technical_provisional,technical_pending,technical_excluded,human_adjudicated,human_unresolved_groups,in_original_human_queue
+first5,5,T1,69,69,4,19,9,60,9,9,9,2,0,1,8,0,9,9
+first5,5,T2,22,22,2,6,2,20,2,2,2,0,0,0,2,0,2,2
+first5,5,T3,77,77,4,19,10,67,7,10,7,1,1,0,9,0,10,10
+first5,5,T4,2,2,2,2,2,0,2,2,2,1,0,1,1,0,2,2
+new15,15,T1,108,108,14,29,32,76,22,31,21,11,0,5,27,0,32,0
+new15,15,T2,36,36,4,14,5,31,3,5,3,1,1,0,4,0,5,0
+new15,15,T3,500,500,15,126,30,470,11,30,11,3,3,3,24,0,30,0
+new15,15,T4,11,11,11,11,11,0,11,11,11,7,6,4,1,0,11,0
+all20,20,T1,177,177,18,48,41,136,31,40,30,13,0,6,35,0,41,9
+all20,20,T2,58,58,6,20,7,51,5,7,5,1,1,0,6,0,7,2
+all20,20,T3,577,577,19,145,40,537,18,40,18,4,4,3,33,0,40,10
+all20,20,T4,13,13,13,13,13,0,13,13,13,8,6,5,2,0,13,2

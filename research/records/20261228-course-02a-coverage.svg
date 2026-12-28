@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="792" viewBox="0 0 1160 792" role="img" aria-labelledby="title desc">
+<title id="title">Motion evidence under eight-frame sampling</title>
+<desc id="desc">Counts of motion windows containing zero, one or two frames. The duration breakdown compares observed time misses on new clips with a uniform-start calculation on a complete one-second grid.</desc>
+<rect width="1160" height="792" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#183442">
+<text x="42.0" y="39.0" font-size="15" font-weight="700" text-anchor="start" fill="#006c66">T3   /   OBJECT MOTION</text>
+<text x="1118.0" y="39.0" font-size="15" font-weight="400" text-anchor="end" fill="#4b6370">30 seconds per clip    ·    8 sampled frames</text>
+<text x="42.0" y="85.0" font-size="32" font-weight="700" text-anchor="start" fill="#183442">How much of each motion interval is visible?</text>
+<text x="42.0" y="119.0" font-size="17" font-weight="400" text-anchor="start" fill="#4b6370">The timing screen requires two sampled frames in the question interval. Visual review is a separate step.</text>
+<rect x="42.00" y="145.00" width="17.00" height="17.00" fill="#a44526"/>
+<text x="68.0" y="159.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">No frames</text>
+<rect x="210.00" y="145.00" width="17.00" height="17.00" fill="#edb253"/>
+<text x="236.0" y="159.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">One frame</text>
+<rect x="390.00" y="145.00" width="17.00" height="17.00" fill="#006c66"/>
+<text x="416.0" y="159.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">Two frames</text>
+<text x="724.0" y="159.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">0</text>
+<text x="788.0" y="159.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">1</text>
+<text x="852.0" y="159.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">2</text>
+<text x="946.0" y="159.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">Total</text>
+<text x="1116.0" y="159.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">Fewer than 2</text>
+<text x="42.0" y="212.0" font-size="18" font-weight="400" text-anchor="start" fill="#183442">First 5</text>
+<rect x="164.00" y="189.00" width="58.44" height="31.00" fill="#a44526"/>
+<text x="724.0" y="212.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">9</text>
+<rect x="222.44" y="189.00" width="318.18" height="31.00" fill="#edb253"/>
+<text x="788.0" y="212.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">49</text>
+<rect x="540.62" y="189.00" width="123.38" height="31.00" fill="#006c66"/>
+<text x="852.0" y="212.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">19</text>
+<text x="946.0" y="212.0" font-size="17" font-weight="700" text-anchor="end" fill="#183442">77</text>
+<text x="1116.0" y="212.0" font-size="18" font-weight="700" text-anchor="end" fill="#a44526">75.3%</text>
+<text x="42.0" y="267.0" font-size="18" font-weight="700" text-anchor="start" fill="#183442">New 15</text>
+<rect x="164.00" y="244.00" width="46.00" height="31.00" fill="#a44526"/>
+<text x="724.0" y="267.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">46</text>
+<rect x="210.00" y="244.00" width="328.00" height="31.00" fill="#edb253"/>
+<text x="788.0" y="267.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">328</text>
+<rect x="538.00" y="244.00" width="126.00" height="31.00" fill="#006c66"/>
+<text x="852.0" y="267.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">126</text>
+<text x="946.0" y="267.0" font-size="17" font-weight="700" text-anchor="end" fill="#183442">500</text>
+<text x="1116.0" y="267.0" font-size="18" font-weight="700" text-anchor="end" fill="#a44526">74.8%</text>
+<text x="42.0" y="322.0" font-size="18" font-weight="400" text-anchor="start" fill="#183442">All 20</text>
+<rect x="164.00" y="299.00" width="47.66" height="31.00" fill="#a44526"/>
+<text x="724.0" y="322.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">55</text>
+<rect x="211.66" y="299.00" width="326.69" height="31.00" fill="#edb253"/>
+<text x="788.0" y="322.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">377</text>
+<rect x="538.35" y="299.00" width="125.65" height="31.00" fill="#006c66"/>
+<text x="852.0" y="322.0" font-size="17" font-weight="400" text-anchor="end" fill="#4b6370">145</text>
+<text x="946.0" y="322.0" font-size="17" font-weight="700" text-anchor="end" fill="#183442">577</text>
+<text x="1116.0" y="322.0" font-size="18" font-weight="700" text-anchor="end" fill="#a44526">74.9%</text>
+<path d="M414,178 V340" fill="none" stroke="#203843" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="414.0" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#4b6370">50% threshold</text>
+<rect x="42.00" y="379.00" width="1076.00" height="1.00" fill="#e2e9eb"/>
+<text x="42.0" y="419.0" font-size="24" font-weight="700" text-anchor="start" fill="#183442">Why short intervals fail the timing screen</text>
+<text x="42.0" y="450.0" font-size="16" font-weight="400" text-anchor="start" fill="#4b6370">New 15 clips only. Bars show the share of intervals with fewer than two samples.</text>
+<text x="42.0" y="484.0" font-size="15" font-weight="700" text-anchor="start" fill="#4b6370">Length</text>
+<text x="165.0" y="484.0" font-size="15" font-weight="700" text-anchor="start" fill="#4b6370">Observed miss rate</text>
+<rect x="405.00" y="468.00" width="3.00" height="19.00" fill="#243f59"/>
+<text x="420.0" y="484.0" font-size="15" font-weight="400" text-anchor="start" fill="#4b6370">Uniform-start reference</text>
+<text x="817.0" y="484.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">Observed</text>
+<text x="971.0" y="484.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">Misses / total</text>
+<text x="1116.0" y="484.0" font-size="15" font-weight="700" text-anchor="end" fill="#4b6370">Reference</text>
+<text x="42.0" y="519.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">3 s</text>
+<rect x="165.00" y="504.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="504.00" width="500.00" height="17.00" fill="#edb253"/>
+<rect x="663.50" y="500.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="519.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">100.0%</text>
+<text x="971.0" y="519.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">132 / 132</text>
+<text x="1116.0" y="519.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">100.0%</text>
+<text x="42.0" y="553.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">4 s</text>
+<rect x="165.00" y="538.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="538.00" width="500.00" height="17.00" fill="#edb253"/>
+<rect x="663.50" y="534.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="553.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">100.0%</text>
+<text x="971.0" y="553.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">110 / 110</text>
+<text x="1116.0" y="553.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">100.0%</text>
+<text x="42.0" y="587.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">5 s</text>
+<rect x="165.00" y="572.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="572.00" width="406.98" height="17.00" fill="#edb253"/>
+<rect x="563.50" y="568.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="587.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">81.4%</text>
+<text x="971.0" y="587.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">70 / 86</text>
+<text x="1116.0" y="587.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">80.0%</text>
+<text x="42.0" y="621.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">6 s</text>
+<rect x="165.00" y="606.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="606.00" width="282.61" height="17.00" fill="#edb253"/>
+<rect x="455.17" y="602.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="621.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">56.5%</text>
+<text x="971.0" y="621.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">39 / 69</text>
+<text x="1116.0" y="621.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">58.3%</text>
+<text x="42.0" y="655.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">7 s</text>
+<rect x="165.00" y="640.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="640.00" width="169.49" height="17.00" fill="#edb253"/>
+<rect x="337.41" y="636.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="655.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">33.9%</text>
+<text x="971.0" y="655.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">20 / 59</text>
+<text x="1116.0" y="655.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">34.8%</text>
+<text x="42.0" y="689.0" font-size="16" font-weight="600" text-anchor="start" fill="#183442">8 s</text>
+<rect x="165.00" y="674.00" width="500.00" height="17.00" fill="#e2e9eb"/>
+<rect x="165.00" y="674.00" width="34.09" height="17.00" fill="#edb253"/>
+<rect x="208.95" y="670.00" width="3.00" height="25.00" fill="#243f59"/>
+<text x="817.0" y="689.0" font-size="16" font-weight="600" text-anchor="end" fill="#183442">6.8%</text>
+<text x="971.0" y="689.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">3 / 44</text>
+<text x="1116.0" y="689.0" font-size="16" font-weight="400" text-anchor="end" fill="#4b6370">9.1%</text>
+<rect x="42.00" y="719.00" width="1076.00" height="1.00" fill="#e2e9eb"/>
+<text x="42.0" y="746.0" font-size="14" font-weight="400" text-anchor="start" fill="#4b6370">Reference windows start at every feasible integer second on a 0–29 s geometry grid. The shortest sample gap is 4.27 s.</text>
+<text x="42.0" y="772.0" font-size="14" font-weight="400" text-anchor="start" fill="#4b6370">Selected rows before grouping. Windows overlap and can share a target. Timing alone does not establish a correct motion label.</text>
+</g>
+</svg>
