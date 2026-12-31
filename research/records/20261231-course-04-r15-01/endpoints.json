@@ -1,0 +1,63 @@
+{
+  "points": {
+    "256": {
+      "readers": 2,
+      "hit": 0,
+      "miss": 2,
+      "abstain": 0,
+      "unavailable": 0,
+      "interior_pixels": 534,
+      "exact_mask_pixels": null,
+      "exact_mask_clicks": null
+    },
+    "320": {
+      "readers": 2,
+      "hit": 1,
+      "miss": 1,
+      "abstain": 0,
+      "unavailable": 0,
+      "interior_pixels": 690,
+      "exact_mask_pixels": null,
+      "exact_mask_clicks": null
+    },
+    "384": {
+      "readers": 2,
+      "hit": 0,
+      "miss": 2,
+      "abstain": 0,
+      "unavailable": 0,
+      "interior_pixels": 458,
+      "exact_mask_pixels": 5909,
+      "exact_mask_clicks": 2
+    },
+    "0": {
+      "readers": 2,
+      "hit": 2,
+      "miss": 0,
+      "abstain": 0,
+      "unavailable": 0,
+      "interior_pixels": 110,
+      "exact_mask_pixels": 915,
+      "exact_mask_clicks": 2
+    }
+  },
+  "pairs": {
+    "256-320": {
+      "same_reports": 2,
+      "both_hits_and_same": 0,
+      "joint": false
+    },
+    "320-384": {
+      "same_reports": 2,
+      "both_hits_and_same": 0,
+      "joint": false
+    }
+  },
+  "distinct_pairs": 2,
+  "last_p6_geometry_view": 375,
+  "prompts": 8,
+  "known_literal_track_labels": 33,
+  "unresolved_suppressed_building_tracks": 4,
+  "shown_anchors": 20,
+  "anchor_with_context": 19
+}

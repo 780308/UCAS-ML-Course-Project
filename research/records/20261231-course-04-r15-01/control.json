@@ -1,0 +1,104 @@
+{
+  "strict_control": false,
+  "pilot_admitted": false,
+  "tracking_content_equal": true,
+  "directions": 13,
+  "propagation_points": 1200,
+  "promotions": 0,
+  "cache_files_per_version": 1537,
+  "files": {
+    "frames": {
+      "files": 30,
+      "changed": 0
+    },
+    "tracking_frames": {
+      "files": 150,
+      "changed": 0
+    },
+    "masks": {
+      "files": 1293,
+      "changed": 0
+    },
+    "depth": {
+      "files": 30,
+      "changed": 0
+    },
+    "pose": {
+      "files": 30,
+      "changed": 30
+    }
+  },
+  "changed_cameras": 30,
+  "changed_coordinates": 262,
+  "masked_centroids_reproduced_exactly": [
+    262,
+    262
+  ],
+  "maximum_reference_depth_delta_model_m": 1.9453125,
+  "maximum_camera_translation_delta_model_m": 0.01205702746641841,
+  "maximum_visible_centroid_delta_model_m": 0.021774682455863562,
+  "qa_exact_regeneration": [
+    21,
+    21
+  ],
+  "tasks": {
+    "T1": {
+      "matched": 7,
+      "lost": 0,
+      "new": 0,
+      "changed": {
+        "id": 7,
+        "question": 0,
+        "answer": 0,
+        "options": 0,
+        "metadata": 0
+      }
+    },
+    "T2": {
+      "matched": 0,
+      "lost": 0,
+      "new": 0,
+      "changed": {
+        "id": 0,
+        "question": 0,
+        "answer": 0,
+        "options": 0,
+        "metadata": 0
+      }
+    },
+    "T3": {
+      "matched": 14,
+      "lost": 0,
+      "new": 0,
+      "changed": {
+        "id": 14,
+        "question": 0,
+        "answer": 0,
+        "options": 0,
+        "metadata": 14
+      },
+      "max_absolute_change": {
+        "angle_deg": 0.13818246045670435,
+        "horizontal_displacement_model_m": 0.005936605913615445,
+        "vector_delta_model_m": 0.006236800343688694,
+        "coherence": 0.0008383869253466569
+      },
+      "crossed_filter": 0
+    },
+    "T4": {
+      "matched": 0,
+      "lost": 0,
+      "new": 0,
+      "changed": {
+        "id": 0,
+        "question": 0,
+        "answer": 0,
+        "options": 0,
+        "metadata": 0
+      }
+    }
+  },
+  "positions_changed": 21,
+  "train_row_multiset_equal": true,
+  "train_order_equal": false
+}

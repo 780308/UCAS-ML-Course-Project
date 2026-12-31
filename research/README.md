@@ -1,3 +1,9 @@
+# Evidence-based construction of spatial QA training data
+
+[Course 04 r15](records/20261231-course-04-r15-01/REPORT.md) · [Protocol](records/20261231-course-04-r15-01/protocol.md) · [Paired method handoff](records/20261231-course-04-r15-01/next.md) · [Shared-cache interface](src/course_r15_reference.py) · [Training-input probe](src/course_r15_loader.py)
+
+The [delivery rule](../AGENTS.md#start-here) applies before starting any new experiment. Measure distinct supported examples while preserving the baseline, fixed budget and final model comparison. Keep answer-only edits separate. Historical studies below retain their original scope.
+
 # Viewer-relative answer correction
 
 The [A/B/C preparation protocol](ANSWER_CORRECTION.md) follows the [closed human audit](records/20261215-viewer-audit-01-r02.md). The [CPU rehearsal](records/20261216-answer-correction-prep-01.md) exercises matching, export checks and paired scoring on synthetic data. Formal training remains pending. This work lives on `research/viewer-answer-correction`.

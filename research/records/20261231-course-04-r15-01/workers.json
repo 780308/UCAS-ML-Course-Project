@@ -1,0 +1,98 @@
+{
+  "V03 recovery": {
+    "valid": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 45,
+      "T4": 0
+    },
+    "selected": {
+      "T1": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T2": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T3": {
+        "rows": 45,
+        "distinct": 45,
+        "timed": 3,
+        "timed_units": 2
+      },
+      "T4": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      }
+    },
+    "passes": 13,
+    "promotions": 1,
+    "grid_points": 1200,
+    "technical": {
+      "tracking_frames": 150,
+      "geometry_frames": 30,
+      "tracking_masks": 452,
+      "geometry_observations": 88,
+      "tracks": 21,
+      "geometry_tracks": 18,
+      "valid_depth_fraction_min": 0.7584635416666666,
+      "valid_reference_depth_fraction_min": 0.9956640625,
+      "pose_orthogonality_error_max": 5.245056858603198e-07
+    }
+  },
+  "V01 regression": {
+    "valid": {
+      "T1": 7,
+      "T2": 0,
+      "T3": 14,
+      "T4": 0
+    },
+    "selected": {
+      "T1": {
+        "rows": 7,
+        "distinct": 7,
+        "timed": 1,
+        "timed_units": 1
+      },
+      "T2": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T3": {
+        "rows": 14,
+        "distinct": 14,
+        "timed": 1,
+        "timed_units": 1
+      },
+      "T4": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      }
+    },
+    "passes": 13,
+    "promotions": 0,
+    "grid_points": 1200,
+    "technical": {
+      "tracking_frames": 150,
+      "geometry_frames": 30,
+      "tracking_masks": 1293,
+      "geometry_observations": 262,
+      "tracks": 32,
+      "geometry_tracks": 31,
+      "valid_depth_fraction_min": 0.7696842447916666,
+      "valid_reference_depth_fraction_min": 0.9956640625,
+      "pose_orthogonality_error_max": 4.0057480808270357e-07
+    }
+  }
+}

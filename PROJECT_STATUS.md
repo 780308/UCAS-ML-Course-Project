@@ -1,8 +1,18 @@
 # Project status
 
-Updated 2026-12-28, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
+Updated 2026-12-31, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
-## Current action · 2026-12-28 · Phase 4
+## Current action · 2026-12-31 · Phase 4 · Course-04 r15-1.0
+
+**Preserve the instructor baseline.** The same development cache yielded 30 baseline rows and three shared rows after candidate verification, with zero additions. The local model marked all 20 candidates compatible. Deterministic uniqueness checks left exactly the same four provisional targets as before. All 27 losses had a same-category rival. Ten also lacked a required view. Timed units fell from ten to two. Neither motion pair passed both independent AI endpoint checks. These counts measure coverage and localization, with no certification of answer quality.
+
+**Use a shared, authenticated perception cache per input.** A narrow tracking intervention recovered V03. V01 completed with zero interventions and the same 21 questions and answers, but altered pose evidence, identifiers and ordering failed the exact control. The five yield positions were never started. From 160 screened files, 73 remain related training-side candidates including six locked method positions across five provisional blocks. Independent source groups remain unverified. No formal examples were released.
+
+**Next decision.** Register one bounded, paired comparison of M0 with an additive binding method on those six positions after verifying source isolation and the synthetic controls. Do not transfer the all-positive verifier unchanged or introduce a treatment-only tracker repair. Blind-review shared records once and measure net distinct supported units and costs. Test the [formal loader](research/records/20261231-course-04-r15-01/loader.md) in the course environment before training. No new trial, formal training or evaluation has started.
+
+[Report](research/records/20261231-course-04-r15-01/REPORT.md) · [Report note](research/records/20261231-course-04-r15-01/REPORT.md#report-note) · [Run and review](research/records/20261231-course-04-r15-01/REPLAY.md) · [Method](research/records/20261231-course-04-r15-01/method.json) · [Flow](research/records/20261231-course-04-r15-01/flow.csv) · [Supply](research/records/20261231-course-04-r15-01/supply.json) · [Control](research/records/20261231-course-04-r15-01/control.json) · [Next comparison](research/records/20261231-course-04-r15-01/next.md) · [Checksums](research/records/20261231-course-04-r15-01/SHA256SUMS)
+
+## Historical action · 2026-12-28 · Phase 4
 
 [Motion direction diagnostic](research/records/20261228-course-03.md) · [Agreement and conflicts](research/records/20261228-course-03.csv) · [Visual checks](research/records/20261228-course-03-visual.csv) · [Report note](research/records/20261228-course-03.md#report-note)
 

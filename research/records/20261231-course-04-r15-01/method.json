@@ -1,0 +1,189 @@
+{
+  "verifier": {
+    "all": {
+      "n": 20,
+      "bound": 4,
+      "model_entities": {
+        "intact": 20
+      },
+      "malformed": 0,
+      "text_guard_flags_among_non_abstentions": 0,
+      "model_verdicts": {
+        "compatible": 20,
+        "incompatible": 0,
+        "abstain": 0
+      }
+    },
+    "P6": {
+      "n": 11,
+      "bound": 0,
+      "model_entities": {
+        "intact": 11
+      },
+      "malformed": 0,
+      "text_guard_flags_among_non_abstentions": 0,
+      "model_verdicts": {
+        "compatible": 11,
+        "incompatible": 0,
+        "abstain": 0
+      }
+    }
+  },
+  "prompt_disposition": {
+    "bound": 4,
+    "multiple": 2,
+    "missing_anchor": 2
+  },
+  "device": "cpu",
+  "flow": {
+    "M0": {
+      "T1": {
+        "rows": 8,
+        "distinct": 8,
+        "timed": 3,
+        "timed_units": 3
+      },
+      "T2": {
+        "rows": 18,
+        "distinct": 18,
+        "timed": 6,
+        "timed_units": 6
+      },
+      "T3": {
+        "rows": 3,
+        "distinct": 3,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T4": {
+        "rows": 1,
+        "distinct": 1,
+        "timed": 1,
+        "timed_units": 1
+      }
+    },
+    "M2": {
+      "T1": {
+        "rows": 2,
+        "distinct": 2,
+        "timed": 1,
+        "timed_units": 1
+      },
+      "T2": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T3": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T4": {
+        "rows": 1,
+        "distinct": 1,
+        "timed": 1,
+        "timed_units": 1
+      }
+    },
+    "shared": {
+      "T1": {
+        "rows": 2,
+        "distinct": 2,
+        "timed": 1,
+        "timed_units": 1
+      },
+      "T2": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T3": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T4": {
+        "rows": 1,
+        "distinct": 1,
+        "timed": 1,
+        "timed_units": 1
+      }
+    },
+    "lost": {
+      "T1": {
+        "rows": 6,
+        "distinct": 6,
+        "timed": 2,
+        "timed_units": 2
+      },
+      "T2": {
+        "rows": 18,
+        "distinct": 18,
+        "timed": 6,
+        "timed_units": 6
+      },
+      "T3": {
+        "rows": 3,
+        "distinct": 3,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T4": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      }
+    },
+    "new": {
+      "T1": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T2": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T3": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      },
+      "T4": {
+        "rows": 0,
+        "distinct": 0,
+        "timed": 0,
+        "timed_units": 0
+      }
+    }
+  },
+  "valid_equals_selected": true,
+  "first_loss": {
+    "competition": 17,
+    "unshown_target_time": 10
+  },
+  "runtime": {
+    "cpu_exit": 0,
+    "cpu_wall_s": 4087.36,
+    "cpu_rss_kib": 36359040,
+    "cpu_requests_completed": 20,
+    "full_pass_compute_s": 4078.23,
+    "full_pass_requests": 20,
+    "request_s_sum": 4073.32,
+    "request_s_max": 266.78,
+    "generated_tokens": 1522,
+    "input_tokens": 38831,
+    "gpu_allocated_bytes": null,
+    "gpu_reserved_bytes": null
+  }
+}

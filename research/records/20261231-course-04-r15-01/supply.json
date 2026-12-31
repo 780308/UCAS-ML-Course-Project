@@ -1,0 +1,65 @@
+{
+  "course_revision": "6d4537e3f816eb92e941a938a8d62a515fa4deb1",
+  "selection_seed": 42,
+  "archive_bytes_verified": 3148983283,
+  "archive_member_digests_verified": 160,
+  "kit_entries_verified": 11,
+  "screen_internal_pairs": 12720,
+  "screen_prior_source_pairs": 320,
+  "screen_control_pairs": 2,
+  "screen_unique_members_flagged": 43,
+  "screen_components_including_external_nodes": 121,
+  "match_to_known_protected_digests": 0,
+  "verified_independent_groups": 0,
+  "course_members_with_approximate_parent_interval": 40,
+  "course_members_with_verified_parent_route_and_absolute_interval": 0,
+  "source_decisions": {
+    "possible_internal_scene_overlap": 1,
+    "possible_prior_source_overlap": 1,
+    "previous_20_source_register": 20,
+    "prior_source": 40,
+    "r11_five_position_register": 5,
+    "related_candidate": 73,
+    "reserved": 20
+  },
+  "training_side_related_candidates": 73,
+  "method_reserved": 6,
+  "pilot_reserved": 5,
+  "method_provisional_blocks": 5,
+  "pilot_provisional_blocks": 5,
+  "unallocated_related_candidates": 62,
+  "formal_training_release": 0,
+  "formal_eligible_clip_count": null,
+  "anonymous_training_side_blocks": [
+    {
+      "block": 1,
+      "candidates": 14,
+      "method": 1,
+      "pilot": 1
+    },
+    {
+      "block": 2,
+      "candidates": 14,
+      "method": 1,
+      "pilot": 1
+    },
+    {
+      "block": 3,
+      "candidates": 15,
+      "method": 1,
+      "pilot": 1
+    },
+    {
+      "block": 4,
+      "candidates": 15,
+      "method": 1,
+      "pilot": 1
+    },
+    {
+      "block": 5,
+      "candidates": 15,
+      "method": 2,
+      "pilot": 1
+    }
+  ]
+}

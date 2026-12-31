@@ -4,6 +4,10 @@ Copy to `research/records/<run-id>.md`. Use English and replace placeholders. Ke
 
 ## Question and controls
 
+- Direct delivery objective from [AGENTS.md](../../AGENTS.md), tangible output, next decision and acceptance criteria
+- Time and compute budget, stopping rule and fallback, including time reserved for independent review
+- Training-side development or independent comparison, related groups, disclosure and release status
+
 - Purpose, hypothesis, comparison, controlled variables and success criterion
 - Applicable course release, evaluation protocol, split version and frozen test boundary
 - Start and end with timezone, operator, platform and allocation

@@ -1,0 +1,4 @@
+job,exit,verdict,start_local,end_local,driver_s,timed_process_s,peak_rss_kib,gpu_sampled_peak_mib,torch_peak_allocated_bytes,torch_peak_reserved_bytes,worker_disk_delta_bytes,trace_events,release_free_mib
+V03 trace,1,fault reproduced,2026-12-31T15:27:50+08:00,2026-12-31T15:31:11+08:00,201,181.62,8705880,19261,16963579392,19675480064,91500544,6294,24076
+V03 recovery,0,technical pass,2026-12-31T17:01:59+08:00,2026-12-31T17:06:44+08:00,285,244.72,16673836,21647,16963579392,22127050752,329994240,7811,24076
+V01 regression,0,strict refusal,2026-12-31T17:07:03+08:00,2026-12-31T17:11:58+08:00,295,250.69,16635280,19293,16963579392,19709034496,347521024,8252,24076

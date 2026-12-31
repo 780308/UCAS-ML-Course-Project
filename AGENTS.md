@@ -4,6 +4,14 @@
 
 This repository studies how video selection, annotation quality and training data construction affect spatial understanding under a fixed fine-tuning budget and evaluation protocol. Use the pedestrian-view Video-QA track. Preserve the instructor implementation as the baseline.
 
+**Course delivery comes first.** Every new experiment must directly advance at least one of the following objectives.
+
+1. Implementing or validating a usable improvement to the annotation or training-data construction method.
+2. Constructing the required 1,000 distinct training examples.
+3. Preparing, training or evaluating the final course model.
+
+Before starting an experiment, identify its concrete deliverable, the decision it enables, its acceptance criteria, resource budget and stopping condition. Defer investigations without a direct contribution to these objectives to limitations or future work. Prioritize completing at least one valid formal fine-tuning and evaluation cycle. Keep the model, training data, evaluation results and report in the delivery plan. The formal dataset size is a requirement at training time. Do not lower evidence standards to meet it during method development.
+
 - At the start of a new conversation, read `PROJECT_STATUS.md`, check `.codex/config.toml` and the relevant roles, inspect `git status --short --branch` and `git rev-parse HEAD`, then read the sources needed for the request. Respect any closer directory instructions. Keep startup proportionate to the task.
 - Speak Chinese with the student. Introduce important terms in English at first use. **Write all new project configuration, documentation, comments and records in English.** Use English identifiers. Follow course formats for submissions and preserve original source material.
 - Give a short plan for complex tasks. Proceed autonomously within authorized scope. Diagnose failures, fix them and retest. Explain consequential trade-offs and the underlying ML or vision principle at an undergraduate level. Evaluate proposals critically.
@@ -60,7 +68,7 @@ The owner authorized a Git commit and push to [780308/UCAS-ML-Course-Project](ht
 
 ## Environment and compute
 
-1. Recheck `df -h`, quota, available RAM, `nvidia-smi` and scheduler/allocation policy before each experiment. Idle cards do not imply permission. Preserve scheduler visibility. Otherwise bind one allocated GPU with `CUDA_VISIBLE_DEVICES` and use its logical `cuda:0`. Never take all cards, kill others' processes or change system CUDA, drivers, networking or server policy.
+1. Recheck `df -h`, quota, available RAM, `nvidia-smi` and scheduler/allocation policy before each experiment. Preserve scheduler visibility and respect local allocations. On the lab host the owner allows parallel workers on any genuinely idle cards accessible under those rules. For each device lock its UUID, check three times five seconds apart and again immediately before launch. Require no compute process, zero utilization and over 23,500 MiB free on a 4090. Bind one device per worker with `CUDA_VISIBLE_DEVICES` and use logical `cuda:0`. Use separate inputs, caches, logs and temporary directories. Verify release. Never kill other users' processes or change system CUDA, drivers, networking or server policy.
 2. Use a dedicated Conda environment. Match the current README, `pyproject.toml` and `scripts/setup_course_env.sh` in `spatial_pipeline/`. Check the active interpreter, Python, PyTorch, CUDA wheel/runtime, driver, Torchvision, xFormers and model dependencies. Keep base and other environments intact. The setup script checks CUDA, so allocate first. Save actual versions, `pip check` results and import tests.
 3. Prefer verified cached weights. Check official license terms and access rights separately. Compare sources and revisions with `spatial_pipeline/scripts/prepare_models.py`. It checks a pinned SHA-256 for SAM 3.1, records a local hash for MoGe and records file sizes for Qwen and DA3. Keep per-file hashes, compare with trusted digests where available and flag anything lacking independent verification.
 4. Start with one authorized 30-second RGB clip on one allocated RTX 4090. Measure stage-level peak VRAM, wall time and disk growth. Do not assume 24 GB suffices. Scale only after inspecting output quality and resource headroom. Check multi-GPU support first. Prefer independent video shards with distinct inputs, outputs, logs and temporary paths. Reconcile duplicates and global sampling caps across shards.
@@ -81,6 +89,8 @@ Use `spatial_pipeline/` as the working directory for course commands. `configs/c
 | T4 Ego-motion | Compare the initial and final travel headings of the horizontal camera translation path and check intervening turns | Inspect pose drift, coverage, low travel, rotation in place and complex paths. |
 
 Record provenance, license, source ID, SHA-256, time ranges and near-duplicate groups. Freeze splits by original video or independent scene before selection. Keep adjacent clips, re-encodes and matching scenes together. Keep tests isolated from selection, thresholds, tuning and training. Track per-task counts, rejection reasons, failures, QA IDs, reviewer decisions and separate AI and human review status. Inspect evidence and masks using `view_results.py` and the canonical metadata. Check that the exact RGB frames seen by the fine-tuned model support the reference and queried time interval. The two-frame demo only checks the training workflow.
+
+The owner permits previously unexposed, screened, non-overlapping clips related to development material as training-side candidates. Keep the entire related group on that side. Keep protected, exposed, conflicting or uncleared content out. Reserve independent comparison sources by connected group. Where independence is unverified, a frozen paired method trial is internal development evidence only. Keep training release and method eligibility separate.
 
 ## Acceptance and transfer
 

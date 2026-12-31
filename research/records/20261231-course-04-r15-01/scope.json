@@ -1,0 +1,20 @@
+{
+  "unresolved_suppression_bindings": 1,
+  "unresolved_suppression_rows": 0,
+  "prose_guard_binding_flags": 0,
+  "prose_guard_row_flags": 0,
+  "distinct_detail_panels": 20,
+  "competitor_reports": {
+    "none": 20
+  },
+  "P6_distinct_evidence_strings": 2,
+  "P6_most_frequent_string_count": 10,
+  "conditions_among_lost": {
+    "missing_view_0_competition_1": 17,
+    "missing_view_1_competition_1": 10
+  },
+  "baseline_eligible_tracks": 4,
+  "same_provisional_binding_set_as_baseline": true,
+  "missing_view_among_timed_losses": 0,
+  "different_phrase_same_category_at_query_among_losses": 27
+}
