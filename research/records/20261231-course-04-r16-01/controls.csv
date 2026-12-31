@@ -1,0 +1,11 @@
+case,backend,input_tokens,visual_tokens,pair_action,gpu_run
+instruction,7b,480,432,separate_smoke,yes
+stress,7b,3584,3468,separate_smoke,yes
+within_limit,7b,461,432,eligible,no
+one_arm_over_limit,7b,4147,3468,exclude_both,no
+fixture_assembly,7b,1440,1128,eligible,no
+instruction,8b,469,432,separate_smoke,no
+stress,8b,3584,2883,separate_smoke,no
+within_limit,8b,329,300,eligible,no
+one_arm_over_limit,8b,3379,2700,exclude_both,no
+fixture_assembly,8b,1161,860,eligible,no

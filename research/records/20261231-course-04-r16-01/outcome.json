@@ -1,0 +1,152 @@
+{
+  "run": "20261231-course-04-r16-01",
+  "protocol": "r16-1.0",
+  "status": "blocked_before_footage",
+  "cause": "incomplete_8b_checkpoint",
+  "started": "2026-12-31T18:51:23+08:00",
+  "registered": "2026-12-31T18:52:24+08:00",
+  "schedule_frozen": "2026-12-31T18:55:30.450291+08:00",
+  "transfer_stopped": "2026-12-31T19:35:42.564973+08:00",
+  "inventory_closed": "2026-12-31T19:35:45+08:00",
+  "seconds_to_inventory": 2662,
+  "registration_sha256": "b04d1ce2f3712f64e021b52fd6dc92a2264758f79ba71db127a320de99e4169e",
+  "source_receipts": {
+    "registered": 6,
+    "blocks": 5,
+    "model_files": 18,
+    "source_allocation_authenticated_before_stage": true,
+    "archive_rehashed_here": false,
+    "stock_tree": "53ccd4628c73463012c990ac17b09b05dceb9a72",
+    "technical_acceptance": "r11_checkpoint",
+    "seconds": 9.30394387000706
+  },
+  "course_material": {
+    "slots_unstarted": 6,
+    "slots_staged": 0,
+    "perception_runs": 0,
+    "registered_blocks": 5,
+    "real_requests": 0,
+    "real_visual_reviews": 0,
+    "real_visual_seconds": 0,
+    "paired_dataset_created": false
+  },
+  "model_preparation": {
+    "weight_progress": {
+      "at": "2026-12-31T19:35:45+08:00",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "expected_bytes": 17534339512,
+      "retained_bytes": 7239482824,
+      "sha256_verified_shards": 1,
+      "shards": [
+        {
+          "shard": 1,
+          "expected_bytes": 4902275944,
+          "resumable_or_verified_bytes": 2857222144,
+          "allocated_bytes": 2857398272,
+          "full_sha256_verified": false
+        },
+        {
+          "shard": 2,
+          "expected_bytes": 4915962496,
+          "resumable_or_verified_bytes": 833470464,
+          "allocated_bytes": 833560576,
+          "full_sha256_verified": false
+        },
+        {
+          "shard": 3,
+          "expected_bytes": 4999831048,
+          "resumable_or_verified_bytes": 832520192,
+          "allocated_bytes": 832593920,
+          "full_sha256_verified": false
+        },
+        {
+          "shard": 4,
+          "expected_bytes": 2716270024,
+          "resumable_or_verified_bytes": 2716270024,
+          "allocated_bytes": 2716282880,
+          "full_sha256_verified": true
+        }
+      ]
+    },
+    "headers_only_at_first_check": {
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "git_blobs": 11,
+      "tensors": 750,
+      "parameters": 8767123696,
+      "bf16_bytes": 17534247392,
+      "expected_file_bytes": 17534339512,
+      "tensors_per_shard": [
+        109,
+        142,
+        137,
+        362
+      ],
+      "native_meta_shapes_match": true,
+      "header_only": true,
+      "verified_shards": 0,
+      "complete": false
+    }
+  },
+  "synthetic_smoke_7b": {
+    "input": 3584,
+    "generated": 512,
+    "gpu_peak_mib": 18071,
+    "free_after_mib": 24076,
+    "host_max_rss_kib": 5048172,
+    "wall_seconds": 22.086,
+    "wrapper_timed_command_seconds": 27.5,
+    "shell_elapsed_seconds": 27.718438,
+    "loading_seconds": 4.377,
+    "generation_seconds": [
+      0.962,
+      14.153
+    ],
+    "torch_peak_allocated_bytes": 17458589696,
+    "torch_peak_reserved_bytes": 18433966080
+  },
+  "synthetic_smoke_8b_gpu": null,
+  "synthetic_review": {
+    "lock_times": [
+      "2026-12-31T19:10:36.781805+08:00",
+      "2026-12-31T19:12:20.311439+08:00"
+    ],
+    "coverage": [
+      8,
+      61
+    ],
+    "both_verified": true,
+    "stages": [
+      "uncertain",
+      "judged"
+    ],
+    "evidence_scope": "synthetic_procedure_only"
+  },
+  "tests": {
+    "local_pass": 361,
+    "local_warnings": 3,
+    "portable_pass": 133,
+    "portable_skip": 1,
+    "overlapping_suites": true
+  },
+  "empirical_effects": {
+    "M1-M0": {
+      "supported_change": null,
+      "lower": null,
+      "upper": null,
+      "accepted": false
+    },
+    "M2-M0": {
+      "supported_change": null,
+      "lower": null,
+      "upper": null,
+      "accepted": false
+    },
+    "M2-M1": {
+      "supported_change": null,
+      "lower": null,
+      "upper": null,
+      "accepted": false
+    }
+  },
+  "decision": "keep_M0_pending_evidence"
+}

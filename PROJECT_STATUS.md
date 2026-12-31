@@ -2,7 +2,18 @@
 
 Updated 2026-12-31, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
-## Current action · 2026-12-31 · Phase 4 · Course-04 r15-1.0
+## Current action · 2026-12-31 · Phase 4 · Course-04 r16-1.0
+
+**Complete and verify the 8B checkpoint before starting a paired GPU window.** The [registered experiment](research/records/20261231-course-04-r16-01/protocol.md) stopped at the missing checkpoint receipt. All six method slots in five provisional blocks remain unopened. No real M0, M1 or M2 yield, binding or visual-support result exists. Keep the instructor generator as the comparator.
+
+**Deployment evidence.** The original 7B verifier completed a 3,584-input and 512-output synthetic stress test on an idle RTX 4090. Sampled peak usage was 18,071 MiB and release was verified. Both processors handled identical synthetic inputs with a common budget check. The 8B tensor names and shapes matched the installed model class. Its GPU fit and inference remain untested. The isolated, two-stage visual handoff used only synthetic material.
+
+**Next decision.** Resume the preserved transfer in a separate preparation window. Require all four upstream hashes and fresh device checks for both backends before opening the same six slots under a new run ID. Keep the paired comparison internal to training-side development. Protect E0 and E1.
+
+[Report](research/records/20261231-course-04-r16-01/REPORT.md) · [Report note](research/records/20261231-course-04-r16-01/REPORT.md#report-note) · [Run and review](research/records/20261231-course-04-r16-01/REPLAY.md) · [Evidence](research/records/20261231-course-04-r16-01/outcome.json) · [Unstarted slots](research/records/20261231-course-04-r16-01/flow.csv) · [Checksums](research/records/20261231-course-04-r16-01/SHA256SUMS)
+
+
+## Historical action · 2026-12-31 · Phase 4 · Course-04 r15-1.0
 
 **Preserve the instructor baseline.** The same development cache yielded 30 baseline rows and three shared rows after candidate verification, with zero additions. The local model marked all 20 candidates compatible. Deterministic uniqueness checks left exactly the same four provisional targets as before. All 27 losses had a same-category rival. Ten also lacked a required view. Timed units fell from ten to two. Neither motion pair passed both independent AI endpoint checks. These counts measure coverage and localization, with no certification of answer quality.
 
