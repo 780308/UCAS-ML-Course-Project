@@ -1,0 +1,16 @@
+scope,stage,contexts,sessions,distinct_pages_within_sessions,session_sum_s,observed_union_s
+method,eight,10,10,57,1332.83,1213.19
+method,film,10,10,360,10832.98,6273.38
+method,technical,5,5,78,1019.43,1019.43
+method,regions,3,3,25,570.7,570.7
+method,all,18,28,520,13755.94,7375.95
+production,eight,12,12,98,1283.76,983.58
+production,film,12,12,430,6382.3,3463.08
+production,technical,6,6,97,842.81,842.81
+production,regions,0,0,0,0,0.0
+production,all,18,30,625,8508.86,4446.14
+all,eight,22,22,155,2616.59,2196.77
+all,film,22,22,790,17215.28,9607.35
+all,technical,11,11,175,1862.24,1862.24
+all,regions,3,3,25,570.7,570.7
+all,all,36,58,1145,22264.8,10629.21

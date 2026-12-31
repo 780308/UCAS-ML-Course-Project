@@ -1,0 +1,486 @@
+{
+  "additional_holds": 0,
+  "admission_cutoff": "2027-01-01T06:15:00+08:00",
+  "admitted": [
+    1
+  ],
+  "by_pack": [
+    {
+      "available_units": 7,
+      "batch": 1,
+      "completed": "2027-01-01T06:16:03+08:00",
+      "dispositions": {
+        "graded": 7,
+        "strict": 0,
+        "withheld": 1
+      },
+      "grades": {
+        "A": 1,
+        "B": 7,
+        "C": 0
+      },
+      "groups": 8,
+      "opened": "2027-01-01T05:53:41+08:00",
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 0,
+        "U": 7,
+        "X": 1
+      },
+      "rows": 8,
+      "sources": 2,
+      "strict_units": 0,
+      "units": 8
+    }
+  ],
+  "combined_access": {
+    "contexts": 40,
+    "distinct_pages_within_sessions": 1275,
+    "observed_union_s": 11648.05,
+    "scope": "all",
+    "session_sum_s": 23550.88,
+    "sessions": 64,
+    "stage": "all"
+  },
+  "core_reviewed": 33,
+  "cumulative": {
+    "available_units": 185,
+    "dispositions": {
+      "graded": 772,
+      "strict": 4,
+      "withheld": 69
+    },
+    "grades": {
+      "A": 80,
+      "B": 178,
+      "C": 587
+    },
+    "groups": 75,
+    "outcomes": {
+      "C": 0,
+      "K": 4,
+      "P": 804,
+      "U": 31,
+      "X": 6
+    },
+    "rows": 845,
+    "sources": 13,
+    "strict_units": 4,
+    "units": 205
+  },
+  "cumulative_by_task": {
+    "T1": {
+      "available_units": 60,
+      "dispositions": {
+        "graded": 150,
+        "strict": 0,
+        "withheld": 0
+      },
+      "grades": {
+        "A": 2,
+        "B": 39,
+        "C": 109
+      },
+      "groups": 33,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 138,
+        "U": 12,
+        "X": 0
+      },
+      "rows": 150,
+      "sources": 12,
+      "strict_units": 0,
+      "units": 60
+    },
+    "T2": {
+      "available_units": 30,
+      "dispositions": {
+        "graded": 60,
+        "strict": 0,
+        "withheld": 6
+      },
+      "grades": {
+        "A": 0,
+        "B": 22,
+        "C": 44
+      },
+      "groups": 5,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 56,
+        "U": 9,
+        "X": 1
+      },
+      "rows": 66,
+      "sources": 4,
+      "strict_units": 0,
+      "units": 36
+    },
+    "T3": {
+      "available_units": 86,
+      "dispositions": {
+        "graded": 557,
+        "strict": 0,
+        "withheld": 63
+      },
+      "grades": {
+        "A": 70,
+        "B": 116,
+        "C": 434
+      },
+      "groups": 28,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 608,
+        "U": 7,
+        "X": 5
+      },
+      "rows": 620,
+      "sources": 12,
+      "strict_units": 0,
+      "units": 100
+    },
+    "T4": {
+      "available_units": 9,
+      "dispositions": {
+        "graded": 5,
+        "strict": 4,
+        "withheld": 0
+      },
+      "grades": {
+        "A": 8,
+        "B": 1,
+        "C": 0
+      },
+      "groups": 9,
+      "outcomes": {
+        "C": 0,
+        "K": 4,
+        "P": 2,
+        "U": 3,
+        "X": 0
+      },
+      "rows": 9,
+      "sources": 9,
+      "strict_units": 4,
+      "units": 9
+    }
+  },
+  "cumulative_outcomes_by_disposition": {
+    "graded": {
+      "C": 0,
+      "K": 0,
+      "P": 741,
+      "U": 31,
+      "X": 0
+    },
+    "strict": {
+      "C": 0,
+      "K": 4,
+      "P": 0,
+      "U": 0,
+      "X": 0
+    },
+    "withheld": {
+      "C": 0,
+      "K": 0,
+      "P": 63,
+      "U": 0,
+      "X": 6
+    }
+  },
+  "extra_by_task": {
+    "T1": {
+      "available_units": 3,
+      "dispositions": {
+        "graded": 3,
+        "strict": 0,
+        "withheld": 0
+      },
+      "grades": {
+        "A": 0,
+        "B": 3,
+        "C": 0
+      },
+      "groups": 3,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 0,
+        "U": 3,
+        "X": 0
+      },
+      "rows": 3,
+      "sources": 2,
+      "strict_units": 0,
+      "units": 3
+    },
+    "T2": {
+      "available_units": 1,
+      "dispositions": {
+        "graded": 1,
+        "strict": 0,
+        "withheld": 0
+      },
+      "grades": {
+        "A": 0,
+        "B": 1,
+        "C": 0
+      },
+      "groups": 1,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 0,
+        "U": 1,
+        "X": 0
+      },
+      "rows": 1,
+      "sources": 1,
+      "strict_units": 0,
+      "units": 1
+    },
+    "T3": {
+      "available_units": 2,
+      "dispositions": {
+        "graded": 2,
+        "strict": 0,
+        "withheld": 1
+      },
+      "grades": {
+        "A": 0,
+        "B": 3,
+        "C": 0
+      },
+      "groups": 3,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 0,
+        "U": 2,
+        "X": 1
+      },
+      "rows": 3,
+      "sources": 2,
+      "strict_units": 0,
+      "units": 3
+    },
+    "T4": {
+      "available_units": 1,
+      "dispositions": {
+        "graded": 1,
+        "strict": 0,
+        "withheld": 0
+      },
+      "grades": {
+        "A": 1,
+        "B": 0,
+        "C": 0
+      },
+      "groups": 1,
+      "outcomes": {
+        "C": 0,
+        "K": 0,
+        "P": 0,
+        "U": 1,
+        "X": 0
+      },
+      "rows": 1,
+      "sources": 1,
+      "strict_units": 0,
+      "units": 1
+    }
+  },
+  "formal_gap": 1000,
+  "formal_released": 0,
+  "frozen_order": "First non-core pack from each batch in order",
+  "held_groups": 5,
+  "inspection_videos": 13,
+  "net_strict": 0,
+  "new_reviewed_groups": 5,
+  "new_reviewed_units": 8,
+  "new_strict": 0,
+  "pilot": 4,
+  "previous_strict": 4,
+  "review_union": {
+    "available_units": 35,
+    "dispositions": {
+      "graded": 31,
+      "strict": 4,
+      "withheld": 6
+    },
+    "grades": {
+      "A": 6,
+      "B": 18,
+      "C": 17
+    },
+    "groups": 33,
+    "outcomes": {
+      "C": 0,
+      "K": 4,
+      "P": 0,
+      "U": 31,
+      "X": 6
+    },
+    "rows": 41,
+    "sources": 13,
+    "strict_units": 4,
+    "units": 41
+  },
+  "schema": "r17-supplement-1",
+  "scope": "Training-side supplemental reviews only",
+  "strict_gap": 996,
+  "supplement": {
+    "available_units": 7,
+    "dispositions": {
+      "graded": 7,
+      "strict": 0,
+      "withheld": 1
+    },
+    "grades": {
+      "A": 1,
+      "B": 7,
+      "C": 0
+    },
+    "groups": 8,
+    "outcomes": {
+      "C": 0,
+      "K": 0,
+      "P": 0,
+      "U": 7,
+      "X": 1
+    },
+    "rows": 8,
+    "sources": 2,
+    "strict_units": 0,
+    "units": 8
+  },
+  "supplementary_access": {
+    "contexts": 4,
+    "distinct_pages_within_sessions": 130,
+    "observed_union_s": 1018.83,
+    "scope": "all",
+    "session_sum_s": 1286.08,
+    "sessions": 6,
+    "stage": "all"
+  },
+  "supplementary_transitions": {
+    "T1": {
+      "both_uncertain": 6,
+      "different_supported": 0,
+      "eight_A": 0,
+      "eight_U": 6,
+      "eight_X": 0,
+      "film_A": 0,
+      "film_U": 6,
+      "film_X": 0,
+      "incomplete": 0,
+      "involves_defect": 0,
+      "items": 3,
+      "lost_to_uncertain": 0,
+      "motion_checked": 0,
+      "motion_confirmed": 0,
+      "new_from_uncertain": 0,
+      "same_all_four": 0,
+      "same_supported": 0,
+      "technical_A": 0,
+      "technical_U": 3,
+      "technical_X": 0
+    },
+    "T2": {
+      "both_uncertain": 2,
+      "different_supported": 0,
+      "eight_A": 0,
+      "eight_U": 2,
+      "eight_X": 0,
+      "film_A": 0,
+      "film_U": 2,
+      "film_X": 0,
+      "incomplete": 0,
+      "involves_defect": 0,
+      "items": 1,
+      "lost_to_uncertain": 0,
+      "motion_checked": 0,
+      "motion_confirmed": 0,
+      "new_from_uncertain": 0,
+      "same_all_four": 0,
+      "same_supported": 0,
+      "technical_A": 1,
+      "technical_U": 0,
+      "technical_X": 0
+    },
+    "T3": {
+      "both_uncertain": 0,
+      "different_supported": 0,
+      "eight_A": 2,
+      "eight_U": 2,
+      "eight_X": 2,
+      "film_A": 4,
+      "film_U": 0,
+      "film_X": 2,
+      "incomplete": 0,
+      "involves_defect": 2,
+      "items": 3,
+      "lost_to_uncertain": 0,
+      "motion_checked": 1,
+      "motion_confirmed": 0,
+      "new_from_uncertain": 2,
+      "same_all_four": 1,
+      "same_supported": 2,
+      "technical_A": 1,
+      "technical_U": 1,
+      "technical_X": 1
+    },
+    "T4": {
+      "both_uncertain": 2,
+      "different_supported": 0,
+      "eight_A": 0,
+      "eight_U": 2,
+      "eight_X": 0,
+      "film_A": 0,
+      "film_U": 2,
+      "film_X": 0,
+      "incomplete": 0,
+      "involves_defect": 0,
+      "items": 1,
+      "lost_to_uncertain": 0,
+      "motion_checked": 0,
+      "motion_confirmed": 0,
+      "new_from_uncertain": 0,
+      "same_all_four": 0,
+      "same_supported": 0,
+      "technical_A": 1,
+      "technical_U": 0,
+      "technical_X": 0
+    },
+    "all": {
+      "both_uncertain": 10,
+      "different_supported": 0,
+      "eight_A": 2,
+      "eight_U": 12,
+      "eight_X": 2,
+      "film_A": 4,
+      "film_U": 10,
+      "film_X": 2,
+      "incomplete": 0,
+      "involves_defect": 2,
+      "items": 8,
+      "lost_to_uncertain": 0,
+      "motion_checked": 1,
+      "motion_confirmed": 0,
+      "new_from_uncertain": 2,
+      "same_all_four": 1,
+      "same_supported": 2,
+      "technical_A": 3,
+      "technical_U": 4,
+      "technical_X": 1
+    }
+  },
+  "through_batch": 3,
+  "withdrawn_strict": 0
+}

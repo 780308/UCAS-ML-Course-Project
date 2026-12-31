@@ -1,0 +1,1647 @@
+{
+  "schema": "r17-aggregate-v1",
+  "supply": {
+    "archive": 160,
+    "associated": 73,
+    "method": 6,
+    "reserved": 5,
+    "candidates": 62,
+    "registered": 15,
+    "remaining": 47,
+    "formal_clearance": "pending"
+  },
+  "resources": {
+    "method": {
+      "states": {
+        "completed": 5,
+        "failed": 1
+      },
+      "runtime_sum_s": 1427.0,
+      "observed_union_s": 945.0,
+      "device_peak_MiB": 21657,
+      "process_RSS_peak_MiB": 16321.0,
+      "allocated_delta_MiB": 1782.72,
+      "generated": 285
+    },
+    "production": {
+      "states": {
+        "completed": 13,
+        "true_zero": 1,
+        "failed": 1
+      },
+      "runtime_sum_s": 4660.0,
+      "observed_union_s": 4181.0,
+      "device_peak_MiB": 23370,
+      "process_RSS_peak_MiB": 16823.57,
+      "allocated_delta_MiB": 4691.59,
+      "generated": 845
+    },
+    "window_union_s": 5126.0,
+    "allocator_stage_counts": {
+      "measured": 177,
+      "unmeasured": 140,
+      "error": 0
+    }
+  },
+  "concentration": {
+    "method": {
+      "T1": {
+        "rows": 67,
+        "source": {
+          "categories": 5,
+          "largest": 26,
+          "concentration": 0.270662
+        },
+        "answer": {
+          "categories": 57,
+          "largest": 9,
+          "concentration": 0.031856
+        }
+      },
+      "T2": {
+        "rows": 14,
+        "source": {
+          "categories": 3,
+          "largest": 8,
+          "concentration": 0.428571
+        },
+        "answer": {
+          "categories": 4,
+          "largest": 4,
+          "concentration": 0.255102
+        }
+      },
+      "T3": {
+        "rows": 199,
+        "source": {
+          "categories": 4,
+          "largest": 110,
+          "concentration": 0.405015
+        },
+        "answer": {
+          "categories": 4,
+          "largest": 96,
+          "concentration": 0.461478
+        }
+      },
+      "T4": {
+        "rows": 5,
+        "source": {
+          "categories": 5,
+          "largest": 1,
+          "concentration": 0.2
+        },
+        "answer": {
+          "categories": 1,
+          "largest": 5,
+          "concentration": 1.0
+        }
+      }
+    },
+    "production": {
+      "T1": {
+        "rows": 150,
+        "source": {
+          "categories": 12,
+          "largest": 32,
+          "concentration": 0.132889
+        },
+        "answer": {
+          "categories": 100,
+          "largest": 24,
+          "concentration": 0.038844
+        }
+      },
+      "T2": {
+        "rows": 66,
+        "source": {
+          "categories": 4,
+          "largest": 38,
+          "concentration": 0.403122
+        },
+        "answer": {
+          "categories": 4,
+          "largest": 22,
+          "concentration": 0.277778
+        }
+      },
+      "T3": {
+        "rows": 620,
+        "source": {
+          "categories": 12,
+          "largest": 195,
+          "concentration": 0.168798
+        },
+        "answer": {
+          "categories": 4,
+          "largest": 524,
+          "concentration": 0.725536
+        }
+      },
+      "T4": {
+        "rows": 9,
+        "source": {
+          "categories": 9,
+          "largest": 1,
+          "concentration": 0.111111
+        },
+        "answer": {
+          "categories": 3,
+          "largest": 6,
+          "concentration": 0.506173
+        }
+      }
+    }
+  },
+  "method": {
+    "screen": {
+      "rows": 285,
+      "units": 91,
+      "groups": 38,
+      "timed": 86,
+      "A": 32,
+      "B": 54,
+      "C_grade": 199,
+      "covered": 23,
+      "strict": 0,
+      "K": 6,
+      "C": 0,
+      "X": 3,
+      "U": 14,
+      "P": 262
+    },
+    "capacity": {
+      "T1": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 67,
+              "groups": 18,
+              "clips": 5,
+              "units": 30
+            },
+            "S1": {
+              "n": 22,
+              "groups": 13,
+              "clips": 4,
+              "units": 22
+            },
+            "S2": {
+              "n": 3,
+              "groups": 3,
+              "clips": 3,
+              "units": 3
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 22,
+              "left_only": 45,
+              "right_only": 0,
+              "union": 67,
+              "jaccard": 0.3283582089552239
+            },
+            "S0_S2": {
+              "intersection": 3,
+              "left_only": 64,
+              "right_only": 0,
+              "union": 67,
+              "jaccard": 0.04477611940298507
+            },
+            "S1_S2": {
+              "intersection": 3,
+              "left_only": 19,
+              "right_only": 0,
+              "union": 22,
+              "jaccard": 0.13636363636363635
+            }
+          },
+          "union": 67,
+          "triple": 3
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 30,
+              "groups": 18,
+              "clips": 5,
+              "units": 30
+            },
+            "S1": {
+              "n": 22,
+              "groups": 13,
+              "clips": 4,
+              "units": 22
+            },
+            "S2": {
+              "n": 3,
+              "groups": 3,
+              "clips": 3,
+              "units": 3
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 8,
+              "left_only": 22,
+              "right_only": 14,
+              "union": 44,
+              "jaccard": 0.18181818181818182
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 30,
+              "right_only": 3,
+              "union": 33,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 3,
+              "left_only": 19,
+              "right_only": 0,
+              "union": 22,
+              "jaccard": 0.13636363636363635
+            }
+          },
+          "union": 44,
+          "triple": 0
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 3,
+              "groups": 3,
+              "clips": 3,
+              "units": 3
+            },
+            "S1": {
+              "n": 3,
+              "groups": 3,
+              "clips": 3,
+              "units": 3
+            },
+            "S2": {
+              "n": 3,
+              "groups": 3,
+              "clips": 3,
+              "units": 3
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 2,
+              "right_only": 2,
+              "union": 5,
+              "jaccard": 0.2
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 3,
+              "union": 6,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 3,
+              "union": 6,
+              "jaccard": 0.0
+            }
+          },
+          "union": 8,
+          "triple": 0
+        },
+        "registered_strata": {
+          "total": 6,
+          "unavailable": 1,
+          "true_zero": 0,
+          "sampled_out": 0,
+          "observed_no_match": 2,
+          "matched": 3
+        }
+      },
+      "T2": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 14,
+              "groups": 4,
+              "clips": 3,
+              "units": 14
+            },
+            "S1": {
+              "n": 12,
+              "groups": 3,
+              "clips": 2,
+              "units": 12
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 12,
+              "left_only": 2,
+              "right_only": 0,
+              "union": 14,
+              "jaccard": 0.8571428571428571
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 14,
+              "right_only": 0,
+              "union": 14,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 12,
+              "right_only": 0,
+              "union": 12,
+              "jaccard": 0.0
+            }
+          },
+          "union": 14,
+          "triple": 0
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 14,
+              "groups": 4,
+              "clips": 3,
+              "units": 14
+            },
+            "S1": {
+              "n": 12,
+              "groups": 3,
+              "clips": 2,
+              "units": 12
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 12,
+              "left_only": 2,
+              "right_only": 0,
+              "union": 14,
+              "jaccard": 0.8571428571428571
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 14,
+              "right_only": 0,
+              "union": 14,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 12,
+              "right_only": 0,
+              "union": 12,
+              "jaccard": 0.0
+            }
+          },
+          "union": 14,
+          "triple": 0
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 0,
+          "triple": 0
+        },
+        "registered_strata": {
+          "total": 6,
+          "unavailable": 1,
+          "true_zero": 2,
+          "sampled_out": 0,
+          "observed_no_match": 3,
+          "matched": 0
+        }
+      },
+      "T3": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 199,
+              "groups": 11,
+              "clips": 4,
+              "units": 42
+            },
+            "S1": {
+              "n": 47,
+              "groups": 7,
+              "clips": 4,
+              "units": 11
+            },
+            "S2": {
+              "n": 24,
+              "groups": 3,
+              "clips": 2,
+              "units": 4
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 47,
+              "left_only": 152,
+              "right_only": 0,
+              "union": 199,
+              "jaccard": 0.23618090452261306
+            },
+            "S0_S2": {
+              "intersection": 24,
+              "left_only": 175,
+              "right_only": 0,
+              "union": 199,
+              "jaccard": 0.12060301507537688
+            },
+            "S1_S2": {
+              "intersection": 24,
+              "left_only": 23,
+              "right_only": 0,
+              "union": 47,
+              "jaccard": 0.5106382978723404
+            }
+          },
+          "union": 199,
+          "triple": 24
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 42,
+              "groups": 11,
+              "clips": 4,
+              "units": 42
+            },
+            "S1": {
+              "n": 11,
+              "groups": 7,
+              "clips": 4,
+              "units": 11
+            },
+            "S2": {
+              "n": 4,
+              "groups": 3,
+              "clips": 2,
+              "units": 4
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 11,
+              "left_only": 31,
+              "right_only": 0,
+              "union": 42,
+              "jaccard": 0.2619047619047619
+            },
+            "S0_S2": {
+              "intersection": 4,
+              "left_only": 38,
+              "right_only": 0,
+              "union": 42,
+              "jaccard": 0.09523809523809523
+            },
+            "S1_S2": {
+              "intersection": 4,
+              "left_only": 7,
+              "right_only": 0,
+              "union": 11,
+              "jaccard": 0.36363636363636365
+            }
+          },
+          "union": 42,
+          "triple": 4
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 3,
+              "groups": 2,
+              "clips": 2,
+              "units": 3
+            },
+            "S1": {
+              "n": 3,
+              "groups": 3,
+              "clips": 2,
+              "units": 3
+            },
+            "S2": {
+              "n": 3,
+              "groups": 3,
+              "clips": 2,
+              "units": 3
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 3,
+              "union": 6,
+              "jaccard": 0.0
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 3,
+              "union": 6,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 2,
+              "left_only": 1,
+              "right_only": 1,
+              "union": 4,
+              "jaccard": 0.5
+            }
+          },
+          "union": 7,
+          "triple": 0
+        },
+        "registered_strata": {
+          "total": 6,
+          "unavailable": 1,
+          "true_zero": 1,
+          "sampled_out": 0,
+          "observed_no_match": 2,
+          "matched": 2
+        }
+      },
+      "T4": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S1": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S2": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            }
+          },
+          "union": 5,
+          "triple": 5
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S1": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S2": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            }
+          },
+          "union": 5,
+          "triple": 5
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S1": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            },
+            "S2": {
+              "n": 5,
+              "groups": 5,
+              "clips": 5,
+              "units": 5
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 5,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 1.0
+            }
+          },
+          "union": 5,
+          "triple": 5
+        },
+        "registered_strata": {
+          "total": 6,
+          "unavailable": 1,
+          "true_zero": 0,
+          "sampled_out": 0,
+          "observed_no_match": 0,
+          "matched": 5
+        }
+      },
+      "all": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 285,
+              "groups": 38,
+              "clips": 5,
+              "units": 91
+            },
+            "S1": {
+              "n": 86,
+              "groups": 28,
+              "clips": 5,
+              "units": 50
+            },
+            "S2": {
+              "n": 32,
+              "groups": 11,
+              "clips": 5,
+              "units": 12
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 86,
+              "left_only": 199,
+              "right_only": 0,
+              "union": 285,
+              "jaccard": 0.3017543859649123
+            },
+            "S0_S2": {
+              "intersection": 32,
+              "left_only": 253,
+              "right_only": 0,
+              "union": 285,
+              "jaccard": 0.11228070175438597
+            },
+            "S1_S2": {
+              "intersection": 32,
+              "left_only": 54,
+              "right_only": 0,
+              "union": 86,
+              "jaccard": 0.37209302325581395
+            }
+          },
+          "union": 285,
+          "triple": 32
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 91,
+              "groups": 38,
+              "clips": 5,
+              "units": 91
+            },
+            "S1": {
+              "n": 50,
+              "groups": 28,
+              "clips": 5,
+              "units": 50
+            },
+            "S2": {
+              "n": 12,
+              "groups": 11,
+              "clips": 5,
+              "units": 12
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 36,
+              "left_only": 55,
+              "right_only": 14,
+              "union": 105,
+              "jaccard": 0.34285714285714286
+            },
+            "S0_S2": {
+              "intersection": 9,
+              "left_only": 82,
+              "right_only": 3,
+              "union": 94,
+              "jaccard": 0.09574468085106383
+            },
+            "S1_S2": {
+              "intersection": 12,
+              "left_only": 38,
+              "right_only": 0,
+              "union": 50,
+              "jaccard": 0.24
+            }
+          },
+          "union": 105,
+          "triple": 9
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 11,
+              "groups": 10,
+              "clips": 5,
+              "units": 11
+            },
+            "S1": {
+              "n": 11,
+              "groups": 11,
+              "clips": 5,
+              "units": 11
+            },
+            "S2": {
+              "n": 11,
+              "groups": 11,
+              "clips": 5,
+              "units": 11
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 6,
+              "left_only": 5,
+              "right_only": 5,
+              "union": 16,
+              "jaccard": 0.375
+            },
+            "S0_S2": {
+              "intersection": 5,
+              "left_only": 6,
+              "right_only": 6,
+              "union": 17,
+              "jaccard": 0.29411764705882354
+            },
+            "S1_S2": {
+              "intersection": 7,
+              "left_only": 4,
+              "right_only": 4,
+              "union": 15,
+              "jaccard": 0.4666666666666667
+            }
+          },
+          "union": 20,
+          "triple": 5
+        },
+        "registered_strata": {
+          "total": 24,
+          "unavailable": 4,
+          "true_zero": 3,
+          "sampled_out": 0,
+          "observed_no_match": 7,
+          "matched": 10
+        }
+      }
+    },
+    "paired": {
+      "registered_positions": 6,
+      "positions_without_source": 1,
+      "all_sources_available": false,
+      "arms": {
+        "M0": {
+          "rows": 285,
+          "ratings": {
+            "K": 6,
+            "C": 0,
+            "X": 3,
+            "U": 14,
+            "P": 262
+          },
+          "distinct_units": 91,
+          "timing_pass_rows": 86,
+          "timing_pass_units": 50,
+          "missing_side_rows": 3,
+          "missing_side_units": 2,
+          "K_units": 6,
+          "possible_K_units": 83
+        },
+        "M1": {
+          "rows": 285,
+          "ratings": {
+            "K": 6,
+            "C": 0,
+            "X": 3,
+            "U": 14,
+            "P": 262
+          },
+          "distinct_units": 91,
+          "timing_pass_rows": 86,
+          "timing_pass_units": 50,
+          "missing_side_rows": 3,
+          "missing_side_units": 2,
+          "K_units": 6,
+          "possible_K_units": 83
+        },
+        "M2": {
+          "rows": 285,
+          "ratings": {
+            "K": 6,
+            "C": 0,
+            "X": 3,
+            "U": 14,
+            "P": 262
+          },
+          "distinct_units": 91,
+          "timing_pass_rows": 86,
+          "timing_pass_units": 50,
+          "missing_side_rows": 3,
+          "missing_side_units": 2,
+          "K_units": 6,
+          "possible_K_units": 83
+        }
+      },
+      "contrasts": {
+        "M1-M0": {
+          "observed_K_delta": 0,
+          "lower": 0,
+          "upper": 0,
+          "confirmed_gains": 0,
+          "confirmed_losses": 0,
+          "possible_gains": 0,
+          "possible_losses": 0,
+          "shared_rows": 285,
+          "gained_rows": 0,
+          "lost_rows": 0,
+          "lower_per_registered_position": null,
+          "upper_per_registered_position": null,
+          "positive_lower_bound_blocks": 0
+        },
+        "M2-M0": {
+          "observed_K_delta": 0,
+          "lower": 0,
+          "upper": 0,
+          "confirmed_gains": 0,
+          "confirmed_losses": 0,
+          "possible_gains": 0,
+          "possible_losses": 0,
+          "shared_rows": 285,
+          "gained_rows": 0,
+          "lost_rows": 0,
+          "lower_per_registered_position": null,
+          "upper_per_registered_position": null,
+          "positive_lower_bound_blocks": 0
+        },
+        "M2-M1": {
+          "observed_K_delta": 0,
+          "lower": 0,
+          "upper": 0,
+          "confirmed_gains": 0,
+          "confirmed_losses": 0,
+          "possible_gains": 0,
+          "possible_losses": 0,
+          "shared_rows": 285,
+          "gained_rows": 0,
+          "lost_rows": 0,
+          "lower_per_registered_position": null,
+          "upper_per_registered_position": null,
+          "positive_lower_bound_blocks": 0
+        }
+      },
+      "bound_scope": "selected_rows_only"
+    },
+    "selection": {
+      "overall": {
+        "strategies": {
+          "S0": {
+            "rows": 11,
+            "ratings": {
+              "K": 4,
+              "C": 0,
+              "X": 1,
+              "U": 6,
+              "P": 0
+            },
+            "distinct_units": 11,
+            "timing_pass_rows": 6,
+            "timing_pass_units": 6,
+            "missing_side_rows": 0,
+            "missing_side_units": 0,
+            "K_units": 4,
+            "possible_K_units": 6
+          },
+          "S1": {
+            "rows": 11,
+            "ratings": {
+              "K": 5,
+              "C": 0,
+              "X": 1,
+              "U": 5,
+              "P": 0
+            },
+            "distinct_units": 11,
+            "timing_pass_rows": 11,
+            "timing_pass_units": 11,
+            "missing_side_rows": 0,
+            "missing_side_units": 0,
+            "K_units": 5,
+            "possible_K_units": 5
+          },
+          "S2": {
+            "rows": 11,
+            "ratings": {
+              "K": 5,
+              "C": 0,
+              "X": 0,
+              "U": 6,
+              "P": 0
+            },
+            "distinct_units": 11,
+            "timing_pass_rows": 11,
+            "timing_pass_units": 11,
+            "missing_side_rows": 0,
+            "missing_side_units": 0,
+            "K_units": 5,
+            "possible_K_units": 6
+          }
+        },
+        "bounds": {
+          "S1-S0": {
+            "observed_K_delta": 1,
+            "lower": -2,
+            "upper": 3,
+            "confirmed_gains": 2,
+            "confirmed_losses": 1,
+            "possible_gains": 2,
+            "possible_losses": 3,
+            "shared_rows": 6,
+            "gained_rows": 5,
+            "lost_rows": 5
+          },
+          "S2-S1": {
+            "observed_K_delta": 0,
+            "lower": -3,
+            "upper": 4,
+            "confirmed_gains": 0,
+            "confirmed_losses": 0,
+            "possible_gains": 4,
+            "possible_losses": 3,
+            "shared_rows": 7,
+            "gained_rows": 4,
+            "lost_rows": 4
+          }
+        }
+      },
+      "by_task": {
+        "T1": {
+          "strategies": {
+            "S0": {
+              "rows": 3,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 3,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 1,
+              "timing_pass_units": 1,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 3
+            },
+            "S1": {
+              "rows": 3,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 3,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 3,
+              "timing_pass_units": 3,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 3
+            },
+            "S2": {
+              "rows": 3,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 3,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 3,
+              "timing_pass_units": 3,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 3
+            }
+          },
+          "bounds": {
+            "S1-S0": {
+              "observed_K_delta": 0,
+              "lower": -2,
+              "upper": 2,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 2,
+              "possible_losses": 2,
+              "shared_rows": 1,
+              "gained_rows": 2,
+              "lost_rows": 2
+            },
+            "S2-S1": {
+              "observed_K_delta": 0,
+              "lower": -3,
+              "upper": 3,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 3,
+              "possible_losses": 3,
+              "shared_rows": 0,
+              "gained_rows": 3,
+              "lost_rows": 3
+            }
+          }
+        },
+        "T2": {
+          "strategies": {
+            "S0": {
+              "rows": 0,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 0,
+                "P": 0
+              },
+              "distinct_units": 0,
+              "timing_pass_rows": 0,
+              "timing_pass_units": 0,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 0
+            },
+            "S1": {
+              "rows": 0,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 0,
+                "P": 0
+              },
+              "distinct_units": 0,
+              "timing_pass_rows": 0,
+              "timing_pass_units": 0,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 0
+            },
+            "S2": {
+              "rows": 0,
+              "ratings": {
+                "K": 0,
+                "C": 0,
+                "X": 0,
+                "U": 0,
+                "P": 0
+              },
+              "distinct_units": 0,
+              "timing_pass_rows": 0,
+              "timing_pass_units": 0,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 0,
+              "possible_K_units": 0
+            }
+          },
+          "bounds": {
+            "S1-S0": {
+              "observed_K_delta": 0,
+              "lower": 0,
+              "upper": 0,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 0,
+              "possible_losses": 0,
+              "shared_rows": 0,
+              "gained_rows": 0,
+              "lost_rows": 0
+            },
+            "S2-S1": {
+              "observed_K_delta": 0,
+              "lower": 0,
+              "upper": 0,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 0,
+              "possible_losses": 0,
+              "shared_rows": 0,
+              "gained_rows": 0,
+              "lost_rows": 0
+            }
+          }
+        },
+        "T3": {
+          "strategies": {
+            "S0": {
+              "rows": 3,
+              "ratings": {
+                "K": 1,
+                "C": 0,
+                "X": 1,
+                "U": 1,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 0,
+              "timing_pass_units": 0,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 1,
+              "possible_K_units": 1
+            },
+            "S1": {
+              "rows": 3,
+              "ratings": {
+                "K": 2,
+                "C": 0,
+                "X": 1,
+                "U": 0,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 3,
+              "timing_pass_units": 3,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 2,
+              "possible_K_units": 0
+            },
+            "S2": {
+              "rows": 3,
+              "ratings": {
+                "K": 2,
+                "C": 0,
+                "X": 0,
+                "U": 1,
+                "P": 0
+              },
+              "distinct_units": 3,
+              "timing_pass_rows": 3,
+              "timing_pass_units": 3,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 2,
+              "possible_K_units": 1
+            }
+          },
+          "bounds": {
+            "S1-S0": {
+              "observed_K_delta": 1,
+              "lower": 0,
+              "upper": 1,
+              "confirmed_gains": 2,
+              "confirmed_losses": 1,
+              "possible_gains": 0,
+              "possible_losses": 1,
+              "shared_rows": 0,
+              "gained_rows": 3,
+              "lost_rows": 3
+            },
+            "S2-S1": {
+              "observed_K_delta": 0,
+              "lower": 0,
+              "upper": 1,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 1,
+              "possible_losses": 0,
+              "shared_rows": 2,
+              "gained_rows": 1,
+              "lost_rows": 1
+            }
+          }
+        },
+        "T4": {
+          "strategies": {
+            "S0": {
+              "rows": 5,
+              "ratings": {
+                "K": 3,
+                "C": 0,
+                "X": 0,
+                "U": 2,
+                "P": 0
+              },
+              "distinct_units": 5,
+              "timing_pass_rows": 5,
+              "timing_pass_units": 5,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 3,
+              "possible_K_units": 2
+            },
+            "S1": {
+              "rows": 5,
+              "ratings": {
+                "K": 3,
+                "C": 0,
+                "X": 0,
+                "U": 2,
+                "P": 0
+              },
+              "distinct_units": 5,
+              "timing_pass_rows": 5,
+              "timing_pass_units": 5,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 3,
+              "possible_K_units": 2
+            },
+            "S2": {
+              "rows": 5,
+              "ratings": {
+                "K": 3,
+                "C": 0,
+                "X": 0,
+                "U": 2,
+                "P": 0
+              },
+              "distinct_units": 5,
+              "timing_pass_rows": 5,
+              "timing_pass_units": 5,
+              "missing_side_rows": 0,
+              "missing_side_units": 0,
+              "K_units": 3,
+              "possible_K_units": 2
+            }
+          },
+          "bounds": {
+            "S1-S0": {
+              "observed_K_delta": 0,
+              "lower": 0,
+              "upper": 0,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 0,
+              "possible_losses": 0,
+              "shared_rows": 5,
+              "gained_rows": 0,
+              "lost_rows": 0
+            },
+            "S2-S1": {
+              "observed_K_delta": 0,
+              "lower": 0,
+              "upper": 0,
+              "confirmed_gains": 0,
+              "confirmed_losses": 0,
+              "possible_gains": 0,
+              "possible_losses": 0,
+              "shared_rows": 5,
+              "gained_rows": 0,
+              "lost_rows": 0
+            }
+          }
+        }
+      },
+      "decisions": {
+        "S1-S0": {
+          "different": true,
+          "determinate": false,
+          "positive_blocks": 0,
+          "status": "incomplete"
+        },
+        "S2-S1": {
+          "different": true,
+          "determinate": false,
+          "positive_blocks": 0,
+          "status": "incomplete"
+        }
+      }
+    }
+  },
+  "production": {
+    "positions": 15,
+    "status": {
+      "completed": 13,
+      "zero": 1,
+      "failed": 1
+    },
+    "raw": 845,
+    "duplicates": 0,
+    "quarantine": 0,
+    "parent_counts": {
+      "rows": 845,
+      "units": 205,
+      "groups": 75,
+      "timed": 258,
+      "A": 80,
+      "B": 178,
+      "C_grade": 587,
+      "covered": 33,
+      "strict": 4,
+      "K": 4,
+      "C": 0,
+      "X": 5,
+      "U": 24,
+      "P": 812
+    },
+    "tasked": {
+      "T1": {
+        "rows": 150,
+        "units": 60,
+        "groups": 33,
+        "timed": 41,
+        "A": 2,
+        "B": 39,
+        "C_grade": 109,
+        "covered": 9,
+        "strict": 0,
+        "K": 0,
+        "C": 0,
+        "X": 0,
+        "U": 9,
+        "P": 141
+      },
+      "T2": {
+        "rows": 66,
+        "units": 36,
+        "groups": 5,
+        "timed": 22,
+        "A": 0,
+        "B": 22,
+        "C_grade": 44,
+        "covered": 9,
+        "strict": 0,
+        "K": 0,
+        "C": 0,
+        "X": 1,
+        "U": 8,
+        "P": 57
+      },
+      "T3": {
+        "rows": 620,
+        "units": 100,
+        "groups": 28,
+        "timed": 186,
+        "A": 70,
+        "B": 116,
+        "C_grade": 434,
+        "covered": 9,
+        "strict": 0,
+        "K": 0,
+        "C": 0,
+        "X": 4,
+        "U": 5,
+        "P": 611
+      },
+      "T4": {
+        "rows": 9,
+        "units": 9,
+        "groups": 9,
+        "timed": 9,
+        "A": 8,
+        "B": 1,
+        "C_grade": 0,
+        "covered": 6,
+        "strict": 4,
+        "K": 4,
+        "C": 0,
+        "X": 0,
+        "U": 2,
+        "P": 3
+      }
+    },
+    "held_groups": 5,
+    "audit": {
+      "round_1": {
+        "rows": 12,
+        "units": 12,
+        "groups": 12,
+        "timed": 5,
+        "A": 2,
+        "B": 3,
+        "C_grade": 7,
+        "covered": 12,
+        "strict": 2,
+        "K": 2,
+        "C": 0,
+        "X": 1,
+        "U": 9,
+        "P": 0
+      },
+      "round_2": {
+        "rows": 12,
+        "units": 12,
+        "groups": 12,
+        "timed": 5,
+        "A": 3,
+        "B": 2,
+        "C_grade": 7,
+        "covered": 12,
+        "strict": 2,
+        "K": 2,
+        "C": 0,
+        "X": 1,
+        "U": 9,
+        "P": 0
+      },
+      "risk": {
+        "rows": 9,
+        "units": 9,
+        "groups": 9,
+        "timed": 6,
+        "A": 0,
+        "B": 6,
+        "C_grade": 3,
+        "covered": 9,
+        "strict": 0,
+        "K": 0,
+        "C": 0,
+        "X": 3,
+        "U": 6,
+        "P": 0
+      }
+    },
+    "by_coverage": {
+      "pass": {
+        "rows": 258,
+        "units": 103,
+        "groups": 56,
+        "timed": 258,
+        "A": 80,
+        "B": 178,
+        "C_grade": 0,
+        "covered": 16,
+        "strict": 4,
+        "K": 4,
+        "C": 0,
+        "X": 3,
+        "U": 9,
+        "P": 242
+      },
+      "outside": {
+        "rows": 587,
+        "units": 172,
+        "groups": 59,
+        "timed": 0,
+        "A": 0,
+        "B": 0,
+        "C_grade": 587,
+        "covered": 17,
+        "strict": 0,
+        "K": 0,
+        "C": 0,
+        "X": 2,
+        "U": 15,
+        "P": 570
+      }
+    },
+    "pilot": 4,
+    "gap": 996,
+    "held_candidates": 69,
+    "individual_clearances": 0,
+    "variants": 0,
+    "variant_K": 0,
+    "variant_strict": 0,
+    "strict_all": 4,
+    "strict_units": 4
+  }
+}

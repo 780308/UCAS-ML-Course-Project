@@ -1,0 +1,5 @@
+backend,attempt,admitted,instruction_input,instruction_visual,instruction_output,stress_input,stress_visual,stress_output,seconds,process_RSS_MiB,cuda_allocated_MiB,cuda_reserved_MiB,sampled_device_MiB
+V7,1,0,480,432,6,3584,3468,512,22.122,4924.85,16649.81,17580.0,18071
+V7,2,1,480,432,6,3584,3468,512,22.322,4930.48,16649.81,17580.0,18071
+V8,1,0,469,432,6,3584,2883,512,27.873,6894.7,17771.94,18164.0,18655
+V8,2,1,469,432,6,3584,2883,512,27.947,6893.05,17771.94,18162.0,18653

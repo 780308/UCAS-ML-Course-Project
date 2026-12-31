@@ -1,5 +1,7 @@
 # Evidence-based construction of spatial QA training data
 
+[Course 04 r16 and r17](records/20261231-course-04-r16-02/REPORT.md) · [Registered comparison](records/20261231-course-04-r16-02/protocol.md) · [Reproduction](records/20261231-course-04-r16-02/REPLAY.md) · [Aggregate checker](src/course_r17_arithmetic.py)
+
 [Course 04 r15](records/20261231-course-04-r15-01/REPORT.md) · [Protocol](records/20261231-course-04-r15-01/protocol.md) · [Paired method handoff](records/20261231-course-04-r15-01/next.md) · [Shared-cache interface](src/course_r15_reference.py) · [Training-input probe](src/course_r15_loader.py)
 
 The [delivery rule](../AGENTS.md#start-here) applies before starting any new experiment. Measure distinct supported examples while preserving the baseline, fixed budget and final model comparison. Keep answer-only edits separate. Historical studies below retain their original scope.

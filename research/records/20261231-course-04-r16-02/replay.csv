@@ -1,0 +1,16 @@
+position,status,replay_cap,native_total,retained,candidates
+P01,completed,1,1,1,1
+P02,completed,57,57,57,57
+P03,completed,6,6,6,6
+P04,zero,1,0,0,0
+P05,completed,52,52,52,52
+P06,failed,,,,0
+P07,completed,30,30,30,30
+P08,completed,219,219,219,219
+P09,completed,70,70,70,70
+P10,completed,25,25,25,25
+P11,completed,36,36,36,36
+P12,completed,62,62,62,62
+P13,completed,80,80,80,80
+P14,completed,19,19,19,19
+P15,completed,188,188,188,188

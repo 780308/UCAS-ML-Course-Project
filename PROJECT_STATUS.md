@@ -1,8 +1,18 @@
 # Project status
 
-Updated 2026-12-31, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
+Updated 2027-01-01, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
-## Current action · 2026-12-31 · Phase 4 · Course-04 r16-1.0
+## Current action · 2027-01-01 · Phase 4 · Course-04 r16-1.1 and r17
+
+**The training-side construction window is closed.** Three batches used 15 of 62 registered production positions. Thirteen supplied 845 candidates, one completed empty and one failed during tracking. Forty-seven files remain unstarted. The candidates represent 205 evidence units and 75 connected groups. The original draw covered 33 units. One additional eight-question packet was completed under the [time amendment](research/records/20261231-course-04-r16-02/extension.md). See the [original results](research/records/20261231-course-04-r16-02/aggregate.json) and [cumulative results](research/records/20261231-course-04-r16-02/supplement.json).
+
+**Four development examples passed.** The 41 reviewed questions yielded four supported camera paths, six confirmed defects and 31 unresolved judgments. The other 804 await individual review. The private delivery contains four strict examples, 772 candidates for graded inspection only and 69 withheld parents across five groups. No answers changed. No formal example is cleared. The pilot leaves a gap of 996 if credited toward the 1,000-example requirement. AI confirmation cannot establish human acceptance or training benefit. See the [experiment record](research/records/20261231-course-04-r16-02/REPORT.md), [report note](research/records/20261231-course-04-r16-02/REPORT.md#report-note), [replay](research/records/20261231-course-04-r16-02/REPLAY.md) and [checksums](research/records/20261231-course-04-r16-02/SHA256SUMS).
+
+**Keep M0.** Five of six [registered method positions](research/records/20261231-course-04-r16-02/protocol.md) completed. Both annotation backends ran the synthetic workload. No real verification group had complete rival evidence, so their accuracy is unranked. S0, S1 and S2 supplied four, five and five supported units per eleven matched items. Both paired bounds include zero. Maintain the separate six method and five pilot reservations.
+
+**Next decision.** Check rights and usable source breadth, verify the native loader in an authorized course environment, then estimate capacity under a review budget that could actually cover the formal requirement. Count supported units per source and inspection hour. An additive verifier needs complete instance and rival evidence at the learner's images. Retain the frozen agenda for E0 and E1, including one valid formal fit, evaluation and report. No training or validation took place here.
+
+## Historical action · 2026-12-31 · Phase 4 · Course-04 r16-1.0
 
 **Complete and verify the 8B checkpoint before starting a paired GPU window.** The [registered experiment](research/records/20261231-course-04-r16-01/protocol.md) stopped at the missing checkpoint receipt. All six method slots in five provisional blocks remain unopened. No real M0, M1 or M2 yield, binding or visual-support result exists. Keep the instructor generator as the comparator.
 

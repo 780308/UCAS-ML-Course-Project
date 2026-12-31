@@ -1,0 +1,5 @@
+scope,condition,rows,units,groups,reviewed,K,C,X,U,P
+method,pass,86,50,28,15,5,0,1,9,71
+method,outside,199,66,27,8,1,0,2,5,191
+production,pass,258,103,56,16,4,0,3,9,242
+production,outside,587,172,59,17,0,0,2,15,570

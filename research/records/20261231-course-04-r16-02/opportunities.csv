@@ -1,0 +1,7 @@
+position,status,valid,groups,shadow_rows,nominated_rows,competitors_including_targets,suppressed_rival,rival_class_unknown,target_class_unknown,real_calls,selected_additions,displaced
+M01,no_opportunity,128,0,0,0,,0,0,0,0,0,0
+M02,blocked,32,3,11,9,10,1,1,1,0,0,0
+M03,blocked,2,198,219,1,17,1,1,0,0,0,0
+M04,blocked,48,132,581,1,21,1,1,0,0,0,0
+M05,no_opportunity,75,0,0,0,,0,0,0,0,0,0
+M06,unavailable,,,,,,,,,0,,
