@@ -1,0 +1,6 @@
+policy,observed_clips,candidate_rows,rows_per_clip,available_clips,projected_candidates,shortfall_rows,clips_required,extra_clips,extra_rows_per_clip
+S1,20,67,3.35,80,268.0,732.0,299,219,9.15
+S2,20,84,4.2,80,336.0,664.0,239,159,8.3
+S3,20,89,4.45,80,356.0,644.0,225,145,8.05
+S4,20,99,4.95,80,396.0,604.0,203,123,7.55
+S5,20,226,11.3,80,904.0,96.0,89,9,1.2

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="676" viewBox="0 0 1200 676" role="img" aria-labelledby="title description">
+<title id="title">Training supply under an 80-clip scenario</title>
+<desc id="description">Projected time-eligible rows and deficits under five group limits, assuming constant yield and no quality losses.</desc>
+<rect width="1200" height="676" fill="#fcfcf9"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#18333c">
+<text x="48" y="51" font-size="15" fill="#17685c" font-weight="700" text-anchor="start">COURSE 04    /    TRAINING DATA SUPPLY</text>
+<text x="48" y="106" font-size="38" fill="#18333c" font-weight="700" text-anchor="start">All five policies fall short of 1,000 rows</text>
+<text x="48" y="144" font-size="21" fill="#18333c" font-weight="400" text-anchor="start">Projected candidates from 80 clips at the observed 20-clip yield, before further review.</text>
+<text x="48" y="203" font-size="15" fill="#18333c" font-weight="700" text-anchor="start">Selection rule</text>
+<text x="405" y="203" font-size="15" fill="#18333c" font-weight="700" text-anchor="end">Rows / clip</text>
+<text x="436" y="203" font-size="15" fill="#116757" font-weight="700" text-anchor="start">Eligible candidates</text>
+<text x="994" y="203" font-size="15" fill="#96432a" font-weight="700" text-anchor="end">Gap</text>
+<text x="1152" y="203" font-size="15" fill="#18333c" font-weight="700" text-anchor="end">Extra clips¹</text>
+<path d="M48 219H1152" stroke="#becdca"/>
+<text x="48" y="262" font-size="17" fill="#17685c" font-weight="700" text-anchor="start">S1</text>
+<text x="91" y="262" font-size="16" fill="#18333c" font-weight="400" text-anchor="start">Representative only</text>
+<text x="405" y="262" font-size="19" fill="#18333c" font-weight="400" text-anchor="end">3.35</text>
+<rect x="436" y="240" width="558" height="34" rx="4" fill="#f6dfd4"/>
+<rect x="436" y="240" width="149.544" height="34" rx="4" fill="#166758"/>
+<text x="450" y="263" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">268</text>
+<text x="984" y="263" font-size="17" fill="#7e361e" font-weight="700" text-anchor="end">732</text>
+<text x="1152" y="263" font-size="21" fill="#18333c" font-weight="700" text-anchor="end">219</text>
+<text x="48" y="324" font-size="17" fill="#17685c" font-weight="700" text-anchor="start">S2</text>
+<text x="91" y="324" font-size="16" fill="#18333c" font-weight="400" text-anchor="start">Different frames</text>
+<text x="405" y="324" font-size="19" fill="#18333c" font-weight="400" text-anchor="end">4.20</text>
+<rect x="436" y="302" width="558" height="34" rx="4" fill="#f6dfd4"/>
+<rect x="436" y="302" width="187.488" height="34" rx="4" fill="#166758"/>
+<text x="450" y="325" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">336</text>
+<text x="984" y="325" font-size="17" fill="#7e361e" font-weight="700" text-anchor="end">664</text>
+<text x="1152" y="325" font-size="21" fill="#18333c" font-weight="700" text-anchor="end">159</text>
+<text x="48" y="386" font-size="17" fill="#17685c" font-weight="700" text-anchor="start">S3</text>
+<text x="91" y="386" font-size="16" fill="#18333c" font-weight="400" text-anchor="start">Different frames or T2 roles</text>
+<text x="405" y="386" font-size="19" fill="#18333c" font-weight="400" text-anchor="end">4.45</text>
+<rect x="436" y="364" width="558" height="34" rx="4" fill="#f6dfd4"/>
+<rect x="436" y="364" width="198.648" height="34" rx="4" fill="#166758"/>
+<text x="450" y="387" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">356</text>
+<text x="984" y="387" font-size="17" fill="#7e361e" font-weight="700" text-anchor="end">644</text>
+<text x="1152" y="387" font-size="21" fill="#18333c" font-weight="700" text-anchor="end">145</text>
+<text x="48" y="448" font-size="17" fill="#17685c" font-weight="700" text-anchor="start">S4</text>
+<text x="91" y="448" font-size="16" fill="#18333c" font-weight="400" text-anchor="start">Any second eligible row</text>
+<text x="405" y="448" font-size="19" fill="#18333c" font-weight="400" text-anchor="end">4.95</text>
+<rect x="436" y="426" width="558" height="34" rx="4" fill="#f6dfd4"/>
+<rect x="436" y="426" width="220.968" height="34" rx="4" fill="#166758"/>
+<text x="450" y="449" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">396</text>
+<text x="984" y="449" font-size="17" fill="#7e361e" font-weight="700" text-anchor="end">604</text>
+<text x="1152" y="449" font-size="21" fill="#18333c" font-weight="700" text-anchor="end">123</text>
+<text x="48" y="510" font-size="17" fill="#17685c" font-weight="700" text-anchor="start">S5</text>
+<text x="91" y="510" font-size="16" fill="#18333c" font-weight="400" text-anchor="start">All time-eligible rows</text>
+<text x="405" y="510" font-size="19" fill="#18333c" font-weight="400" text-anchor="end">11.30</text>
+<rect x="436" y="488" width="558" height="34" rx="4" fill="#f6dfd4"/>
+<rect x="436" y="488" width="504.432" height="34" rx="4" fill="#166758"/>
+<text x="450" y="511" font-size="17" fill="#ffffff" font-weight="700" text-anchor="start">904</text>
+<text x="984" y="511" font-size="17" fill="#7e361e" font-weight="700" text-anchor="end">96</text>
+<text x="1152" y="511" font-size="21" fill="#18333c" font-weight="700" text-anchor="end">9</text>
+<path d="M48 549H1152" stroke="#becdca"/>
+<text x="48" y="586" font-size="17" fill="#18333c" font-weight="400" text-anchor="start">¹ Additional 30-second clips beyond 80, rounded up at constant yield and 100% retention.</text>
+<text x="48" y="618" font-size="17" fill="#18333c" font-weight="400" text-anchor="start">Source independence and usable yield are unverified. Repeated prompts share evidence.</text>
+<text x="48" y="651" font-size="14" fill="#4b676a" font-weight="400" text-anchor="start">Source   Course 02A · final 20-clip export     /     r06 CPU recount</text>
+</g></svg>

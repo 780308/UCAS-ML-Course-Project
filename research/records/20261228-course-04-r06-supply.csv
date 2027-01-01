@@ -1,0 +1,16 @@
+cohort,clips,task,generated_rows,time_eligible_rows,time_miss_rows,groups,time_eligible_groups,provisional_groups,technical_pending_groups,excluded_groups,human_pending_groups,old_queue_pending_items,S1,S2,S3,S4,S5,generated_rows_per_clip,time_eligible_rows_per_clip,time_miss_rows_per_clip,groups_per_clip,time_eligible_groups_per_clip,provisional_groups_per_clip,technical_pending_groups_per_clip,excluded_groups_per_clip,human_pending_groups_per_clip,old_queue_pending_items_per_clip,most_frequent_generation_rejections,rejection_events_per_top_reason
+first5,5,T1,69,19,50,9,9,0,1,8,9,19,9,14,14,14,19,13.8,3.8,10.0,1.8,1.8,0.0,0.2,1.6,1.8,3.8,ambiguous_object_reference,2421
+first5,5,T2,22,6,16,2,2,0,0,2,2,6,2,2,4,4,6,4.4,1.2,3.2,0.4,0.4,0.0,0.0,0.4,0.4,1.2,ambiguous_object_reference,42036
+first5,5,T3,77,19,58,10,7,1,0,9,10,22,7,8,8,13,19,15.4,3.8,11.6,2.0,1.4,0.2,0.0,1.8,2.0,4.4,inconsistent_object_motion,501
+first5,5,T4,2,2,0,2,2,0,1,1,2,2,2,2,2,2,2,0.4,0.4,0.0,0.4,0.4,0.0,0.2,0.2,0.4,0.4,ambiguous_camera_turn|inconsistent_camera_path|insufficient_camera_travel,1
+first5,5,all,170,46,124,23,20,1,2,20,23,49,20,26,28,33,46,34.0,9.2,24.8,4.6,4.0,0.2,0.4,4.0,4.6,9.8,NA,NA
+new15,15,T1,108,29,79,32,22,0,5,27,32,0,22,27,27,27,29,7.2,1.933333,5.266667,2.133333,1.466667,0.0,0.333333,1.8,2.133333,0.0,ambiguous_object_reference,17583
+new15,15,T2,36,14,22,5,3,1,0,4,5,0,3,3,6,6,14,2.4,0.933333,1.466667,0.333333,0.2,0.066667,0.0,0.266667,0.333333,0.0,ambiguous_object_reference,408690
+new15,15,T3,500,126,374,30,11,3,3,24,30,0,11,17,17,22,126,33.333333,8.4,24.933333,2.0,0.733333,0.2,0.2,1.6,2.0,0.0,inconsistent_object_motion,3678
+new15,15,T4,11,11,0,11,11,6,4,1,11,0,11,11,11,11,11,0.733333,0.733333,0.0,0.733333,0.733333,0.4,0.266667,0.066667,0.733333,0.0,ambiguous_camera_turn,3
+new15,15,all,655,180,475,78,47,10,12,56,78,0,47,58,61,66,180,43.666667,12.0,31.666667,5.2,3.133333,0.666667,0.8,3.733333,5.2,0.0,NA,NA
+all20,20,T1,177,48,129,41,31,0,6,35,41,19,31,41,41,41,48,8.85,2.4,6.45,2.05,1.55,0.0,0.3,1.75,2.05,0.95,ambiguous_object_reference,20004
+all20,20,T2,58,20,38,7,5,1,0,6,7,6,5,5,10,10,20,2.9,1.0,1.9,0.35,0.25,0.05,0.0,0.3,0.35,0.3,ambiguous_object_reference,450726
+all20,20,T3,577,145,432,40,18,4,3,33,40,22,18,25,25,35,145,28.85,7.25,21.6,2.0,0.9,0.2,0.15,1.65,2.0,1.1,inconsistent_object_motion,4179
+all20,20,T4,13,13,0,13,13,6,5,2,13,2,13,13,13,13,13,0.65,0.65,0.0,0.65,0.65,0.3,0.25,0.1,0.65,0.1,ambiguous_camera_turn,4
+all20,20,all,825,226,599,101,67,11,14,76,101,49,67,84,89,99,226,41.25,11.3,29.95,5.05,3.35,0.55,0.7,3.8,5.05,2.45,NA,NA

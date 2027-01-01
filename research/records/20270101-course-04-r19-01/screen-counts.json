@@ -1,0 +1,57 @@
+{
+  "objects": {
+    "T1": {
+      "rows": 9,
+      "localized": 5,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 3,
+      "gap": 1
+    },
+    "T2": {
+      "rows": 62,
+      "localized": 0,
+      "match": 21,
+      "disagree": 2,
+      "inapplicable": 0,
+      "uncertain": 39,
+      "gap": 0
+    },
+    "T3": {
+      "rows": 58,
+      "localized": 0,
+      "match": 33,
+      "disagree": 1,
+      "inapplicable": 14,
+      "uncertain": 7,
+      "gap": 3
+    },
+    "T4": {
+      "rows": 0,
+      "localized": 0,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 0,
+      "gap": 0
+    },
+    "all": {
+      "rows": 129,
+      "localized": 5,
+      "match": 54,
+      "disagree": 3,
+      "inapplicable": 14,
+      "uncertain": 49,
+      "gap": 4
+    }
+  },
+  "paths": {
+    "visible_cases": 25,
+    "two_clear": 20,
+    "two_match": 19,
+    "both_second": 13,
+    "all_match": 12,
+    "silver": 11
+  }
+}

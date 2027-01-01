@@ -1,0 +1,26 @@
+{
+  "run": "20261230-course-04-r09-01",
+  "source": "20261229-course-04-human08-01",
+  "teacher": "6d4537e3f816eb92e941a938a8d62a515fa4deb1",
+  "version": "r09-1.0",
+  "clips": 9,
+  "ticks_checked": 4050,
+  "rgb_checked": 72,
+  "scheduled_points": {
+    "valid": 510,
+    "absent": 840,
+    "unknown": 0
+  },
+  "valid_logs": 9,
+  "maximum_window_s": 6.0,
+  "maximum_exact_inside": 1,
+  "maximum_valid_inside": 1,
+  "nearest_continuous": {
+    "zero": 2,
+    "one": 1
+  },
+  "low_continuous": 3,
+  "low_questions": 6,
+  "recommendation": "recognizability",
+  "exhaustive_equal_independent": true
+}

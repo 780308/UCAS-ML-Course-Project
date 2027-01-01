@@ -1,4 +1,6 @@
 # Project defaults for the trusted UCAS course repository.
+# For experiment planning, follow AGENTS.md and research/DATA_CONSTRUCTION.md.
+# Protect the first base/fit comparison and distinguish planned tests from feedback-driven runs.
 model = "gpt-6.3-astra"
 model_reasoning_effort = "xhigh"
 

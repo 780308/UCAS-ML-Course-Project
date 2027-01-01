@@ -1,0 +1,259 @@
+{
+  "event": "20261229-course-04-r06-a-comparison",
+  "revision": "r01",
+  "edition": "release02",
+  "scope": "Study A, previously seen T3 items, no adjudication",
+  "cross_input_unit": "distinct prompts",
+  "h1_unit": "contrasts sharing representatives",
+  "h2_reference": "historical human judgments",
+  "empty_denominator": "NA",
+  "reviewer_code_deviation": "Owner-confirmed case difference, two original files only",
+  "counts": {
+    "items": 6,
+    "pairs": 4,
+    "representatives": 2,
+    "historical_direction_count": 6,
+    "primary": {
+      "cells": {
+        "same_direction": 6,
+        "film_only": 0,
+        "frames_only": 0,
+        "different_directions": 0,
+        "both_no_option": 0,
+        "insufficient_or_identity": 0
+      },
+      "conflicts": 0,
+      "frames": {
+        "H1_counts": {
+          "supported": 0,
+          "against": 4,
+          "unresolved": 0,
+          "conclusive": 4,
+          "both_valid": 4
+        },
+        "H2_by_side": {
+          "first_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          },
+          "second_match": {
+            "matches": 4,
+            "valid": 4,
+            "unscored": 0
+          },
+          "both_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          }
+        },
+        "H2_unique": {
+          "matches": 4,
+          "valid": 6,
+          "unscored": 0
+        },
+        "assessment": {
+          "in_window_evidence": {
+            "at_least_two": 6,
+            "fewer_than_two": 0
+          },
+          "raw": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0,
+            "abstained": 0
+          },
+          "scored": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0
+          },
+          "insufficient_citations": 0,
+          "conservative_raw_downgrades": 0
+        }
+      },
+      "film": {
+        "H1_counts": {
+          "supported": 0,
+          "against": 4,
+          "unresolved": 0,
+          "conclusive": 4,
+          "both_valid": 4
+        },
+        "H2_by_side": {
+          "first_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          },
+          "second_match": {
+            "matches": 4,
+            "valid": 4,
+            "unscored": 0
+          },
+          "both_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          }
+        },
+        "H2_unique": {
+          "matches": 4,
+          "valid": 6,
+          "unscored": 0
+        },
+        "assessment": {
+          "in_window_evidence": {
+            "at_least_two": 6,
+            "fewer_than_two": 0
+          },
+          "raw": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0,
+            "abstained": 0
+          },
+          "scored": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0
+          },
+          "insufficient_citations": 0,
+          "conservative_raw_downgrades": 0
+        }
+      },
+      "film_directions_also_supported_by_frames": {
+        "matches": 6,
+        "valid": 6,
+        "unscored": 0
+      },
+      "film_positive_pairs_also_supported_by_frames": {
+        "matches": 0,
+        "valid": 0,
+        "unscored": 0
+      }
+    },
+    "conservative": {
+      "cells": {
+        "same_direction": 6,
+        "film_only": 0,
+        "frames_only": 0,
+        "different_directions": 0,
+        "both_no_option": 0,
+        "insufficient_or_identity": 0
+      },
+      "conflicts": 0,
+      "frames": {
+        "H1_counts": {
+          "supported": 0,
+          "against": 4,
+          "unresolved": 0,
+          "conclusive": 4,
+          "both_valid": 4
+        },
+        "H2_by_side": {
+          "first_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          },
+          "second_match": {
+            "matches": 4,
+            "valid": 4,
+            "unscored": 0
+          },
+          "both_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          }
+        },
+        "H2_unique": {
+          "matches": 4,
+          "valid": 6,
+          "unscored": 0
+        },
+        "assessment": {
+          "in_window_evidence": {
+            "at_least_two": 6,
+            "fewer_than_two": 0
+          },
+          "raw": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0,
+            "abstained": 0
+          },
+          "scored": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0
+          },
+          "insufficient_citations": 0,
+          "conservative_raw_downgrades": 0
+        }
+      },
+      "film": {
+        "H1_counts": {
+          "supported": 0,
+          "against": 4,
+          "unresolved": 0,
+          "conclusive": 4,
+          "both_valid": 4
+        },
+        "H2_by_side": {
+          "first_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          },
+          "second_match": {
+            "matches": 4,
+            "valid": 4,
+            "unscored": 0
+          },
+          "both_match": {
+            "matches": 0,
+            "valid": 4,
+            "unscored": 0
+          }
+        },
+        "H2_unique": {
+          "matches": 4,
+          "valid": 6,
+          "unscored": 0
+        },
+        "assessment": {
+          "in_window_evidence": {
+            "at_least_two": 6,
+            "fewer_than_two": 0
+          },
+          "raw": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0,
+            "abstained": 0
+          },
+          "scored": {
+            "valid_direction": 6,
+            "explicit_no_option": 0,
+            "insufficient_evidence": 0
+          },
+          "insufficient_citations": 0,
+          "conservative_raw_downgrades": 0
+        }
+      },
+      "film_directions_also_supported_by_frames": {
+        "matches": 6,
+        "valid": 6,
+        "unscored": 0
+      },
+      "film_positive_pairs_also_supported_by_frames": {
+        "matches": 0,
+        "valid": 0,
+        "unscored": 0
+      }
+    }
+  }
+}

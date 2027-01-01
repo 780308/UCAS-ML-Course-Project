@@ -1,0 +1,5 @@
+phase,clip,rows,images,strips,seconds_first_read_to_response
+first,V01,21,8,0,204.743
+first,V02,84,8,0,232.151
+second,V01,21,38,14,328.126
+second,V02,84,76,30,689.769

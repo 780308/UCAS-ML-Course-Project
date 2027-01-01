@@ -1,0 +1,5 @@
+scope,total,disjoint,different,same,nonreferent,part_or_merged,unknown
+P5,1,1,1,0,0,0,0
+cross,6,6,6,0,0,0,0
+P6,55,55,0,0,55,0,0
+P8,3,3,3,0,0,0,0

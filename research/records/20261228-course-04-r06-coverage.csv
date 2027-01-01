@@ -1,0 +1,4 @@
+cohort,videos,groups,questions,qa_ids_verified,full_sample_grids,referent_times_absent,two_samples_inside,sampled_start,sampled_end,minimum_last_sample_lag_s,maximum_last_sample_lag_s,tracking_occurrences,tracking_unique,geometry_occurrences,geometry_unique,in_range_sample_tracking_coincidences,in_range_sample_geometry_coincidences,missing_tracking,missing_geometry,transitions_each_direction,windows_touching_image_edge,windows_with_historical_controls,windows_without_controls,pending_human_items,pending_human_judgments
+A,1,2,6,6,6,6,6,6,0,0.733333,3.733333,196,77,44,17,6,6,0,0,190,6,6,0,6,12
+B,5,6,12,12,12,12,12,2,0,1.4,3.733333,487,373,107,81,8,2,0,0,475,8,0,12,12,24
+pooled,6,8,18,18,18,18,18,8,0,0.733333,3.733333,683,450,151,98,14,8,0,0,665,14,6,12,18,36

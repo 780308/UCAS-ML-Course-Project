@@ -1,0 +1,399 @@
+{
+  "hypotheses": [
+    {
+      "test": "timing_pass_inapplicable",
+      "status": "supported",
+      "positive": 12,
+      "target_rows": 23,
+      "unresolved": 10,
+      "target_groups": 13,
+      "positive_groups": 7
+    },
+    {
+      "test": "timing_fail_supported",
+      "status": "undetermined",
+      "positive": 0,
+      "target_rows": 82,
+      "unresolved": 61,
+      "target_groups": 16,
+      "positive_groups": 0
+    },
+    {
+      "test": "low_continuous_ambiguous",
+      "status": "supported",
+      "positive": 9,
+      "target_rows": 10,
+      "unresolved": 0,
+      "target_groups": 3,
+      "positive_groups": 2
+    },
+    {
+      "test": "stable_reference_and_surface_change",
+      "status": "supported",
+      "positive": 23,
+      "target_rows": 30,
+      "unresolved": 2,
+      "target_groups": 5,
+      "positive_groups": 3
+    },
+    {
+      "test": "surface_change_attachment_only",
+      "status": "supported",
+      "positive": 15,
+      "target_rows": 30,
+      "unresolved": 2,
+      "target_groups": 5,
+      "positive_groups": 2
+    }
+  ],
+  "visual_cross": [
+    {
+      "task": "T1",
+      "images": "inapplicable",
+      "film": "uncertain",
+      "rows": 5
+    },
+    {
+      "task": "T1",
+      "images": "uncertain",
+      "film": "uncertain",
+      "rows": 33
+    },
+    {
+      "task": "T2",
+      "images": "inapplicable",
+      "film": "supports",
+      "rows": 2
+    },
+    {
+      "task": "T2",
+      "images": "inapplicable",
+      "film": "uncertain",
+      "rows": 8
+    },
+    {
+      "task": "T2",
+      "images": "uncertain",
+      "film": "supports",
+      "rows": 12
+    },
+    {
+      "task": "T2",
+      "images": "uncertain",
+      "film": "uncertain",
+      "rows": 14
+    },
+    {
+      "task": "T3",
+      "images": "inapplicable",
+      "film": "inapplicable",
+      "rows": 16
+    },
+    {
+      "task": "T3",
+      "images": "uncertain",
+      "film": "inapplicable",
+      "rows": 8
+    },
+    {
+      "task": "T3",
+      "images": "uncertain",
+      "film": "supports",
+      "rows": 4
+    },
+    {
+      "task": "T3",
+      "images": "uncertain",
+      "film": "uncertain",
+      "rows": 2
+    },
+    {
+      "task": "T4",
+      "images": "supports",
+      "film": "supports",
+      "rows": 1
+    }
+  ],
+  "motion_union": [
+    {
+      "layer": "zero",
+      "criterion": "all_items",
+      "rows": 2,
+      "groups": 2,
+      "unique_target_pairs": 2,
+      "clips": 1
+    },
+    {
+      "layer": "zero",
+      "criterion": "continuous",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "zero",
+      "criterion": "continuous_ambiguous",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "zero",
+      "criterion": "risk_any",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "zero",
+      "criterion": "risk_attachment",
+      "rows": 0,
+      "groups": 0,
+      "unique_target_pairs": 0,
+      "clips": 0
+    },
+    {
+      "layer": "zero",
+      "criterion": "risk_only_landmark",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "zero",
+      "criterion": "risk_indeterminate",
+      "rows": 0,
+      "groups": 0,
+      "unique_target_pairs": 0,
+      "clips": 0
+    },
+    {
+      "layer": "one",
+      "criterion": "all_items",
+      "rows": 25,
+      "groups": 5,
+      "unique_target_pairs": 6,
+      "clips": 2
+    },
+    {
+      "layer": "one",
+      "criterion": "continuous",
+      "rows": 9,
+      "groups": 2,
+      "unique_target_pairs": 2,
+      "clips": 1
+    },
+    {
+      "layer": "one",
+      "criterion": "continuous_ambiguous",
+      "rows": 8,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "one",
+      "criterion": "risk_any",
+      "rows": 19,
+      "groups": 3,
+      "unique_target_pairs": 4,
+      "clips": 2
+    },
+    {
+      "layer": "one",
+      "criterion": "risk_attachment",
+      "rows": 13,
+      "groups": 2,
+      "unique_target_pairs": 3,
+      "clips": 1
+    },
+    {
+      "layer": "one",
+      "criterion": "risk_only_landmark",
+      "rows": 6,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "one",
+      "criterion": "risk_indeterminate",
+      "rows": 2,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "all_items",
+      "rows": 3,
+      "groups": 2,
+      "unique_target_pairs": 3,
+      "clips": 2
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "continuous",
+      "rows": 3,
+      "groups": 2,
+      "unique_target_pairs": 3,
+      "clips": 2
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "continuous_ambiguous",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "risk_any",
+      "rows": 3,
+      "groups": 2,
+      "unique_target_pairs": 3,
+      "clips": 2
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "risk_attachment",
+      "rows": 2,
+      "groups": 1,
+      "unique_target_pairs": 2,
+      "clips": 1
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "risk_only_landmark",
+      "rows": 1,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "two_plus",
+      "criterion": "risk_indeterminate",
+      "rows": 0,
+      "groups": 0,
+      "unique_target_pairs": 0,
+      "clips": 0
+    },
+    {
+      "layer": "low",
+      "criterion": "all_items",
+      "rows": 27,
+      "groups": 5,
+      "unique_target_pairs": 8,
+      "clips": 2
+    },
+    {
+      "layer": "low",
+      "criterion": "continuous",
+      "rows": 10,
+      "groups": 3,
+      "unique_target_pairs": 3,
+      "clips": 2
+    },
+    {
+      "layer": "low",
+      "criterion": "continuous_ambiguous",
+      "rows": 9,
+      "groups": 2,
+      "unique_target_pairs": 2,
+      "clips": 2
+    },
+    {
+      "layer": "low",
+      "criterion": "risk_any",
+      "rows": 20,
+      "groups": 3,
+      "unique_target_pairs": 5,
+      "clips": 2
+    },
+    {
+      "layer": "low",
+      "criterion": "risk_attachment",
+      "rows": 13,
+      "groups": 2,
+      "unique_target_pairs": 3,
+      "clips": 1
+    },
+    {
+      "layer": "low",
+      "criterion": "risk_only_landmark",
+      "rows": 7,
+      "groups": 1,
+      "unique_target_pairs": 2,
+      "clips": 1
+    },
+    {
+      "layer": "low",
+      "criterion": "risk_indeterminate",
+      "rows": 2,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    },
+    {
+      "layer": "all",
+      "criterion": "all_items",
+      "rows": 30,
+      "groups": 5,
+      "unique_target_pairs": 10,
+      "clips": 2
+    },
+    {
+      "layer": "all",
+      "criterion": "continuous",
+      "rows": 13,
+      "groups": 3,
+      "unique_target_pairs": 5,
+      "clips": 2
+    },
+    {
+      "layer": "all",
+      "criterion": "continuous_ambiguous",
+      "rows": 10,
+      "groups": 2,
+      "unique_target_pairs": 2,
+      "clips": 2
+    },
+    {
+      "layer": "all",
+      "criterion": "risk_any",
+      "rows": 23,
+      "groups": 3,
+      "unique_target_pairs": 7,
+      "clips": 2
+    },
+    {
+      "layer": "all",
+      "criterion": "risk_attachment",
+      "rows": 15,
+      "groups": 2,
+      "unique_target_pairs": 5,
+      "clips": 1
+    },
+    {
+      "layer": "all",
+      "criterion": "risk_only_landmark",
+      "rows": 8,
+      "groups": 1,
+      "unique_target_pairs": 2,
+      "clips": 1
+    },
+    {
+      "layer": "all",
+      "criterion": "risk_indeterminate",
+      "rows": 2,
+      "groups": 1,
+      "unique_target_pairs": 1,
+      "clips": 1
+    }
+  ]
+}

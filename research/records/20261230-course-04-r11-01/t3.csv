@@ -1,0 +1,16 @@
+clip,layer,rows,groups,no_pair,paired_rows,distinct_target_pairs,reused_target_pairs,extra_rows_sharing_target_pair,distinct_target_pair_references,reused_target_pair_references,extra_rows_sharing_target_pair_reference,tracking_continuous,tracking_interrupted,tracking_boundary,tracking_unknown,tracking_not_checked,identity_unique,identity_ambiguous,identity_unseen,identity_continuous_unique,identity_continuous_ambiguous,identity_continuous_unseen,identity_continuous_tracking_unknown,identity_continuous_tracking_not_checked,identity_continuous_unknown_eligibility,identity_continuous_test_status,identity_continuous_test_positive,identity_continuous_test_target_rows,identity_continuous_test_unresolved,identity_continuous_test_groups,identity_continuous_test_positive_groups,risk_attachment,risk_landmark,risk_none,risk_unseen,risk_test_status,risk_test_positive,risk_test_target_rows,risk_test_unresolved,risk_test_groups,risk_test_positive_groups,risk_attachment_only_test_status,risk_attachment_only_test_positive,risk_attachment_only_test_target_rows,risk_attachment_only_test_unresolved,risk_attachment_only_test_groups,risk_attachment_only_test_positive_groups
+V01,zero,2,2,0,2,2,0,0,2,0,0,1,0,1,0,0,0,2,0,0,1,0,0,0,0,supported,1,1,0,1,1,0,1,1,0,supported,1,2,0,2,1,not_supported_in_batch,0,2,0,2,0
+V01,one,11,3,0,11,3,3,8,3,3,8,0,8,3,0,0,0,11,0,0,0,0,0,0,0,undetermined,0,0,0,0,0,0,6,3,2,supported,6,11,2,3,1,undetermined,0,11,2,3,0
+V01,two_plus,1,1,0,1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,supported,1,1,0,1,1,0,1,0,0,supported,1,1,0,1,1,not_supported_in_batch,0,1,0,1,0
+V01,low,13,3,0,13,5,3,8,5,3,8,1,8,4,0,0,0,13,0,0,1,0,0,0,0,supported,1,1,0,1,1,0,7,4,2,supported,7,13,2,3,1,undetermined,0,13,2,3,0
+V01,all,14,3,0,14,5,4,9,5,4,9,2,8,4,0,0,0,14,0,0,2,0,0,0,0,supported,2,2,0,1,1,0,8,4,2,supported,8,14,2,3,1,undetermined,0,14,2,3,0
+V02,zero,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,undetermined,0,0,0,0,0,0,0,0,0,undetermined,0,0,0,0,0,undetermined,0,0,0,0,0
+V02,one,14,2,0,14,3,2,11,3,2,11,9,5,0,0,0,6,8,0,1,8,0,0,0,0,supported,8,9,0,2,1,13,0,1,0,supported,13,14,0,2,2,supported,13,14,0,2,2
+V02,two_plus,2,1,0,2,2,0,0,2,0,0,2,0,0,0,0,2,0,0,2,0,0,0,0,0,not_supported_in_batch,0,2,0,1,0,2,0,0,0,supported,2,2,0,1,1,supported,2,2,0,1,1
+V02,low,14,2,0,14,3,2,11,3,2,11,9,5,0,0,0,6,8,0,1,8,0,0,0,0,supported,8,9,0,2,1,13,0,1,0,supported,13,14,0,2,2,supported,13,14,0,2,2
+V02,all,16,2,0,16,5,2,11,5,2,11,11,5,0,0,0,8,8,0,3,8,0,0,0,0,supported,8,11,0,2,1,15,0,1,0,supported,15,16,0,2,2,supported,15,16,0,2,2
+all,zero,2,2,0,2,2,0,0,2,0,0,1,0,1,0,0,0,2,0,0,1,0,0,0,0,supported,1,1,0,1,1,0,1,1,0,supported,1,2,0,2,1,not_supported_in_batch,0,2,0,2,0
+all,one,25,5,0,25,6,5,19,6,5,19,9,13,3,0,0,6,19,0,1,8,0,0,0,0,supported,8,9,0,2,1,13,6,4,2,supported,19,25,2,5,3,supported,13,25,2,5,2
+all,two_plus,3,2,0,3,3,0,0,3,0,0,3,0,0,0,0,2,1,0,2,1,0,0,0,0,supported,1,3,0,2,1,2,1,0,0,supported,3,3,0,2,2,supported,2,3,0,2,1
+all,low,27,5,0,27,8,5,19,8,5,19,10,13,4,0,0,6,21,0,1,9,0,0,0,0,supported,9,10,0,3,2,13,7,5,2,supported,20,27,2,5,3,supported,13,27,2,5,2
+all,all,30,5,0,30,10,6,20,10,6,20,13,13,4,0,0,8,22,0,3,10,0,0,0,0,supported,10,13,0,3,2,15,8,5,2,supported,23,30,2,5,3,supported,15,30,2,5,2

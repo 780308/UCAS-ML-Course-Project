@@ -1,0 +1,12 @@
+task,category,reason,rows
+T1,U,inapplicability_unresolved,2
+T1,U,no_independent_scale,33
+T1,X,nonunique_reference,3
+T2,U,film_only,12
+T2,U,inapplicability_unresolved,4
+T2,U,insufficient_image_evidence,14
+T2,X,nonunique_reference,6
+T3,U,film_only,4
+T3,U,insufficient_image_evidence,2
+T3,X,stationary,24
+T4,K,supported_original,1

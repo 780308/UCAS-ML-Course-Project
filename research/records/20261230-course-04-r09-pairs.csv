@@ -1,0 +1,5 @@
+layer,questions,questions_continuous,questions_boundary,questions_unknown,questions_interrupted,pairs,pairs_continuous,pairs_boundary,pairs_unknown,pairs_interrupted
+zero,3,2,0,0,1,46,2,14,0,30
+one,3,1,1,0,1,26,2,10,0,14
+two_plus,3,3,0,0,0,3,3,0,0,0
+all,9,6,1,0,2,75,7,24,0,44

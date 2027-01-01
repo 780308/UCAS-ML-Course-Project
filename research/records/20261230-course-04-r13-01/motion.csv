@@ -1,0 +1,9 @@
+decision,coverage,windows,targets,paired_windows,target_pairs,max_reuse,distinct_pairs,nominated_targets_times,midpoint_pass,midpoint_targets,same_pass,cross_pass,loss_eligibility_only,loss_collision_only,loss_both,loss_pass,kind_concurrent_only,kind_other_time_only,kind_mixed,kind_none,same_valid,same_absent,same_unscheduled,same_unknown,same_no_image,span_continuous,span_boundary,span_unknown,span_interrupted,span_no_pair,inside_valid,inside_absent,inside_unscheduled,inside_unknown
+rejected,0,14,12,14,14,1,5,0,1,1,14,0,0,1,13,0,14,0,0,0,0,0,0,0,14,4,8,0,2,0,0,0,0,0
+rejected,1,162,19,162,34,13,4,34,1,1,160,0,2,3,157,0,160,0,0,2,66,0,96,0,0,16,62,0,84,0,66,0,96,0
+rejected,2,52,8,52,9,10,2,15,0,0,52,0,0,0,52,0,52,0,0,0,25,0,27,0,0,49,0,0,3,0,45,0,59,0
+rejected,all,228,20,228,55,13,9,34,2,1,226,0,2,4,222,0,226,0,0,2,91,0,123,0,14,69,70,0,89,0,111,0,155,0
+G0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G0,1,3,1,3,1,3,1,1,3,1,0,0,0,0,0,3,0,0,0,3,0,0,3,0,0,0,0,0,3,0,0,0,3,0
+G0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G0,all,3,1,3,1,3,1,1,3,1,0,0,0,0,0,3,0,0,0,3,0,0,3,0,0,0,0,0,3,0,0,0,3,0

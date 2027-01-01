@@ -1,0 +1,12 @@
+task,images,film,rows
+T1,inapplicable,uncertain,5
+T1,uncertain,uncertain,33
+T2,inapplicable,supports,2
+T2,inapplicable,uncertain,8
+T2,uncertain,supports,12
+T2,uncertain,uncertain,14
+T3,inapplicable,inapplicable,16
+T3,uncertain,inapplicable,8
+T3,uncertain,supports,4
+T3,uncertain,uncertain,2
+T4,supports,supports,1

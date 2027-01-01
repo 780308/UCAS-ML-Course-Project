@@ -1,0 +1,6 @@
+task,target,equal_capacity,gap,S0_cap_gap,S1_cap_gap,S2_cap_gap
+T1,10,0,10,5,7,10
+T2,10,0,10,0,4,10
+T3,20,0,20,19,20,20
+T4,5,1,4,4,4,4
+all,45,1,44,28,35,44

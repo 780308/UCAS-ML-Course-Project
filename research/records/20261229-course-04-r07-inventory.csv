@@ -1,0 +1,4 @@
+coverage,questions_before,questions_after,groups_before,excluded_groups,groups_after,clips_after,selected_groups,selected_clips,vacancies
+zero,46,13,0,0,0,0,0,0,3
+one,328,100,19,3,16,9,3,3,0
+two_plus,126,9,11,8,3,3,3,3,0

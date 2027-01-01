@@ -1,0 +1,13 @@
+unit,zero,one,two_plus,units
+group,0,1,0,2
+group,0,1,1,1
+group,1,1,0,1
+group,1,1,1,1
+target_pair,0,0,1,2
+target_pair,0,1,0,6
+target_pair,1,0,0,1
+target_pair,1,0,1,1
+target_pair_reference,0,0,1,2
+target_pair_reference,0,1,0,6
+target_pair_reference,1,0,0,1
+target_pair_reference,1,0,1,1

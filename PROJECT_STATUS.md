@@ -2,7 +2,15 @@
 
 Updated 2027-01-01, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
 
-## Current action · 2027-01-01 · Phase 4 · Course-04 r18
+## Current action · 2027-01-01 · Phase 4 · Course-04 r19
+
+**Keep the original 30-second M0 inputs for the first fit.** The [r19 production record](research/records/20270101-course-04-r19-01/REPORT.md) separates the requested 1,000-example automatic baseline from strict evidence. The [source-path pilot](research/records/20270101-course-04-r19-01/pilot.md) accepted 11 Silver parents after checking all one-second increments. Earlier lots, source holds and ratings are unchanged. The [paired generator study](research/records/20270101-course-04-r19-01/generation.md) found localized G2 evidence on only one source. Keep 211-frame experiments out of the training package.
+
+**Next action.** Wait for explicit Gemini permission. Check the live instructor revision, clean base, native CPU fixture, real training collator and 1,000 supervised rows before fitting. Reserve E0 and E1. No Val100 results or training utility claims were produced. Keep any E2 decision independent of new validation feedback. See [reproduction](research/records/20270101-course-04-r19-01/REPLAY.md) and the [aggregate comparison](research/records/20270101-course-04-r19-01/comparison.json).
+
+**Handoff v04 only.** The [inventory](research/records/20270101-course-04-r19-01/final.json) has 1,000 distinct unchanged teacher examples, 41 clips and 331 evidence units. Seven historical Gold and 11 pilot Silver entries are included once. The other 982 are weak-only. The [audit](research/records/20270101-course-04-r19-01/audit.json) had no explicit contradiction, with 17 unresolved in 60 random and 11 in 20 targeted checks. T1 localization cannot validate metres. The two earlier packages remain withheld. See the [report note](research/records/20270101-course-04-r19-01/REPORT.md#report-note) and [independent review](research/records/20270101-course-04-r19-01/review.md).
+
+## Historical action · 2027-01-01 · Phase 4 · Course-04 r18
 
 **The authorized production queue is complete. Formal release is blocked.** All 47 fresh M0 positions were attempted once. There were 29 ordinary completions, 14 resource quarantines including a genuine zero, and four failures with unknown yield. They produced 2,525 measured rows including 712 quarantined. Including r17, the 62-position production ledger has 3,370 measured rows. The 2,658 outside resource quarantine cover 702 distinct evidence units, of which only 370 pass the timing test. Mechanical checks retained 165. Prior decisions and connected holds left 154 for inspection. See the [report](research/records/20270101-course-04-r18-01/REPORT.md), [report note](research/records/20270101-course-04-r18-01/REPORT.md#report-note), [capacity](research/records/20270101-course-04-r18-01/capacity.json), [incident controls](research/records/20270101-course-04-r18-01/operations.md), [reproduction record](research/records/20270101-course-04-r18-01/REPLAY.md) and [checksums](research/records/20270101-course-04-r18-01/SHA256SUMS).
 

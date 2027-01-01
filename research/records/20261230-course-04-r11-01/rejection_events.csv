@@ -1,0 +1,11 @@
+task,category,events
+T1,ambiguous_object_reference,1381
+T2,ambiguous_object_reference,19320
+T2,ambiguous_quadrant,42
+T3,insufficient_track_observations,29
+T3,insufficient_temporal_coverage,96
+T3,insufficient_object_displacement,43
+T3,ambiguous_motion_direction,12
+T3,ambiguous_object_reference,243
+T3,inconsistent_object_motion,625
+T4,ambiguous_camera_turn,1

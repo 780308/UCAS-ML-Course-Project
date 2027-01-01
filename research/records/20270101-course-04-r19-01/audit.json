@@ -1,0 +1,96 @@
+{
+  "random": {
+    "T1": {
+      "rows": 22,
+      "localized": 14,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 4,
+      "gap": 4
+    },
+    "T2": {
+      "rows": 4,
+      "localized": 0,
+      "match": 2,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 2,
+      "gap": 0
+    },
+    "T3": {
+      "rows": 34,
+      "localized": 0,
+      "match": 27,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 3,
+      "gap": 4
+    },
+    "T4": {
+      "rows": 0,
+      "localized": 0,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 0,
+      "gap": 0
+    },
+    "all": {
+      "rows": 60,
+      "localized": 14,
+      "match": 29,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 9,
+      "gap": 8
+    }
+  },
+  "risk": {
+    "T1": {
+      "rows": 20,
+      "localized": 9,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 5,
+      "gap": 6
+    },
+    "T2": {
+      "rows": 0,
+      "localized": 0,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 0,
+      "gap": 0
+    },
+    "T3": {
+      "rows": 0,
+      "localized": 0,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 0,
+      "gap": 0
+    },
+    "T4": {
+      "rows": 0,
+      "localized": 0,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 0,
+      "gap": 0
+    },
+    "all": {
+      "rows": 20,
+      "localized": 9,
+      "match": 0,
+      "disagree": 0,
+      "inapplicable": 0,
+      "uncertain": 5,
+      "gap": 6
+    }
+  }
+}

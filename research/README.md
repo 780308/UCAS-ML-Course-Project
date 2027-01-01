@@ -1,10 +1,14 @@
 # Evidence-based construction of spatial QA training data
 
+[Course 04 r19](records/20270101-course-04-r19-01/REPORT.md) · [r18 results](records/20270101-course-04-r18-01/REPORT.md) · [Earlier public snapshots](records/COURSE_HISTORY.md) · [r15 method handoff](records/20261231-course-04-r15-01/next.md)
+
 [Course 04 r16 and r17](records/20261231-course-04-r16-02/REPORT.md) · [Registered comparison](records/20261231-course-04-r16-02/protocol.md) · [Reproduction](records/20261231-course-04-r16-02/REPLAY.md) · [Aggregate checker](src/course_r17_arithmetic.py)
 
-[Course 04 r15](records/20261231-course-04-r15-01/REPORT.md) · [Protocol](records/20261231-course-04-r15-01/protocol.md) · [Paired method handoff](records/20261231-course-04-r15-01/next.md) · [Shared-cache interface](src/course_r15_reference.py) · [Training-input probe](src/course_r15_loader.py)
+The [evidence-based data construction plan](DATA_CONSTRUCTION.md) records the approved 30 December 2026 change of direction, the generation and selection comparisons and the conditions for an answer-only experiment. The earlier study below remains part of the development history.
 
-The [delivery rule](../AGENTS.md#start-here) applies before starting any new experiment. Measure distinct supported examples while preserving the baseline, fixed budget and final model comparison. Keep answer-only edits separate. Historical studies below retain their original scope.
+Follow the [delivery gate](../AGENTS.md#start-here) before launching new research. The [r15 method and engineering run](records/20261231-course-04-r15-01/REPORT.md) prepared the paired comparison. Preserve one complete formal training and evaluation cycle.
+
+Use the [validation and feedback plan](DATA_CONSTRUCTION.md#validation-and-feedback) to distinguish development audits, the E0/E1 course comparison, a conditional E2 data comparison and an optional exploratory E3. Record prior exposure and the decision rule in the [run template](records/RUN_TEMPLATE.md#model-comparisons-and-feedback). Carry the paired evidence and limitations into the [report note](records/REPORT_NOTE_TEMPLATE.md).
 
 # Viewer-relative answer correction
 

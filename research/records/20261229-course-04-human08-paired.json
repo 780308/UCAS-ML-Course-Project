@@ -1,0 +1,223 @@
+{
+  "event": "20261229-course-04-human08-01",
+  "revision": "paired-r01",
+  "readers": 1,
+  "pairs": 9,
+  "original_automatic_contact_check": false,
+  "separate_scheduled_contact_confirmation": true,
+  "registered": {
+    "by_window": {
+      "zero": {
+        "n": 3,
+        "flow": {
+          "U_to_D": 2,
+          "U_to_N": 1
+        },
+        "retained": 0,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 3,
+        "still_uncertain": 0,
+        "missing": 0,
+        "direction_pairs": 0,
+        "same_unique_direction": 0,
+        "changed_unique_direction": 0,
+        "change_rate": null,
+        "decidable_frames": 0,
+        "decidable_film": 3
+      },
+      "one": {
+        "n": 3,
+        "flow": {
+          "N_to_N": 1,
+          "U_to_D": 2
+        },
+        "retained": 1,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 2,
+        "still_uncertain": 0,
+        "missing": 0,
+        "direction_pairs": 0,
+        "same_unique_direction": 0,
+        "changed_unique_direction": 0,
+        "change_rate": null,
+        "decidable_frames": 1,
+        "decidable_film": 3
+      },
+      "two_plus": {
+        "n": 3,
+        "flow": {
+          "D_to_D": 2,
+          "N_to_N": 1
+        },
+        "retained": 3,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 0,
+        "still_uncertain": 0,
+        "missing": 0,
+        "direction_pairs": 2,
+        "same_unique_direction": 2,
+        "changed_unique_direction": 0,
+        "change_rate": 0.0,
+        "decidable_frames": 3,
+        "decidable_film": 3
+      }
+    },
+    "overall": {
+      "n": 9,
+      "flow": {
+        "D_to_D": 2,
+        "N_to_N": 2,
+        "U_to_D": 4,
+        "U_to_N": 1
+      },
+      "retained": 4,
+      "revised": 0,
+      "now_uncertain": 0,
+      "newly_decidable": 5,
+      "still_uncertain": 0,
+      "missing": 0,
+      "direction_pairs": 2,
+      "same_unique_direction": 2,
+      "changed_unique_direction": 0,
+      "change_rate": 0.0,
+      "decidable_frames": 4,
+      "decidable_film": 9
+    },
+    "low_coverage": {
+      "n": 6,
+      "flow": {
+        "N_to_N": 1,
+        "U_to_D": 4,
+        "U_to_N": 1
+      },
+      "retained": 1,
+      "revised": 0,
+      "now_uncertain": 0,
+      "newly_decidable": 5,
+      "still_uncertain": 0,
+      "missing": 0,
+      "direction_pairs": 0,
+      "same_unique_direction": 0,
+      "changed_unique_direction": 0,
+      "change_rate": null,
+      "decidable_frames": 1,
+      "decidable_film": 6
+    },
+    "broader_check_triggered": false
+  },
+  "first_round_uncertainty_paths": {
+    "continuity_unconfirmed": 4,
+    "later_landmark_unresolved": 1
+  },
+  "discordant_direction_comments": 1,
+  "exploratory_treat_disputed_film_choice_as_uncertain": {
+    "by_window": {
+      "zero": {
+        "n": 3,
+        "flow": {
+          "U_to_D": 2,
+          "U_to_N": 1
+        },
+        "retained": 0,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 3,
+        "still_uncertain": 0,
+        "missing": 0,
+        "direction_pairs": 0,
+        "same_unique_direction": 0,
+        "changed_unique_direction": 0,
+        "change_rate": null,
+        "decidable_frames": 0,
+        "decidable_film": 3
+      },
+      "one": {
+        "n": 3,
+        "flow": {
+          "N_to_N": 1,
+          "U_to_D": 1,
+          "U_to_U": 1
+        },
+        "retained": 1,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 1,
+        "still_uncertain": 1,
+        "missing": 0,
+        "direction_pairs": 0,
+        "same_unique_direction": 0,
+        "changed_unique_direction": 0,
+        "change_rate": null,
+        "decidable_frames": 1,
+        "decidable_film": 2
+      },
+      "two_plus": {
+        "n": 3,
+        "flow": {
+          "D_to_D": 2,
+          "N_to_N": 1
+        },
+        "retained": 3,
+        "revised": 0,
+        "now_uncertain": 0,
+        "newly_decidable": 0,
+        "still_uncertain": 0,
+        "missing": 0,
+        "direction_pairs": 2,
+        "same_unique_direction": 2,
+        "changed_unique_direction": 0,
+        "change_rate": 0.0,
+        "decidable_frames": 3,
+        "decidable_film": 3
+      }
+    },
+    "overall": {
+      "n": 9,
+      "flow": {
+        "D_to_D": 2,
+        "N_to_N": 2,
+        "U_to_D": 3,
+        "U_to_N": 1,
+        "U_to_U": 1
+      },
+      "retained": 4,
+      "revised": 0,
+      "now_uncertain": 0,
+      "newly_decidable": 4,
+      "still_uncertain": 1,
+      "missing": 0,
+      "direction_pairs": 2,
+      "same_unique_direction": 2,
+      "changed_unique_direction": 0,
+      "change_rate": 0.0,
+      "decidable_frames": 4,
+      "decidable_film": 8
+    },
+    "low_coverage": {
+      "n": 6,
+      "flow": {
+        "N_to_N": 1,
+        "U_to_D": 3,
+        "U_to_N": 1,
+        "U_to_U": 1
+      },
+      "retained": 1,
+      "revised": 0,
+      "now_uncertain": 0,
+      "newly_decidable": 4,
+      "still_uncertain": 1,
+      "missing": 0,
+      "direction_pairs": 0,
+      "same_unique_direction": 0,
+      "changed_unique_direction": 0,
+      "change_rate": null,
+      "decidable_frames": 1,
+      "decidable_film": 5
+    },
+    "broader_check_triggered": false
+  },
+  "limitations": "Self-report with fixed order. No physical truth, model evaluation, label edits or training additions."
+}

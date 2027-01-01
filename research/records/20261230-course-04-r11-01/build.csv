@@ -1,0 +1,6 @@
+clip,frozen,worker_started,status,reviewable
+V01,True,True,completed,True
+V02,True,True,completed,True
+V03,True,True,failed_tracking,False
+V04,True,False,blocked_unstarted,False
+V05,True,False,blocked_unstarted,False

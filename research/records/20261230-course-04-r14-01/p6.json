@@ -1,0 +1,15 @@
+{
+  "intact": {
+    "n": 1,
+    "total": 75,
+    "geometry": 15
+  },
+  "F": {
+    "n": 10,
+    "total": 682,
+    "geometry": 132
+  },
+  "shared_observations_min": 43,
+  "shared_observations_max": 78,
+  "scope": "Post hoc track totals, stratified only by anchor interpretation. Later mask identity is not implied."
+}

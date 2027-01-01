@@ -48,6 +48,16 @@ If the teacher SHA changed, record the previous verified SHA. The primary can fe
 
 Use `readme.md` for release progress and `ML_Course_Project_Tutorial.pdf` pp. 1–3 for the task, fairness and report. Verify newer course announcements before fixing the base checkpoint, dataset size, step count, configuration or metric. Compare data strategies with matched budgets and controls. Record negative results and plausible confounders.
 
+## Validation and training data feedback
+
+Follow the [model comparison plan](research/DATA_CONSTRUCTION.md#validation-and-feedback). Annotation audits measure data quality. Measure training utility separately on model outputs. The following priorities guide this project. The course does not require multiple fits or four-fold validation.
+
+- Protect E0 (base evaluation) and E1 (one complete baseline fit and evaluation). Start each formal fit from the same clean course base with a fresh adapter, the fixed recipe and 1,000 distinct examples used once. Preserve enough time for the submission and report.
+- If feasible, define E2 before viewing any new Val100 results. Change one data policy at matched budget. Record the freeze time, prior exposure, comparison metric and stopping rule. A single fit supports only a before/after claim. Treat any choice influenced by public results as adaptive.
+- Keep WTours Istanbul and Val100 out of training and primary method selection. Compare the same question IDs, report gains and regressions by task and check whether they cluster by source. Keep raw predictions and per-item diagnostics private.
+- Consider one optional E3 only when a recurring error pattern suggests a testable change and independent checks on training-side material support it. Never copy validation examples, imitate individual failures or target validation answer frequencies. Disclose reuse of Val100 as exploratory. Stop if the hypothesis fails, the contrast disappears or delivery is at risk.
+- Use grouped cross-validation only when it answers a specific development question. Keep related sources together, judge against independent references and fix the procedure across folds. Do not split the formal 1,000 rows into smaller training folds. These planning rules grant no execution or publication authority.
+
 ## Publish experiment results
 
 The owner authorized a Git commit and push to [780308/UCAS-ML-Course-Project](https://github.com/780308/UCAS-ML-Course-Project) after **every completed experiment** on 2026-12-15. The primary handles publication as part of finishing the experiment without another permission prompt. Include negative results and finalized failure reports. Respect any later instruction to keep a run local. Publication of sanitized records grants no permission to distribute datasets, review packages or media.

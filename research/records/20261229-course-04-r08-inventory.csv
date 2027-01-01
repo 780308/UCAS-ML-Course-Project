@@ -1,0 +1,4 @@
+layer,rows_original,groups_original,clips_original,rows_replay,groups_replay,clips_replay,rows_eligible,groups_eligible,clips_eligible,further_rows_removed,further_groups_removed,selected,vacancies,selected_clips,selected_bracketed
+zero,46,21,12,13,10,7,13,10,7,0,0,3,0,3,3
+one,328,30,15,100,19,10,100,19,10,0,0,3,0,3,3
+two_plus,126,11,8,9,3,3,9,3,3,0,0,3,0,3,1

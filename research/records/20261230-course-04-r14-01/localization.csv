@@ -1,0 +1,11 @@
+prompt,arm,n,film_corroborates,film_challenges,film_uncertain,hit,multiple,invisible,unsure,unresolved,wrong_object,plausible_alternative,abstain,incomplete
+P1,A,2,2,0,0,2,0,0,0,0,0,0,0,0
+P1,B,2,2,0,0,1,0,0,0,1,0,0,0,0
+P3,A,2,2,0,0,2,0,0,0,0,0,0,0,0
+P3,B,2,2,0,0,2,0,0,0,0,0,0,0,0
+P4,A,2,2,0,0,2,0,0,0,0,0,0,0,0
+P4,B,2,2,0,0,2,0,0,0,0,0,0,0,0
+P6,A,2,2,0,0,2,0,0,0,0,0,0,0,0
+P6,B,2,2,0,0,2,0,0,0,0,0,0,0,0
+P8,A,2,1,0,1,0,2,0,0,0,0,0,0,0
+P8,B,2,2,0,0,2,0,0,0,0,0,0,0,0

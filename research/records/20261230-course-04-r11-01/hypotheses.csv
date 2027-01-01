@@ -1,0 +1,6 @@
+test,status,positive,target_rows,unresolved,target_groups,positive_groups
+timing_pass_inapplicable,supported,12,23,10,13,7
+timing_fail_supported,undetermined,0,82,61,16,0
+low_continuous_ambiguous,supported,9,10,0,3,2
+stable_reference_and_surface_change,supported,23,30,2,5,3
+surface_change_attachment_only,supported,15,30,2,5,2

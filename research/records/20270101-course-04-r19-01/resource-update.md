@@ -1,0 +1,5 @@
+# Shared device amendment · before any r19 CUDA launch
+
+The owner explicitly authorized zero-utilization devices during the session. For bounded read-only checks of cached features only, allow an existing stable context after three zero samples five seconds apart and a final zero check. Bind by visible UUID under lock, require at least 8 GiB free and a stable process roster, cap the Torch allocator at 512 MiB, exit promptly, verify process release and check numerical agreement with CPU. No interference with other users, no perception on a shared device. Retain the original exclusive policy for large workers. Compare all pairs of admitted media by grayscale thumbnails at eight samples. Flag a pair if at least two sampled images match within 0.03 normalized RMS each, including an offset search. This supplements source and byte controls and is not a guarantee of scene independence.
+
+For pilot path stability recompute the travel class on the full 30 poses, omit the first, the last and both endpoints. Require all four to agree, plus coherent translation without backtracking for straight cases. Hold previously sampled non-Gold parents from new Silver awards.

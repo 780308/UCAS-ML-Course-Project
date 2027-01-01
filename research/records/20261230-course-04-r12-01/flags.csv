@@ -1,0 +1,9 @@
+task,kind,flag,rows
+T1,risk,depth_tail,3
+T1,risk,edge,2
+T1,risk,small_mask,2
+T2,risk,edge,6
+T2,risk,small_mask,6
+all,risk,depth_tail,3
+all,risk,edge,8
+all,risk,small_mask,8

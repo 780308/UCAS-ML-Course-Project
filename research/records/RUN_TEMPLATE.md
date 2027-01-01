@@ -12,6 +12,16 @@ Copy to `research/records/<run-id>.md`. Use English and replace placeholders. Ke
 - Applicable course release, evaluation protocol, split version and frozen test boundary
 - Start and end with timezone, operator, platform and allocation
 
+## Model comparisons and feedback
+
+Use only the relevant fields from the [validation plan](../DATA_CONSTRUCTION.md#validation-and-feedback). Omit this section for unrelated work.
+
+- **Before inspection.** Identify the development check or E0–E3 state, comparator, data versions, single intervention, fixed factors and unavoidable differences. Record the freeze time, prior validation exposure, expected effect, primary metric, regression checks, resource limit and stopping rule.
+- **For grouped development checks.** Record source groups, links across clips, independent reference evidence and the rule learned within each training fold. Report each held-out group separately. Identify any limitation on independence.
+- **For formal fits.** Verify a fresh start from the course base, 1,000 distinct supervised rows used once, actual updates, loader inputs and fixed configuration. Record source and row overlap, task balance, evidence reuse and separate annotation and training costs.
+- **For validation.** Record the official scorer version, private output receipts, ID coverage and reconciliation of per-item and task scores. Report T1 MRA changes and signed errors, T2–T4 paired transitions and confusions, invalid outputs and concentration by video. Publish only sanitized aggregates.
+- **For a feedback decision.** Record the observed pattern, competing explanations, training-side test and evidence, proposed change and reason to stop or proceed. Disclose every choice influenced by public results and the independent evidence still needed.
+
 ## Reproduction
 
 - Teacher SHA, personal Git SHA, dirty diff or patch digest, configuration path and hash

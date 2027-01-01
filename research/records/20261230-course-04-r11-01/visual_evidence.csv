@@ -1,0 +1,16 @@
+clip,task,frames_supports,frames_inapplicable,frames_uncertain,frames_unseen,film_supports,film_inapplicable,film_uncertain,film_unseen,film_only,film_only_unrecorded
+V01,T1,0,0,7,0,0,0,7,0,0,0
+V01,T2,0,0,0,0,0,0,0,0,0,0
+V01,T3,0,0,14,0,4,8,2,0,4,0
+V01,T4,0,0,0,0,0,0,0,0,0,0
+V01,all,0,0,21,0,4,8,9,0,4,0
+V02,T1,0,5,26,0,0,0,31,0,0,0
+V02,T2,0,10,26,0,14,0,22,0,14,0
+V02,T3,0,16,0,0,0,16,0,0,0,0
+V02,T4,1,0,0,0,1,0,0,0,0,0
+V02,all,1,31,52,0,15,16,53,0,14,0
+all,T1,0,5,33,0,0,0,38,0,0,0
+all,T2,0,10,26,0,14,0,22,0,14,0
+all,T3,0,16,14,0,4,24,2,0,4,0
+all,T4,1,0,0,0,1,0,0,0,0,0
+all,all,1,31,73,0,19,24,62,0,18,0

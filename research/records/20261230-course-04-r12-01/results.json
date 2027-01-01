@@ -1,0 +1,3117 @@
+{
+  "run": "20261230-course-04-r12-01",
+  "protocol": "r12-1.0",
+  "teacher": "6d4537e3f816eb92e941a938a8d62a515fa4deb1",
+  "prior_scene_inside_B": 1,
+  "receipts": {
+    "files": 1720,
+    "geometry": 30,
+    "tracking": 150,
+    "decoded": 450,
+    "samples": 8,
+    "concept_passes": 8,
+    "tracking_tracks": 33,
+    "tracked_at_geometry": 33,
+    "geometry_objects_with_prompt": 33
+  },
+  "D_generation": {
+    "T1": {
+      "valid": 8,
+      "rejected": 2001,
+      "rejection_reasons": {
+        "ambiguous_object_reference": 2000,
+        "overlapping_instance_masks": 1
+      },
+      "unavailable_contexts": {
+        "too_few_visible_tracks": 7
+      },
+      "reference_breakdown": {
+        "eligibility_only": 8,
+        "collision_only": 0,
+        "both": 1992
+      },
+      "raw_candidates": 2009,
+      "reference_eligible_candidates": 9,
+      "geometry_eligible_candidates": 9
+    },
+    "T2": {
+      "valid": 18,
+      "rejected": 56040,
+      "rejection_reasons": {
+        "ambiguous_object_reference": 56028,
+        "overlapping_instance_masks": 12
+      },
+      "unavailable_contexts": {
+        "too_few_visible_tracks": 8
+      },
+      "reference_breakdown": {
+        "eligibility_only": 36,
+        "collision_only": 0,
+        "both": 55992
+      },
+      "raw_candidates": 56058,
+      "reference_eligible_candidates": 30,
+      "geometry_eligible_candidates": 30
+    },
+    "T3": {
+      "valid": 3,
+      "rejected": 898,
+      "rejection_reasons": {
+        "insufficient_track_observations": 10,
+        "inconsistent_object_motion": 506,
+        "ambiguous_object_reference": 228,
+        "insufficient_object_displacement": 65,
+        "insufficient_temporal_coverage": 81,
+        "ambiguous_motion_direction": 8
+      },
+      "unavailable_contexts": {},
+      "reference_breakdown": {
+        "eligibility_only": 2,
+        "collision_only": 4,
+        "both": 222
+      },
+      "enumerated_windows": 891,
+      "track_rejections": {
+        "insufficient_track_observations": 10
+      },
+      "window_rejections": {
+        "inconsistent_object_motion": 506,
+        "ambiguous_object_reference": 228,
+        "insufficient_object_displacement": 65,
+        "insufficient_temporal_coverage": 81,
+        "ambiguous_motion_direction": 8
+      },
+      "ambiguous_window_diagnostics": {
+        "zero": {
+          "reference_rejected_windows": 14,
+          "target_visible_at_center_geometry": 14,
+          "reference_eligible_at_center_geometry": 1
+        },
+        "one": {
+          "reference_rejected_windows": 162,
+          "target_visible_at_center_geometry": 162,
+          "reference_eligible_at_center_geometry": 1
+        },
+        "two_plus": {
+          "reference_rejected_windows": 52,
+          "target_visible_at_center_geometry": 52,
+          "reference_eligible_at_center_geometry": 0
+        }
+      },
+      "reference_eligible_center_geometry_distinct_tracks": 1
+    },
+    "T4": {
+      "valid": 1,
+      "rejected": 0,
+      "rejection_reasons": {},
+      "unavailable_contexts": {},
+      "path_attempts": 1
+    },
+    "contexts": {
+      "geometry_frames": 30,
+      "tracked_objects": 33,
+      "usable_object_references": 4,
+      "reliable_geometry_observations": 296,
+      "tracks_with_reliable_geometry": 33
+    }
+  },
+  "policy": {
+    "by_task": {
+      "T1": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 8,
+              "groups": 5,
+              "clips": 1,
+              "units": 5
+            },
+            "S1": {
+              "n": 3,
+              "groups": 3,
+              "clips": 1,
+              "units": 3
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 3,
+              "left_only": 5,
+              "right_only": 0,
+              "union": 8,
+              "jaccard": 0.375
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 8,
+              "right_only": 0,
+              "union": 8,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 0,
+              "union": 3,
+              "jaccard": 0.0
+            }
+          },
+          "union": 8,
+          "triple": 0
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 5,
+              "groups": 5,
+              "clips": 1,
+              "units": 5
+            },
+            "S1": {
+              "n": 3,
+              "groups": 3,
+              "clips": 1,
+              "units": 3
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 4,
+              "right_only": 2,
+              "union": 7,
+              "jaccard": 0.14285714285714285
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 5,
+              "right_only": 0,
+              "union": 5,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 0,
+              "union": 3,
+              "jaccard": 0.0
+            }
+          },
+          "union": 7,
+          "triple": 0
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 0,
+          "triple": 0
+        },
+        "grades": {
+          "pass": 0,
+          "risk": 3,
+          "unknown": 0,
+          "outside": 5
+        },
+        "strata": {
+          "total": 1,
+          "observed": 1,
+          "positive": 0,
+          "empty": 1,
+          "empty_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 1
+          },
+          "quota_total": 0,
+          "forced_any": 0,
+          "forced_all": 0,
+          "forced_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 0
+          },
+          "identical_matches": 0,
+          "different_matches": 0
+        }
+      },
+      "T2": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 18,
+              "groups": 2,
+              "clips": 1,
+              "units": 12
+            },
+            "S1": {
+              "n": 6,
+              "groups": 1,
+              "clips": 1,
+              "units": 6
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 6,
+              "left_only": 12,
+              "right_only": 0,
+              "union": 18,
+              "jaccard": 0.3333333333333333
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 18,
+              "right_only": 0,
+              "union": 18,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 6,
+              "right_only": 0,
+              "union": 6,
+              "jaccard": 0.0
+            }
+          },
+          "union": 18,
+          "triple": 0
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 12,
+              "groups": 2,
+              "clips": 1,
+              "units": 12
+            },
+            "S1": {
+              "n": 6,
+              "groups": 1,
+              "clips": 1,
+              "units": 6
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 4,
+              "left_only": 8,
+              "right_only": 2,
+              "union": 14,
+              "jaccard": 0.2857142857142857
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 12,
+              "right_only": 0,
+              "union": 12,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 6,
+              "right_only": 0,
+              "union": 6,
+              "jaccard": 0.0
+            }
+          },
+          "union": 14,
+          "triple": 0
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 0,
+          "triple": 0
+        },
+        "grades": {
+          "pass": 0,
+          "risk": 6,
+          "unknown": 0,
+          "outside": 12
+        },
+        "strata": {
+          "total": 1,
+          "observed": 1,
+          "positive": 0,
+          "empty": 1,
+          "empty_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 1
+          },
+          "quota_total": 0,
+          "forced_any": 0,
+          "forced_all": 0,
+          "forced_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 0
+          },
+          "identical_matches": 0,
+          "different_matches": 0
+        }
+      },
+      "T3": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 3,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 0,
+              "union": 3,
+              "jaccard": 0.0
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 3,
+              "right_only": 0,
+              "union": 3,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 3,
+          "triple": 0
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 1,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 0.0
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 1,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 0.0
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 1,
+          "triple": 0
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S1": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            },
+            "S2": {
+              "n": 0,
+              "groups": 0,
+              "clips": 0,
+              "units": 0
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S0_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            },
+            "S1_S2": {
+              "intersection": 0,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 0,
+              "jaccard": null
+            }
+          },
+          "union": 0,
+          "triple": 0
+        },
+        "grades": {
+          "pass": 0,
+          "risk": 0,
+          "unknown": 0,
+          "outside": 3
+        },
+        "strata": {
+          "total": 1,
+          "observed": 1,
+          "positive": 0,
+          "empty": 1,
+          "empty_by_policy": {
+            "S0": 0,
+            "S1": 1,
+            "S2": 1
+          },
+          "quota_total": 0,
+          "forced_any": 0,
+          "forced_all": 0,
+          "forced_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 0
+          },
+          "identical_matches": 0,
+          "different_matches": 0
+        }
+      },
+      "T4": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            }
+          },
+          "union": 1,
+          "triple": 1
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            }
+          },
+          "union": 1,
+          "triple": 1
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            }
+          },
+          "union": 1,
+          "triple": 1
+        },
+        "grades": {
+          "pass": 1,
+          "risk": 0,
+          "unknown": 0,
+          "outside": 0
+        },
+        "strata": {
+          "total": 1,
+          "observed": 1,
+          "positive": 1,
+          "empty": 0,
+          "empty_by_policy": {
+            "S0": 0,
+            "S1": 0,
+            "S2": 0
+          },
+          "quota_total": 1,
+          "forced_any": 1,
+          "forced_all": 1,
+          "forced_by_policy": {
+            "S0": 1,
+            "S1": 1,
+            "S2": 1
+          },
+          "identical_matches": 1,
+          "different_matches": 0
+        }
+      },
+      "all": {
+        "raw": {
+          "strategies": {
+            "S0": {
+              "n": 30,
+              "groups": 9,
+              "clips": 1,
+              "units": 19
+            },
+            "S1": {
+              "n": 10,
+              "groups": 5,
+              "clips": 1,
+              "units": 10
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 10,
+              "left_only": 20,
+              "right_only": 0,
+              "union": 30,
+              "jaccard": 0.3333333333333333
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 29,
+              "right_only": 0,
+              "union": 30,
+              "jaccard": 0.03333333333333333
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 9,
+              "right_only": 0,
+              "union": 10,
+              "jaccard": 0.1
+            }
+          },
+          "union": 30,
+          "triple": 1
+        },
+        "capped": {
+          "strategies": {
+            "S0": {
+              "n": 19,
+              "groups": 9,
+              "clips": 1,
+              "units": 19
+            },
+            "S1": {
+              "n": 10,
+              "groups": 5,
+              "clips": 1,
+              "units": 10
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 6,
+              "left_only": 13,
+              "right_only": 4,
+              "union": 23,
+              "jaccard": 0.2608695652173913
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 18,
+              "right_only": 0,
+              "union": 19,
+              "jaccard": 0.05263157894736842
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 9,
+              "right_only": 0,
+              "union": 10,
+              "jaccard": 0.1
+            }
+          },
+          "union": 23,
+          "triple": 1
+        },
+        "matched": {
+          "strategies": {
+            "S0": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S1": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            },
+            "S2": {
+              "n": 1,
+              "groups": 1,
+              "clips": 1,
+              "units": 1
+            }
+          },
+          "pairs": {
+            "S0_S1": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S0_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            },
+            "S1_S2": {
+              "intersection": 1,
+              "left_only": 0,
+              "right_only": 0,
+              "union": 1,
+              "jaccard": 1.0
+            }
+          },
+          "union": 1,
+          "triple": 1
+        },
+        "grades": {
+          "pass": 1,
+          "risk": 9,
+          "unknown": 0,
+          "outside": 20
+        },
+        "strata": {
+          "total": 4,
+          "observed": 4,
+          "positive": 1,
+          "empty": 3,
+          "empty_by_policy": {
+            "S0": 0,
+            "S1": 1,
+            "S2": 3
+          },
+          "quota_total": 1,
+          "forced_any": 1,
+          "forced_all": 1,
+          "forced_by_policy": {
+            "S0": 1,
+            "S1": 1,
+            "S2": 1
+          },
+          "identical_matches": 1,
+          "different_matches": 0
+        }
+      }
+    }
+  },
+  "supply": {
+    "previous_inventory": {
+      "archive": 160,
+      "previous_source_derivatives_removed": 40,
+      "reserved_city_removed": 20,
+      "ordered_pool": 100,
+      "used_development_removed": 20,
+      "gross_unused": 80,
+      "frozen_related_development_reservations": 5,
+      "remaining_file_ceiling": 75,
+      "pending_within_five_reserved_blocks": 75,
+      "released_for_training": 0
+    },
+    "eligible_N": null,
+    "confirmed_rows": 0,
+    "confirmed_inventory_shortfall": 1000,
+    "actual_future_shortfall": null,
+    "outcomes_of_rewrites": null,
+    "new_sources_needed": null
+  },
+  "joint_risk_flags": {
+    "T1": {
+      "depth_tail+edge+small_mask": 1,
+      "depth_tail+edge": 1,
+      "depth_tail+small_mask": 1
+    },
+    "T2": {
+      "edge+small_mask": 6
+    },
+    "T3": {},
+    "T4": {}
+  },
+  "tables": {
+    "exclusions": [
+      {
+        "stage": "extension",
+        "clips": 15,
+        "rows": 655,
+        "T1": 108,
+        "T2": 36,
+        "T3": 500,
+        "T4": 11
+      },
+      {
+        "stage": "after_B_scene",
+        "clips": 10,
+        "rows": 216,
+        "T1": 57,
+        "T2": 30,
+        "T3": 122,
+        "T4": 7
+      },
+      {
+        "stage": "after_additional",
+        "clips": 10,
+        "rows": 216,
+        "T1": 57,
+        "T2": 30,
+        "T3": 122,
+        "T4": 7
+      },
+      {
+        "stage": "D",
+        "clips": 1,
+        "rows": 30,
+        "T1": 8,
+        "T2": 18,
+        "T3": 3,
+        "T4": 1
+      }
+    ],
+    "generation": [
+      {
+        "scope": "all20",
+        "task": "T1",
+        "candidates": 20186,
+        "reference_rejected": 20004,
+        "other_rejected": 5,
+        "valid": 177,
+        "timed": 48,
+        "groups": 41,
+        "timed_groups": 31
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "candidates": 450912,
+        "reference_rejected": 450726,
+        "other_rejected": 128,
+        "valid": 58,
+        "timed": 20,
+        "groups": 7,
+        "timed_groups": 5
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "candidates": 9334,
+        "reference_rejected": 2583,
+        "other_rejected": 6174,
+        "valid": 577,
+        "timed": 145,
+        "groups": 40,
+        "timed_groups": 18
+      },
+      {
+        "scope": "all20",
+        "task": "T4",
+        "candidates": 20,
+        "reference_rejected": 0,
+        "other_rejected": 7,
+        "valid": 13,
+        "timed": 13,
+        "groups": 13,
+        "timed_groups": 13
+      },
+      {
+        "scope": "new15",
+        "task": "T1",
+        "candidates": 17692,
+        "reference_rejected": 17583,
+        "other_rejected": 1,
+        "valid": 108,
+        "timed": 29,
+        "groups": 32,
+        "timed_groups": 22
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "candidates": 408768,
+        "reference_rejected": 408690,
+        "other_rejected": 42,
+        "valid": 36,
+        "timed": 14,
+        "groups": 5,
+        "timed_groups": 3
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "candidates": 7918,
+        "reference_rejected": 2156,
+        "other_rejected": 5262,
+        "valid": 500,
+        "timed": 126,
+        "groups": 30,
+        "timed_groups": 11
+      },
+      {
+        "scope": "new15",
+        "task": "T4",
+        "candidates": 15,
+        "reference_rejected": 0,
+        "other_rejected": 4,
+        "valid": 11,
+        "timed": 11,
+        "groups": 11,
+        "timed_groups": 11
+      },
+      {
+        "scope": "D",
+        "task": "T1",
+        "candidates": 2009,
+        "reference_rejected": 2000,
+        "other_rejected": 1,
+        "valid": 8,
+        "timed": 3,
+        "groups": 5,
+        "timed_groups": 3
+      },
+      {
+        "scope": "D",
+        "task": "T2",
+        "candidates": 56058,
+        "reference_rejected": 56028,
+        "other_rejected": 12,
+        "valid": 18,
+        "timed": 6,
+        "groups": 2,
+        "timed_groups": 1
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "candidates": 891,
+        "reference_rejected": 228,
+        "other_rejected": 660,
+        "valid": 3,
+        "timed": 0,
+        "groups": 1,
+        "timed_groups": 0
+      },
+      {
+        "scope": "D",
+        "task": "T4",
+        "candidates": 1,
+        "reference_rejected": 0,
+        "other_rejected": 0,
+        "valid": 1,
+        "timed": 1,
+        "groups": 1,
+        "timed_groups": 1
+      }
+    ],
+    "reasons": [
+      {
+        "scope": "all20",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 20004
+      },
+      {
+        "scope": "all20",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 5
+      },
+      {
+        "scope": "all20",
+        "task": "T1",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 49
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 450726
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "ambiguous_quadrant",
+        "count": 62
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "degenerate_reference",
+        "count": 42
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 24
+      },
+      {
+        "scope": "all20",
+        "task": "T2",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 88
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_motion_direction",
+        "count": 293
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 2583
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "inconsistent_object_motion",
+        "count": 4179
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_object_displacement",
+        "count": 1029
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_temporal_coverage",
+        "count": 673
+      },
+      {
+        "scope": "all20",
+        "task": "T3",
+        "unit": "track",
+        "reason": "insufficient_track_observations",
+        "count": 322
+      },
+      {
+        "scope": "all20",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "ambiguous_camera_turn",
+        "count": 4
+      },
+      {
+        "scope": "all20",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "inconsistent_camera_path",
+        "count": 2
+      },
+      {
+        "scope": "all20",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "insufficient_camera_travel",
+        "count": 1
+      },
+      {
+        "scope": "new15",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 17583
+      },
+      {
+        "scope": "new15",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 1
+      },
+      {
+        "scope": "new15",
+        "task": "T1",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 27
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 408690
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "ambiguous_quadrant",
+        "count": 30
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "degenerate_reference",
+        "count": 0
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 12
+      },
+      {
+        "scope": "new15",
+        "task": "T2",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 47
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_motion_direction",
+        "count": 208
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 2156
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "inconsistent_object_motion",
+        "count": 3678
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_object_displacement",
+        "count": 843
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_temporal_coverage",
+        "count": 533
+      },
+      {
+        "scope": "new15",
+        "task": "T3",
+        "unit": "track",
+        "reason": "insufficient_track_observations",
+        "count": 259
+      },
+      {
+        "scope": "new15",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "ambiguous_camera_turn",
+        "count": 3
+      },
+      {
+        "scope": "new15",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "inconsistent_camera_path",
+        "count": 1
+      },
+      {
+        "scope": "new15",
+        "task": "T4",
+        "unit": "candidate",
+        "reason": "insufficient_camera_travel",
+        "count": 0
+      },
+      {
+        "scope": "D",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 2000
+      },
+      {
+        "scope": "D",
+        "task": "T1",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 1
+      },
+      {
+        "scope": "D",
+        "task": "T1",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 7
+      },
+      {
+        "scope": "D",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 56028
+      },
+      {
+        "scope": "D",
+        "task": "T2",
+        "unit": "candidate",
+        "reason": "overlapping_instance_masks",
+        "count": 12
+      },
+      {
+        "scope": "D",
+        "task": "T2",
+        "unit": "context",
+        "reason": "too_few_visible_tracks",
+        "count": 8
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "track",
+        "reason": "insufficient_track_observations",
+        "count": 10
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "inconsistent_object_motion",
+        "count": 506
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_object_reference",
+        "count": 228
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_object_displacement",
+        "count": 65
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "insufficient_temporal_coverage",
+        "count": 81
+      },
+      {
+        "scope": "D",
+        "task": "T3",
+        "unit": "candidate",
+        "reason": "ambiguous_motion_direction",
+        "count": 8
+      }
+    ],
+    "motion": [
+      {
+        "scope": "all20",
+        "zero": 55,
+        "one": 377,
+        "two": 145,
+        "existing_cues": 0,
+        "opportunity": 522,
+        "timed_target_pairs": 30
+      },
+      {
+        "scope": "new15",
+        "zero": 46,
+        "one": 328,
+        "two": 126,
+        "existing_cues": 0,
+        "opportunity": 454,
+        "timed_target_pairs": 22
+      },
+      {
+        "scope": "after_B_scene",
+        "zero": 13,
+        "one": 100,
+        "two": 9,
+        "existing_cues": 0,
+        "opportunity": 109,
+        "timed_target_pairs": null
+      },
+      {
+        "scope": "D",
+        "zero": 0,
+        "one": 3,
+        "two": 0,
+        "existing_cues": 0,
+        "opportunity": 3,
+        "timed_target_pairs": 0
+      }
+    ],
+    "anchors": [
+      {
+        "layer": 0,
+        "rows": 0,
+        "groups": 0,
+        "proposed": 0,
+        "identity_pending": 0,
+        "target_times": 0,
+        "targets": 0,
+        "same_no_image": 0,
+        "same_valid": 0,
+        "same_absent": 0,
+        "same_unscheduled": 0,
+        "same_unknown": 0,
+        "support_no_image": 0,
+        "support_valid": 0,
+        "support_gap": 0,
+        "support_unknown": 0,
+        "support_boundary": 0,
+        "pair_continuous": 0,
+        "pair_interrupted": 0,
+        "pair_boundary": 0,
+        "pair_no_pair": 0,
+        "pair_unknown": 0,
+        "competitor_possible": 0,
+        "competitor_none_recorded": 0,
+        "competitor_not_checked": 0,
+        "competitor_unknown": 0
+      },
+      {
+        "layer": 1,
+        "rows": 3,
+        "groups": 1,
+        "proposed": 3,
+        "identity_pending": 3,
+        "target_times": 1,
+        "targets": 1,
+        "same_no_image": 0,
+        "same_valid": 0,
+        "same_absent": 0,
+        "same_unscheduled": 3,
+        "same_unknown": 0,
+        "support_no_image": 0,
+        "support_valid": 3,
+        "support_gap": 0,
+        "support_unknown": 0,
+        "support_boundary": 0,
+        "pair_continuous": 0,
+        "pair_interrupted": 3,
+        "pair_boundary": 0,
+        "pair_no_pair": 0,
+        "pair_unknown": 0,
+        "competitor_possible": 0,
+        "competitor_none_recorded": 0,
+        "competitor_not_checked": 3,
+        "competitor_unknown": 0
+      },
+      {
+        "layer": 2,
+        "rows": 0,
+        "groups": 0,
+        "proposed": 0,
+        "identity_pending": 0,
+        "target_times": 0,
+        "targets": 0,
+        "same_no_image": 0,
+        "same_valid": 0,
+        "same_absent": 0,
+        "same_unscheduled": 0,
+        "same_unknown": 0,
+        "support_no_image": 0,
+        "support_valid": 0,
+        "support_gap": 0,
+        "support_unknown": 0,
+        "support_boundary": 0,
+        "pair_continuous": 0,
+        "pair_interrupted": 0,
+        "pair_boundary": 0,
+        "pair_no_pair": 0,
+        "pair_unknown": 0,
+        "competitor_possible": 0,
+        "competitor_none_recorded": 0,
+        "competitor_not_checked": 0,
+        "competitor_unknown": 0
+      },
+      {
+        "layer": "all",
+        "rows": 3,
+        "groups": 1,
+        "proposed": 3,
+        "identity_pending": 3,
+        "target_times": 1,
+        "targets": 1,
+        "same_no_image": 0,
+        "same_valid": 0,
+        "same_absent": 0,
+        "same_unscheduled": 3,
+        "same_unknown": 0,
+        "support_no_image": 0,
+        "support_valid": 3,
+        "support_gap": 0,
+        "support_unknown": 0,
+        "support_boundary": 0,
+        "pair_continuous": 0,
+        "pair_interrupted": 3,
+        "pair_boundary": 0,
+        "pair_no_pair": 0,
+        "pair_unknown": 0,
+        "competitor_possible": 0,
+        "competitor_none_recorded": 0,
+        "competitor_not_checked": 3,
+        "competitor_unknown": 0
+      }
+    ],
+    "capacity": [
+      {
+        "task": "T1",
+        "stage": "raw",
+        "strategy": "S0",
+        "n": 8,
+        "groups": 5,
+        "clips": 1,
+        "units": 5,
+        "time_pass": 3
+      },
+      {
+        "task": "T1",
+        "stage": "raw",
+        "strategy": "S1",
+        "n": 3,
+        "groups": 3,
+        "clips": 1,
+        "units": 3,
+        "time_pass": 3
+      },
+      {
+        "task": "T1",
+        "stage": "raw",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "strategy": "S0",
+        "n": 5,
+        "groups": 5,
+        "clips": 1,
+        "units": 5,
+        "time_pass": 1
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "strategy": "S1",
+        "n": 3,
+        "groups": 3,
+        "clips": 1,
+        "units": 3,
+        "time_pass": 3
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "strategy": "S0",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "strategy": "S1",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "strategy": "S0",
+        "n": 18,
+        "groups": 2,
+        "clips": 1,
+        "units": 12,
+        "time_pass": 6
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "strategy": "S1",
+        "n": 6,
+        "groups": 1,
+        "clips": 1,
+        "units": 6,
+        "time_pass": 6
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "strategy": "S0",
+        "n": 12,
+        "groups": 2,
+        "clips": 1,
+        "units": 12,
+        "time_pass": 4
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "strategy": "S1",
+        "n": 6,
+        "groups": 1,
+        "clips": 1,
+        "units": 6,
+        "time_pass": 6
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "strategy": "S0",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "strategy": "S1",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "strategy": "S0",
+        "n": 3,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "strategy": "S1",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "strategy": "S0",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "strategy": "S1",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "strategy": "S0",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "strategy": "S1",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "strategy": "S2",
+        "n": 0,
+        "groups": 0,
+        "clips": 0,
+        "units": 0,
+        "time_pass": 0
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "strategy": "S0",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "strategy": "S1",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "strategy": "S0",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "strategy": "S1",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "strategy": "S0",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "strategy": "S1",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "strategy": "S0",
+        "n": 30,
+        "groups": 9,
+        "clips": 1,
+        "units": 19,
+        "time_pass": 10
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "strategy": "S1",
+        "n": 10,
+        "groups": 5,
+        "clips": 1,
+        "units": 10,
+        "time_pass": 10
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "strategy": "S0",
+        "n": 19,
+        "groups": 9,
+        "clips": 1,
+        "units": 19,
+        "time_pass": 6
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "strategy": "S1",
+        "n": 10,
+        "groups": 5,
+        "clips": 1,
+        "units": 10,
+        "time_pass": 10
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "strategy": "S0",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "strategy": "S1",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "strategy": "S2",
+        "n": 1,
+        "groups": 1,
+        "clips": 1,
+        "units": 1,
+        "time_pass": 1
+      }
+    ],
+    "overlap": [
+      {
+        "task": "T1",
+        "stage": "raw",
+        "comparison": "S0_S1",
+        "intersection": 3,
+        "left_only": 5,
+        "right_only": 0,
+        "union": 8,
+        "jaccard": 0.375,
+        "common_units": 3,
+        "left_units_only": 2,
+        "right_units_only": 0,
+        "unit_union": 5,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 8
+      },
+      {
+        "task": "T1",
+        "stage": "raw",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 8,
+        "right_only": 0,
+        "union": 8,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 5,
+        "right_units_only": 0,
+        "unit_union": 5,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 8
+      },
+      {
+        "task": "T1",
+        "stage": "raw",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 3,
+        "right_only": 0,
+        "union": 3,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 3,
+        "right_units_only": 0,
+        "unit_union": 3,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 8
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "comparison": "S0_S1",
+        "intersection": 1,
+        "left_only": 4,
+        "right_only": 2,
+        "union": 7,
+        "jaccard": 0.14285714285714285,
+        "common_units": 3,
+        "left_units_only": 2,
+        "right_units_only": 0,
+        "unit_union": 5,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 7
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 5,
+        "right_only": 0,
+        "union": 5,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 5,
+        "right_units_only": 0,
+        "unit_union": 5,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 7
+      },
+      {
+        "task": "T1",
+        "stage": "capped",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 3,
+        "right_only": 0,
+        "union": 3,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 3,
+        "right_units_only": 0,
+        "unit_union": 3,
+        "units_all_three": 0,
+        "units_any": 5,
+        "all_three": 0,
+        "any_of_three": 7
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "comparison": "S0_S1",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T1",
+        "stage": "matched",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "comparison": "S0_S1",
+        "intersection": 6,
+        "left_only": 12,
+        "right_only": 0,
+        "union": 18,
+        "jaccard": 0.3333333333333333,
+        "common_units": 6,
+        "left_units_only": 6,
+        "right_units_only": 0,
+        "unit_union": 12,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 18
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 18,
+        "right_only": 0,
+        "union": 18,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 12,
+        "right_units_only": 0,
+        "unit_union": 12,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 18
+      },
+      {
+        "task": "T2",
+        "stage": "raw",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 6,
+        "right_only": 0,
+        "union": 6,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 6,
+        "right_units_only": 0,
+        "unit_union": 6,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 18
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "comparison": "S0_S1",
+        "intersection": 4,
+        "left_only": 8,
+        "right_only": 2,
+        "union": 14,
+        "jaccard": 0.2857142857142857,
+        "common_units": 6,
+        "left_units_only": 6,
+        "right_units_only": 0,
+        "unit_union": 12,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 14
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 12,
+        "right_only": 0,
+        "union": 12,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 12,
+        "right_units_only": 0,
+        "unit_union": 12,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 14
+      },
+      {
+        "task": "T2",
+        "stage": "capped",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 6,
+        "right_only": 0,
+        "union": 6,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 6,
+        "right_units_only": 0,
+        "unit_union": 6,
+        "units_all_three": 0,
+        "units_any": 12,
+        "all_three": 0,
+        "any_of_three": 14
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "comparison": "S0_S1",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T2",
+        "stage": "matched",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "comparison": "S0_S1",
+        "intersection": 0,
+        "left_only": 3,
+        "right_only": 0,
+        "union": 3,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 1,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 3
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 3,
+        "right_only": 0,
+        "union": 3,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 1,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 3
+      },
+      {
+        "task": "T3",
+        "stage": "raw",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 3
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "comparison": "S0_S1",
+        "intersection": 0,
+        "left_only": 1,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 1,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 1
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 1,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 0.0,
+        "common_units": 0,
+        "left_units_only": 1,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 1
+      },
+      {
+        "task": "T3",
+        "stage": "capped",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 1,
+        "all_three": 0,
+        "any_of_three": 1
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "comparison": "S0_S1",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "comparison": "S0_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T3",
+        "stage": "matched",
+        "comparison": "S1_S2",
+        "intersection": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 0,
+        "jaccard": null,
+        "common_units": 0,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 0,
+        "units_all_three": 0,
+        "units_any": 0,
+        "all_three": 0,
+        "any_of_three": 0
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "comparison": "S0_S1",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "raw",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "comparison": "S0_S1",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "capped",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "comparison": "S0_S1",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "T4",
+        "stage": "matched",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "comparison": "S0_S1",
+        "intersection": 10,
+        "left_only": 20,
+        "right_only": 0,
+        "union": 30,
+        "jaccard": 0.3333333333333333,
+        "common_units": 10,
+        "left_units_only": 9,
+        "right_units_only": 0,
+        "unit_union": 19,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 30
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 29,
+        "right_only": 0,
+        "union": 30,
+        "jaccard": 0.03333333333333333,
+        "common_units": 1,
+        "left_units_only": 18,
+        "right_units_only": 0,
+        "unit_union": 19,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 30
+      },
+      {
+        "task": "all",
+        "stage": "raw",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 9,
+        "right_only": 0,
+        "union": 10,
+        "jaccard": 0.1,
+        "common_units": 1,
+        "left_units_only": 9,
+        "right_units_only": 0,
+        "unit_union": 10,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 30
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "comparison": "S0_S1",
+        "intersection": 6,
+        "left_only": 13,
+        "right_only": 4,
+        "union": 23,
+        "jaccard": 0.2608695652173913,
+        "common_units": 10,
+        "left_units_only": 9,
+        "right_units_only": 0,
+        "unit_union": 19,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 23
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 18,
+        "right_only": 0,
+        "union": 19,
+        "jaccard": 0.05263157894736842,
+        "common_units": 1,
+        "left_units_only": 18,
+        "right_units_only": 0,
+        "unit_union": 19,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 23
+      },
+      {
+        "task": "all",
+        "stage": "capped",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 9,
+        "right_only": 0,
+        "union": 10,
+        "jaccard": 0.1,
+        "common_units": 1,
+        "left_units_only": 9,
+        "right_units_only": 0,
+        "unit_union": 10,
+        "units_all_three": 1,
+        "units_any": 19,
+        "all_three": 1,
+        "any_of_three": 23
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "comparison": "S0_S1",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "comparison": "S0_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      },
+      {
+        "task": "all",
+        "stage": "matched",
+        "comparison": "S1_S2",
+        "intersection": 1,
+        "left_only": 0,
+        "right_only": 0,
+        "union": 1,
+        "jaccard": 1.0,
+        "common_units": 1,
+        "left_units_only": 0,
+        "right_units_only": 0,
+        "unit_union": 1,
+        "units_all_three": 1,
+        "units_any": 1,
+        "all_three": 1,
+        "any_of_three": 1
+      }
+    ],
+    "flags": [
+      {
+        "task": "T1",
+        "kind": "risk",
+        "flag": "depth_tail",
+        "rows": 3
+      },
+      {
+        "task": "T1",
+        "kind": "risk",
+        "flag": "edge",
+        "rows": 2
+      },
+      {
+        "task": "T1",
+        "kind": "risk",
+        "flag": "small_mask",
+        "rows": 2
+      },
+      {
+        "task": "T2",
+        "kind": "risk",
+        "flag": "edge",
+        "rows": 6
+      },
+      {
+        "task": "T2",
+        "kind": "risk",
+        "flag": "small_mask",
+        "rows": 6
+      },
+      {
+        "task": "all",
+        "kind": "risk",
+        "flag": "depth_tail",
+        "rows": 3
+      },
+      {
+        "task": "all",
+        "kind": "risk",
+        "flag": "edge",
+        "rows": 8
+      },
+      {
+        "task": "all",
+        "kind": "risk",
+        "flag": "small_mask",
+        "rows": 8
+      }
+    ],
+    "audit_gap": [
+      {
+        "task": "T1",
+        "target": 10,
+        "equal_capacity": 0,
+        "gap": 10,
+        "S0_cap_gap": 5,
+        "S1_cap_gap": 7,
+        "S2_cap_gap": 10
+      },
+      {
+        "task": "T2",
+        "target": 10,
+        "equal_capacity": 0,
+        "gap": 10,
+        "S0_cap_gap": 0,
+        "S1_cap_gap": 4,
+        "S2_cap_gap": 10
+      },
+      {
+        "task": "T3",
+        "target": 20,
+        "equal_capacity": 0,
+        "gap": 20,
+        "S0_cap_gap": 19,
+        "S1_cap_gap": 20,
+        "S2_cap_gap": 20
+      },
+      {
+        "task": "T4",
+        "target": 5,
+        "equal_capacity": 1,
+        "gap": 4,
+        "S0_cap_gap": 4,
+        "S1_cap_gap": 4,
+        "S2_cap_gap": 4
+      },
+      {
+        "task": "all",
+        "target": 45,
+        "equal_capacity": 1,
+        "gap": 44,
+        "S0_cap_gap": 28,
+        "S1_cap_gap": 35,
+        "S2_cap_gap": 44
+      }
+    ],
+    "supply": [
+      {
+        "hypothetical_N": 25,
+        "required_mean": 40.0,
+        "historical_timing_only": 282.5,
+        "whole_row_deficit_at_historical_rate": 718
+      },
+      {
+        "hypothetical_N": 40,
+        "required_mean": 25.0,
+        "historical_timing_only": 452.0,
+        "whole_row_deficit_at_historical_rate": 548
+      },
+      {
+        "hypothetical_N": 50,
+        "required_mean": 20.0,
+        "historical_timing_only": 565.0,
+        "whole_row_deficit_at_historical_rate": 435
+      },
+      {
+        "hypothetical_N": 60,
+        "required_mean": 16.666666666666668,
+        "historical_timing_only": 678.0,
+        "whole_row_deficit_at_historical_rate": 322
+      },
+      {
+        "hypothetical_N": 75,
+        "required_mean": 13.333333333333334,
+        "historical_timing_only": 847.5,
+        "whole_row_deficit_at_historical_rate": 153
+      }
+    ],
+    "clips_needed": [
+      {
+        "net_per_clip": 3,
+        "minimum_clips": 334,
+        "beyond_gross_75": 259
+      },
+      {
+        "net_per_clip": 5,
+        "minimum_clips": 200,
+        "beyond_gross_75": 125
+      },
+      {
+        "net_per_clip": 8,
+        "minimum_clips": 125,
+        "beyond_gross_75": 50
+      },
+      {
+        "net_per_clip": 10,
+        "minimum_clips": 100,
+        "beyond_gross_75": 25
+      },
+      {
+        "net_per_clip": 12,
+        "minimum_clips": 84,
+        "beyond_gross_75": 9
+      },
+      {
+        "net_per_clip": 15,
+        "minimum_clips": 67,
+        "beyond_gross_75": 0
+      },
+      {
+        "net_per_clip": 20,
+        "minimum_clips": 50,
+        "beyond_gross_75": 0
+      },
+      {
+        "net_per_clip": 25,
+        "minimum_clips": 40,
+        "beyond_gross_75": 0
+      },
+      {
+        "net_per_clip": 30,
+        "minimum_clips": 34,
+        "beyond_gross_75": 0
+      }
+    ],
+    "reference_losses": [
+      {
+        "task": "T1",
+        "eligibility_only": 8,
+        "collision_only": 0,
+        "both": 1992,
+        "total": 2000
+      },
+      {
+        "task": "T2",
+        "eligibility_only": 36,
+        "collision_only": 0,
+        "both": 55992,
+        "total": 56028
+      },
+      {
+        "task": "T3",
+        "eligibility_only": 2,
+        "collision_only": 4,
+        "both": 222,
+        "total": 228
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "G0": {
+    "clips": 5,
+    "cards": 13,
+    "outcomes": {
+      "uncertain": 6,
+      "gap": 5,
+      "inapplicable": 1,
+      "match": 1
+    },
+    "tasks": {
+      "T1": {
+        "uncertain": 1
+      },
+      "T3": {
+        "gap": 3,
+        "inapplicable": 1
+      },
+      "T2": {
+        "uncertain": 5,
+        "gap": 2,
+        "match": 1
+      }
+    },
+    "contexts": 13,
+    "matched_or_localized_contexts": 1,
+    "matched_or_localized_clips": 1
+  },
+  "G0_common": {
+    "clips": 4,
+    "cards": 12,
+    "outcomes": {
+      "gap": 5,
+      "uncertain": 5,
+      "inapplicable": 1,
+      "match": 1
+    },
+    "tasks": {
+      "T3": {
+        "gap": 3,
+        "inapplicable": 1
+      },
+      "T2": {
+        "uncertain": 5,
+        "gap": 2,
+        "match": 1
+      }
+    },
+    "contexts": 12,
+    "matched_or_localized_contexts": 1,
+    "matched_or_localized_clips": 1
+  },
+  "G1": {
+    "clips": 4,
+    "cards": 12,
+    "outcomes": {
+      "inapplicable": 3,
+      "disagree": 1,
+      "uncertain": 5,
+      "localized": 2,
+      "match": 1
+    },
+    "tasks": {
+      "T3": {
+        "inapplicable": 3,
+        "disagree": 1
+      },
+      "T2": {
+        "uncertain": 5,
+        "match": 1
+      },
+      "T1": {
+        "localized": 2
+      }
+    },
+    "contexts": 12,
+    "matched_or_localized_contexts": 3,
+    "matched_or_localized_clips": 2
+  },
+  "G1_common": {
+    "clips": 4,
+    "cards": 12,
+    "outcomes": {
+      "inapplicable": 3,
+      "disagree": 1,
+      "uncertain": 5,
+      "localized": 2,
+      "match": 1
+    },
+    "tasks": {
+      "T3": {
+        "inapplicable": 3,
+        "disagree": 1
+      },
+      "T2": {
+        "uncertain": 5,
+        "match": 1
+      },
+      "T1": {
+        "localized": 2
+      }
+    },
+    "contexts": 12,
+    "matched_or_localized_contexts": 3,
+    "matched_or_localized_clips": 2
+  },
+  "G2": {
+    "clips": 4,
+    "cards": 7,
+    "outcomes": {
+      "localized": 2,
+      "uncertain": 2,
+      "gap": 3
+    },
+    "tasks": {
+      "T1": {
+        "localized": 2,
+        "uncertain": 2
+      },
+      "T2": {
+        "gap": 3
+      }
+    },
+    "contexts": 5,
+    "matched_or_localized_contexts": 2,
+    "matched_or_localized_clips": 1
+  }
+}

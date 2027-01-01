@@ -1,0 +1,5 @@
+task,valid,truncated,limit,events_rejected,prefix_selected
+T1,38,0,2000,1381,38
+T2,36,0,2000,19362,36
+T3,30,0,2000,1048,30
+T4,1,0,2000,1,1
