@@ -1,0 +1,353 @@
+{
+  "All": {
+    "after_history": {
+      "groups": 92,
+      "positions": 37,
+      "rows": 154,
+      "units": 154
+    },
+    "any_unknown": 0,
+    "eligible_before_diversity": {
+      "groups": 96,
+      "positions": 38,
+      "rows": 461,
+      "units": 174
+    },
+    "limit_sensitivity": [
+      165,
+      165,
+      165
+    ],
+    "preaudit": {
+      "groups": 96,
+      "positions": 38,
+      "rows": 165,
+      "units": 165
+    },
+    "recorded": {
+      "groups": 255,
+      "positions": 42,
+      "rows": 2658,
+      "units": 702
+    },
+    "risks": {
+      "depth_tail": 368,
+      "edge": 1347,
+      "lost_margin": 132,
+      "mask_overlap": 95,
+      "nonpositive": 39,
+      "small_mask": 334,
+      "tracking_gap": 18
+    },
+    "tiers": {
+      "Gold": {
+        "groups": 8,
+        "positions": 6,
+        "rows": 10,
+        "units": 10
+      },
+      "Pending": {
+        "groups": 244,
+        "positions": 41,
+        "rows": 2557,
+        "units": 672
+      },
+      "Rejected": {
+        "groups": 6,
+        "positions": 3,
+        "rows": 91,
+        "units": 25
+      },
+      "Silver": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      }
+    },
+    "timed": {
+      "groups": 202,
+      "positions": 42,
+      "rows": 772,
+      "units": 370
+    }
+  },
+  "T1": {
+    "after_history": {
+      "groups": 8,
+      "positions": 6,
+      "rows": 9,
+      "units": 9
+    },
+    "any_unknown": 0,
+    "eligible_before_diversity": {
+      "groups": 8,
+      "positions": 6,
+      "rows": 9,
+      "units": 9
+    },
+    "limit_sensitivity": [
+      9,
+      9,
+      9
+    ],
+    "preaudit": {
+      "groups": 8,
+      "positions": 6,
+      "rows": 9,
+      "units": 9
+    },
+    "recorded": {
+      "groups": 106,
+      "positions": 38,
+      "rows": 496,
+      "units": 198
+    },
+    "risks": {
+      "depth_tail": 368,
+      "edge": 262,
+      "mask_overlap": 39,
+      "nonpositive": 39,
+      "small_mask": 55
+    },
+    "tiers": {
+      "Gold": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      },
+      "Pending": {
+        "groups": 106,
+        "positions": 38,
+        "rows": 496,
+        "units": 198
+      },
+      "Rejected": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      },
+      "Silver": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      }
+    },
+    "timed": {
+      "groups": 87,
+      "positions": 35,
+      "rows": 139,
+      "units": 139
+    }
+  },
+  "T2": {
+    "after_history": {
+      "groups": 15,
+      "positions": 12,
+      "rows": 62,
+      "units": 62
+    },
+    "any_unknown": 0,
+    "eligible_before_diversity": {
+      "groups": 15,
+      "positions": 12,
+      "rows": 66,
+      "units": 66
+    },
+    "limit_sensitivity": [
+      66,
+      66,
+      66
+    ],
+    "preaudit": {
+      "groups": 15,
+      "positions": 12,
+      "rows": 66,
+      "units": 66
+    },
+    "recorded": {
+      "groups": 23,
+      "positions": 15,
+      "rows": 310,
+      "units": 146
+    },
+    "risks": {
+      "edge": 222,
+      "lost_margin": 12,
+      "mask_overlap": 56,
+      "small_mask": 26
+    },
+    "tiers": {
+      "Gold": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      },
+      "Pending": {
+        "groups": 22,
+        "positions": 15,
+        "rows": 304,
+        "units": 140
+      },
+      "Rejected": {
+        "groups": 1,
+        "positions": 1,
+        "rows": 6,
+        "units": 6
+      },
+      "Silver": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      }
+    },
+    "timed": {
+      "groups": 21,
+      "positions": 14,
+      "rows": 100,
+      "units": 100
+    }
+  },
+  "T3": {
+    "after_history": {
+      "groups": 44,
+      "positions": 29,
+      "rows": 58,
+      "units": 58
+    },
+    "any_unknown": 0,
+    "eligible_before_diversity": {
+      "groups": 47,
+      "positions": 30,
+      "rows": 360,
+      "units": 73
+    },
+    "limit_sensitivity": [
+      64,
+      64,
+      64
+    ],
+    "preaudit": {
+      "groups": 47,
+      "positions": 30,
+      "rows": 64,
+      "units": 64
+    },
+    "recorded": {
+      "groups": 94,
+      "positions": 39,
+      "rows": 1820,
+      "units": 326
+    },
+    "risks": {
+      "edge": 863,
+      "lost_margin": 116,
+      "small_mask": 253,
+      "tracking_gap": 18
+    },
+    "tiers": {
+      "Gold": {
+        "groups": 3,
+        "positions": 3,
+        "rows": 5,
+        "units": 5
+      },
+      "Pending": {
+        "groups": 89,
+        "positions": 38,
+        "rows": 1730,
+        "units": 307
+      },
+      "Rejected": {
+        "groups": 5,
+        "positions": 3,
+        "rows": 85,
+        "units": 19
+      },
+      "Silver": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      }
+    },
+    "timed": {
+      "groups": 62,
+      "positions": 34,
+      "rows": 501,
+      "units": 99
+    }
+  },
+  "T4": {
+    "after_history": {
+      "groups": 25,
+      "positions": 25,
+      "rows": 25,
+      "units": 25
+    },
+    "any_unknown": 0,
+    "eligible_before_diversity": {
+      "groups": 26,
+      "positions": 26,
+      "rows": 26,
+      "units": 26
+    },
+    "limit_sensitivity": [
+      26,
+      26,
+      26
+    ],
+    "preaudit": {
+      "groups": 26,
+      "positions": 26,
+      "rows": 26,
+      "units": 26
+    },
+    "recorded": {
+      "groups": 32,
+      "positions": 32,
+      "rows": 32,
+      "units": 32
+    },
+    "risks": {
+      "lost_margin": 4
+    },
+    "tiers": {
+      "Gold": {
+        "groups": 5,
+        "positions": 5,
+        "rows": 5,
+        "units": 5
+      },
+      "Pending": {
+        "groups": 27,
+        "positions": 27,
+        "rows": 27,
+        "units": 27
+      },
+      "Rejected": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      },
+      "Silver": {
+        "groups": 0,
+        "positions": 0,
+        "rows": 0,
+        "units": 0
+      }
+    },
+    "timed": {
+      "groups": 32,
+      "positions": 32,
+      "rows": 32,
+      "units": 32
+    }
+  }
+}

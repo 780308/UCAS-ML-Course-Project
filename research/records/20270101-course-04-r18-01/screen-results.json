@@ -1,0 +1,96 @@
+{
+  "0": {
+    "counts": {
+      "general": {
+        "gap": 1,
+        "possible": 2,
+        "uncertain": 1
+      },
+      "targeted": {
+        "gap": 1,
+        "possible": 1
+      }
+    },
+    "elapsed_s": 63.675,
+    "pool": 23,
+    "sample": 6,
+    "status": "held"
+  },
+  "20": {
+    "counts": {
+      "edge": {},
+      "general": {
+        "K": 1,
+        "U": 3
+      },
+      "shadow": {
+        "U": 2
+      }
+    },
+    "pool": 7,
+    "status": "held"
+  },
+  "30": {
+    "counts": {
+      "general": {
+        "gap": 3,
+        "possible": 1
+      },
+      "targeted": {
+        "gap": 1,
+        "uncertain": 1
+      }
+    },
+    "elapsed_s": 80.259,
+    "pool": 25,
+    "sample": 6,
+    "status": "held"
+  },
+  "40": {
+    "counts": {
+      "general": {
+        "gap": 1,
+        "possible": 1,
+        "uncertain": 2
+      },
+      "targeted": {
+        "gap": 1,
+        "possible": 1
+      }
+    },
+    "elapsed_s": 125.745,
+    "pool": 47,
+    "sample": 6,
+    "status": "held"
+  },
+  "50": {
+    "counts": {
+      "general": {
+        "gap": 1,
+        "possible": 3
+      },
+      "targeted": {
+        "gap": 2
+      }
+    },
+    "elapsed_s": 137.099,
+    "pool": 16,
+    "sample": 6,
+    "status": "held"
+  },
+  "62": {
+    "counts": {
+      "general": {
+        "gap": 3,
+        "uncertain": 1
+      },
+      "targeted": {
+        "possible": 2
+      }
+    },
+    "elapsed_s": 115.245,
+    "pool": 33,
+    "sample": 6,
+    "status": "held"
+  }
+}

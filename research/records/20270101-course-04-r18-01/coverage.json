@@ -1,0 +1,82 @@
+{
+  "Gold": {
+    "T3": 5,
+    "bracket": {
+      "continuous": 4,
+      "interrupted": 1
+    },
+    "competitor": {
+      "not_checked": 5
+    },
+    "n": 10,
+    "same": {
+      "unscheduled": 5
+    }
+  },
+  "Gold_already_screened": 7,
+  "Gold_excluded": {
+    "geometric_or_mask_risk": 1,
+    "reused_unit": 2
+  },
+  "active": {
+    "T3": 1820,
+    "bracket": {
+      "boundary": 154,
+      "continuous": 1311,
+      "interrupted": 327,
+      "no_pair": 28
+    },
+    "competitor": {
+      "none_recorded": 298,
+      "not_checked": 1321,
+      "unknown": 201
+    },
+    "n": 2658,
+    "same": {
+      "no_image": 145,
+      "unscheduled": 1176,
+      "valid": 499
+    }
+  },
+  "half_window_pairs_Gold": 1,
+  "half_window_pairs_screened": 0,
+  "mechanical": {
+    "T3": 64,
+    "bracket": {
+      "continuous": 64
+    },
+    "competitor": {
+      "none_recorded": 11,
+      "not_checked": 50,
+      "unknown": 3
+    },
+    "n": 165,
+    "same": {
+      "unscheduled": 50,
+      "valid": 14
+    }
+  },
+  "observed_distance_stability": {
+    "insufficient_depth": 16,
+    "insufficient_trimmed_support": 1,
+    "ok": 137,
+    "overlapping_support": 39,
+    "unstable_minimum": 303
+  },
+  "screened": {
+    "T3": 58,
+    "bracket": {
+      "continuous": 58
+    },
+    "competitor": {
+      "none_recorded": 9,
+      "not_checked": 46,
+      "unknown": 3
+    },
+    "n": 154,
+    "same": {
+      "unscheduled": 46,
+      "valid": 12
+    }
+  }
+}

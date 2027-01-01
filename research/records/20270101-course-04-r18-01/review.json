@@ -1,0 +1,282 @@
+{
+  "A": {
+    "K": 5,
+    "first_nonaffirmative": 19,
+    "first_screen_per_session_hour": 86.954,
+    "full_K_among_first_nonaffirmative": 0,
+    "maximum_session_event_gap_s": 1973.263,
+    "n": 26,
+    "outcomes": {
+      "K": 5,
+      "U": 19,
+      "X": 2
+    },
+    "pages": 804,
+    "per_summed_viewer_hour": 8.31,
+    "per_union_hour": 13.062,
+    "sessions": 27,
+    "stage_seconds": {
+      "independent_eight": 594.182,
+      "independent_film": 4541.462,
+      "primary_eight": 1076.428,
+      "primary_film": 3998.664,
+      "regions": 295.099,
+      "technical": 758.065
+    },
+    "strict_per_summed_viewer_hour": 1.598,
+    "strict_per_union_hour": 2.512,
+    "viewer_elapsed_sum_s": 11263.899,
+    "viewer_union_s": 7165.961,
+    "viewer_wall_span_s": 7552.813
+  },
+  "A_by_band": {
+    "motion_A": {
+      "C": 0,
+      "K": 3,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 7,
+      "X": 2,
+      "both_eight_affirmative": 3,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 8,
+      "n": 12,
+      "primary_nonaffirmative": 9
+    },
+    "motion_B": {
+      "C": 0,
+      "K": 1,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 3,
+      "X": 0,
+      "both_eight_affirmative": 3,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 1,
+      "n": 4,
+      "primary_nonaffirmative": 1
+    },
+    "motion_low": {
+      "C": 0,
+      "K": 0,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 4,
+      "X": 0,
+      "both_eight_affirmative": 0,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 4,
+      "n": 4,
+      "primary_nonaffirmative": 4
+    },
+    "relative_edge": {
+      "C": 0,
+      "K": 0,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 4,
+      "X": 0,
+      "both_eight_affirmative": 0,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 4,
+      "n": 4,
+      "primary_nonaffirmative": 4
+    },
+    "travel": {
+      "C": 0,
+      "K": 1,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 1,
+      "X": 0,
+      "both_eight_affirmative": 1,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 1,
+      "n": 2,
+      "primary_nonaffirmative": 1
+    }
+  },
+  "A_draw": {
+    "motion_A": {
+      "eligible": 12,
+      "held": 0,
+      "reviewed": 1,
+      "rows": 70,
+      "selected": 12,
+      "short": 1,
+      "units": 13
+    },
+    "motion_B": {
+      "eligible": 11,
+      "held": 5,
+      "reviewed": 3,
+      "rows": 116,
+      "selected": 4,
+      "short": 0,
+      "units": 23
+    },
+    "motion_low": {
+      "eligible": 62,
+      "held": 11,
+      "reviewed": 6,
+      "rows": 434,
+      "selected": 4,
+      "short": 0,
+      "units": 93
+    },
+    "relative_edge": {
+      "eligible": 7,
+      "held": 4,
+      "reviewed": 5,
+      "rows": 16,
+      "selected": 4,
+      "short": 0,
+      "units": 16
+    },
+    "travel": {
+      "eligible": 2,
+      "held": 0,
+      "reviewed": 7,
+      "rows": 9,
+      "selected": 2,
+      "short": 0,
+      "units": 9
+    }
+  },
+  "comparators": {
+    "per_summed_hour_ratio": 0.5704,
+    "previous": {
+      "K": 4,
+      "K_per_hour": 1.4701,
+      "items_per_hour": 15.069,
+      "n": 41,
+      "summed_session_s": 9794.94
+    },
+    "strict_per_summed_hour_ratio": 1.0962
+  },
+  "first_wave": {
+    "edge": {
+      "C": 0,
+      "K": 0,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 0,
+      "X": 0,
+      "both_eight_affirmative": 0,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 0,
+      "n": 0,
+      "primary_nonaffirmative": 0
+    },
+    "general": {
+      "C": 0,
+      "K": 1,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 3,
+      "X": 0,
+      "both_eight_affirmative": 1,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 3,
+      "n": 4,
+      "primary_nonaffirmative": 2
+    },
+    "shadow": {
+      "C": 0,
+      "K": 0,
+      "K_lost_if_nonaffirmative": 0,
+      "P": 0,
+      "U": 2,
+      "X": 0,
+      "both_eight_affirmative": 0,
+      "downgraded_to_U": 0,
+      "independent_nonaffirmative": 2,
+      "n": 2,
+      "primary_nonaffirmative": 2
+    }
+  },
+  "first_wave_timing": {
+    "K": 1,
+    "first_nonaffirmative": 4,
+    "first_screen_per_session_hour": 133.907,
+    "full_K_among_first_nonaffirmative": 0,
+    "maximum_session_event_gap_s": 527.347,
+    "n": 6,
+    "outcomes": {
+      "K": 1,
+      "U": 5
+    },
+    "pages": 153,
+    "per_summed_viewer_hour": 10.099,
+    "per_union_hour": 10.099,
+    "sessions": 6,
+    "stage_seconds": {
+      "independent_eight": 123.596,
+      "independent_film": 375.516,
+      "primary_eight": 161.306,
+      "primary_film": 571.248,
+      "regions": 654.925,
+      "technical": 252.192
+    },
+    "strict_per_summed_viewer_hour": 1.683,
+    "strict_per_union_hour": 1.683,
+    "viewer_elapsed_sum_s": 2138.784,
+    "viewer_union_s": 2138.784,
+    "viewer_wall_span_s": 4573.407
+  },
+  "joint": {
+    "K": 6,
+    "first_nonaffirmative": 23,
+    "first_screen_per_session_hour": 93.073,
+    "full_K_among_first_nonaffirmative": 0,
+    "maximum_session_event_gap_s": 1973.263,
+    "n": 32,
+    "outcomes": {
+      "K": 6,
+      "U": 24,
+      "X": 2
+    },
+    "pages": 957,
+    "per_summed_viewer_hour": 8.595,
+    "per_union_hour": 15.692,
+    "sessions": 33,
+    "stage_seconds": {
+      "independent_eight": 717.778,
+      "independent_film": 4916.979,
+      "primary_eight": 1237.734,
+      "primary_film": 4569.912,
+      "regions": 950.024,
+      "technical": 1010.257
+    },
+    "strict_per_summed_viewer_hour": 1.612,
+    "strict_per_union_hour": 2.942,
+    "viewer_elapsed_sum_s": 13402.683,
+    "viewer_union_s": 7341.492,
+    "viewer_wall_span_s": 7552.813
+  },
+  "rapid": {
+    "K_missed": 0,
+    "counts": {
+      "gap": 2,
+      "possible": 4,
+      "uncertain": 2
+    },
+    "elapsed_s": 587.141,
+    "full_shadow": 8,
+    "screen_rate": 49.051,
+    "screened": 8,
+    "strict_by_screen": {
+      "gap": {
+        "U": 1,
+        "X": 1
+      },
+      "possible": {
+        "K": 3,
+        "U": 1
+      },
+      "uncertain": {
+        "U": 2
+      }
+    }
+  }
+}

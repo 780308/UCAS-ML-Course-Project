@@ -1,0 +1,41 @@
+{
+  "additional_per_worker_h": {
+    "Gold": 0.325,
+    "K": 0.325,
+    "Silver": 0.0,
+    "preaudit": 41.618,
+    "raw": 820.986,
+    "screened_before_lot": 40.643
+  },
+  "by_result": {
+    "accounted": 29,
+    "failed": 4,
+    "isolated": 14
+  },
+  "cpu_replay_s": 1439.957,
+  "growth_main_excluding_isolated_per_worker_h": 589.484,
+  "hypothetical_isolated_survivors": 52,
+  "max_board_mib": 21657,
+  "max_cpu_replay_mib": 304.57,
+  "max_framework_allocated_mib": 16177.7,
+  "max_framework_reserved_mib": 21112.0,
+  "max_rss_mib": 16683.3,
+  "net_worker_clip_change_gib": 13.626,
+  "new_qc_allocation_gib": 17.1455,
+  "positions": 47,
+  "positions_spent": 91,
+  "stages_cumulative_s": {
+    "align_geometry": 0.044,
+    "clip": 10883.877,
+    "discover_objects": 632.365,
+    "estimate_depth": 385.184,
+    "estimate_pose": 795.312,
+    "export_object_metadata": 1.597,
+    "locate_objects": 38.899,
+    "sample_frames": 544.224,
+    "track_video": 8477.252,
+    "write_tracking_metadata": 3.106
+  },
+  "sum_s": 11072.048,
+  "worker_hours": 3.0756
+}

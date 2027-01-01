@@ -1,0 +1,736 @@
+{
+  "strict": {
+    "cost": {
+      "7b": {
+        "board_peak_mib": 17089,
+        "gpu_requests": 40,
+        "allocated_peak_mib": 16067.612,
+        "wall_seconds": 40.807,
+        "generation_seconds": 26.06,
+        "median_seconds": 0.592,
+        "input_range": [
+          499,
+          905
+        ]
+      },
+      "8b": {
+        "board_peak_mib": 17845,
+        "gpu_requests": 40,
+        "allocated_peak_mib": 16968.125,
+        "wall_seconds": 39.299,
+        "generation_seconds": 24.043,
+        "median_seconds": 0.5255000000000001,
+        "input_range": [
+          413,
+          756
+        ]
+      }
+    },
+    "overall": {
+      "cases": 40,
+      "evaluable": 38,
+      "uncertain": 2,
+      "seven": {
+        "correct": 9,
+        "wrong_claims": 4,
+        "determinate_claims": 13,
+        "invalid": 27,
+        "abstain": 0,
+        "severe": 4,
+        "conditional_tags": {
+          "invalid": 25,
+          "correct": 9,
+          "incorrect": 4
+        }
+      },
+      "eight": {
+        "correct": 24,
+        "wrong_claims": 8,
+        "determinate_claims": 32,
+        "invalid": 1,
+        "abstain": 5,
+        "severe": 5,
+        "conditional_tags": {
+          "correct": 23,
+          "invalid": 1,
+          "incorrect": 5,
+          "abstain": 5,
+          "unique": 1,
+          "false": 3
+        }
+      },
+      "wins": 15,
+      "losses": 0,
+      "tied": 23,
+      "delta": 15,
+      "new_severe": 4,
+      "source_gains": 6,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        9,
+        14
+      ],
+      "paired_sign_p": 6.103515625e-05,
+      "escalate": false
+    },
+    "appearance": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 0,
+        "wrong_claims": 0,
+        "determinate_claims": 0,
+        "invalid": 8,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "invalid": 8
+        }
+      },
+      "eight": {
+        "correct": 1,
+        "wrong_claims": 3,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 4,
+        "severe": 0,
+        "conditional_tags": {
+          "abstain": 4,
+          "unique": 1,
+          "false": 3
+        }
+      },
+      "wins": 1,
+      "losses": 0,
+      "tied": 7,
+      "delta": 1,
+      "new_severe": 0,
+      "source_gains": 1,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        0,
+        1
+      ],
+      "paired_sign_p": 1.0,
+      "escalate": false
+    },
+    "category": {
+      "cases": 8,
+      "evaluable": 7,
+      "uncertain": 1,
+      "seven": {
+        "correct": 0,
+        "wrong_claims": 0,
+        "determinate_claims": 0,
+        "invalid": 8,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "invalid": 7
+        }
+      },
+      "eight": {
+        "correct": 6,
+        "wrong_claims": 0,
+        "determinate_claims": 6,
+        "invalid": 1,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 6,
+          "invalid": 1
+        }
+      },
+      "wins": 6,
+      "losses": 0,
+      "tied": 1,
+      "delta": 6,
+      "new_severe": 0,
+      "source_gains": 4,
+      "evaluable_sources": 5,
+      "leave_one_source_out_range": [
+        4,
+        6
+      ],
+      "paired_sign_p": 0.03125,
+      "escalate": false
+    },
+    "cross_frame": {
+      "cases": 8,
+      "evaluable": 7,
+      "uncertain": 1,
+      "seven": {
+        "correct": 0,
+        "wrong_claims": 1,
+        "determinate_claims": 1,
+        "invalid": 7,
+        "abstain": 0,
+        "severe": 1,
+        "conditional_tags": {
+          "invalid": 6,
+          "incorrect": 1
+        }
+      },
+      "eight": {
+        "correct": 3,
+        "wrong_claims": 4,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 4,
+        "conditional_tags": {
+          "correct": 3,
+          "incorrect": 4
+        }
+      },
+      "wins": 3,
+      "losses": 0,
+      "tied": 4,
+      "delta": 3,
+      "new_severe": 3,
+      "source_gains": 3,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        2,
+        3
+      ],
+      "paired_sign_p": 0.25,
+      "escalate": false
+    },
+    "physical_entity": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 4,
+        "wrong_claims": 0,
+        "determinate_claims": 4,
+        "invalid": 4,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 4,
+          "invalid": 4
+        }
+      },
+      "eight": {
+        "correct": 8,
+        "wrong_claims": 0,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 8
+        }
+      },
+      "wins": 4,
+      "losses": 0,
+      "tied": 4,
+      "delta": 4,
+      "new_severe": 0,
+      "source_gains": 4,
+      "evaluable_sources": 5,
+      "leave_one_source_out_range": [
+        3,
+        4
+      ],
+      "paired_sign_p": 0.125,
+      "escalate": false
+    },
+    "within_frame": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 5,
+        "wrong_claims": 3,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 3,
+        "conditional_tags": {
+          "correct": 5,
+          "incorrect": 3
+        }
+      },
+      "eight": {
+        "correct": 6,
+        "wrong_claims": 1,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 1,
+        "severe": 1,
+        "conditional_tags": {
+          "correct": 6,
+          "incorrect": 1,
+          "abstain": 1
+        }
+      },
+      "wins": 1,
+      "losses": 0,
+      "tied": 7,
+      "delta": 1,
+      "new_severe": 1,
+      "source_gains": 1,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        0,
+        1
+      ],
+      "paired_sign_p": 1.0,
+      "escalate": false
+    },
+    "binding": {
+      "cases": 16,
+      "evaluable": 15,
+      "uncertain": 1,
+      "seven": {
+        "correct": 5,
+        "wrong_claims": 4,
+        "determinate_claims": 9,
+        "invalid": 7,
+        "abstain": 0,
+        "severe": 4,
+        "conditional_tags": {
+          "correct": 5,
+          "incorrect": 4,
+          "invalid": 6
+        }
+      },
+      "eight": {
+        "correct": 9,
+        "wrong_claims": 5,
+        "determinate_claims": 14,
+        "invalid": 0,
+        "abstain": 1,
+        "severe": 5,
+        "conditional_tags": {
+          "correct": 9,
+          "incorrect": 5,
+          "abstain": 1
+        }
+      },
+      "wins": 4,
+      "losses": 0,
+      "tied": 11,
+      "delta": 4,
+      "new_severe": 4,
+      "source_gains": 3,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        2,
+        4
+      ],
+      "paired_sign_p": 0.125,
+      "escalate": false
+    },
+    "p6": {
+      "cases": 4,
+      "evaluable": 4,
+      "uncertain": 0,
+      "seven": {
+        "correct": 4,
+        "wrong_claims": 0,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 4
+        }
+      },
+      "eight": {
+        "correct": 4,
+        "wrong_claims": 0,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 4
+        }
+      },
+      "wins": 0,
+      "losses": 0,
+      "tied": 4,
+      "delta": 0,
+      "new_severe": 0,
+      "source_gains": 0,
+      "evaluable_sources": 1,
+      "leave_one_source_out_range": null,
+      "paired_sign_p": 1.0,
+      "escalate": false
+    }
+  },
+  "sensitivity": {
+    "cost": {
+      "7b": {
+        "board_peak_mib": 17089,
+        "gpu_requests": 40,
+        "allocated_peak_mib": 16067.612,
+        "wall_seconds": 40.807,
+        "generation_seconds": 26.06,
+        "median_seconds": 0.592,
+        "input_range": [
+          499,
+          905
+        ]
+      },
+      "8b": {
+        "board_peak_mib": 17845,
+        "gpu_requests": 40,
+        "allocated_peak_mib": 16968.125,
+        "wall_seconds": 39.299,
+        "generation_seconds": 24.043,
+        "median_seconds": 0.5255000000000001,
+        "input_range": [
+          413,
+          756
+        ]
+      }
+    },
+    "overall": {
+      "cases": 40,
+      "evaluable": 38,
+      "uncertain": 2,
+      "seven": {
+        "correct": 18,
+        "wrong_claims": 19,
+        "determinate_claims": 37,
+        "invalid": 1,
+        "abstain": 1,
+        "severe": 10,
+        "conditional_tags": {
+          "incorrect": 13,
+          "correct": 16,
+          "invalid": 1,
+          "false": 4,
+          "rival": 2,
+          "unique": 2
+        }
+      },
+      "eight": {
+        "correct": 25,
+        "wrong_claims": 8,
+        "determinate_claims": 33,
+        "invalid": 0,
+        "abstain": 5,
+        "severe": 5,
+        "conditional_tags": {
+          "correct": 24,
+          "incorrect": 5,
+          "abstain": 5,
+          "unique": 1,
+          "false": 3
+        }
+      },
+      "wins": 9,
+      "losses": 2,
+      "tied": 27,
+      "delta": 7,
+      "new_severe": 2,
+      "source_gains": 5,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        4,
+        8
+      ],
+      "paired_sign_p": 0.0654296875,
+      "escalate": false
+    },
+    "appearance": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 2,
+        "wrong_claims": 6,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 2,
+        "conditional_tags": {
+          "false": 4,
+          "rival": 2,
+          "unique": 2
+        }
+      },
+      "eight": {
+        "correct": 1,
+        "wrong_claims": 3,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 4,
+        "severe": 0,
+        "conditional_tags": {
+          "abstain": 4,
+          "unique": 1,
+          "false": 3
+        }
+      },
+      "wins": 0,
+      "losses": 1,
+      "tied": 7,
+      "delta": -1,
+      "new_severe": 0,
+      "source_gains": 0,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        -1,
+        0
+      ],
+      "paired_sign_p": 1.0,
+      "escalate": false
+    },
+    "category": {
+      "cases": 8,
+      "evaluable": 7,
+      "uncertain": 1,
+      "seven": {
+        "correct": 4,
+        "wrong_claims": 2,
+        "determinate_claims": 6,
+        "invalid": 1,
+        "abstain": 1,
+        "severe": 0,
+        "conditional_tags": {
+          "incorrect": 2,
+          "correct": 4,
+          "invalid": 1
+        }
+      },
+      "eight": {
+        "correct": 7,
+        "wrong_claims": 0,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 7
+        }
+      },
+      "wins": 3,
+      "losses": 0,
+      "tied": 4,
+      "delta": 3,
+      "new_severe": 0,
+      "source_gains": 3,
+      "evaluable_sources": 5,
+      "leave_one_source_out_range": [
+        2,
+        3
+      ],
+      "paired_sign_p": 0.25,
+      "escalate": false
+    },
+    "cross_frame": {
+      "cases": 8,
+      "evaluable": 7,
+      "uncertain": 1,
+      "seven": {
+        "correct": 2,
+        "wrong_claims": 5,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 5,
+        "conditional_tags": {
+          "incorrect": 5,
+          "correct": 2
+        }
+      },
+      "eight": {
+        "correct": 3,
+        "wrong_claims": 4,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 4,
+        "conditional_tags": {
+          "correct": 3,
+          "incorrect": 4
+        }
+      },
+      "wins": 2,
+      "losses": 1,
+      "tied": 4,
+      "delta": 1,
+      "new_severe": 1,
+      "source_gains": 2,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        0,
+        2
+      ],
+      "paired_sign_p": 1.0,
+      "escalate": false
+    },
+    "physical_entity": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 5,
+        "wrong_claims": 3,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 5,
+          "incorrect": 3
+        }
+      },
+      "eight": {
+        "correct": 8,
+        "wrong_claims": 0,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 8
+        }
+      },
+      "wins": 3,
+      "losses": 0,
+      "tied": 5,
+      "delta": 3,
+      "new_severe": 0,
+      "source_gains": 3,
+      "evaluable_sources": 5,
+      "leave_one_source_out_range": [
+        2,
+        3
+      ],
+      "paired_sign_p": 0.25,
+      "escalate": false
+    },
+    "within_frame": {
+      "cases": 8,
+      "evaluable": 8,
+      "uncertain": 0,
+      "seven": {
+        "correct": 5,
+        "wrong_claims": 3,
+        "determinate_claims": 8,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 3,
+        "conditional_tags": {
+          "correct": 5,
+          "incorrect": 3
+        }
+      },
+      "eight": {
+        "correct": 6,
+        "wrong_claims": 1,
+        "determinate_claims": 7,
+        "invalid": 0,
+        "abstain": 1,
+        "severe": 1,
+        "conditional_tags": {
+          "correct": 6,
+          "incorrect": 1,
+          "abstain": 1
+        }
+      },
+      "wins": 1,
+      "losses": 0,
+      "tied": 7,
+      "delta": 1,
+      "new_severe": 1,
+      "source_gains": 1,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        0,
+        1
+      ],
+      "paired_sign_p": 1.0,
+      "escalate": false
+    },
+    "binding": {
+      "cases": 16,
+      "evaluable": 15,
+      "uncertain": 1,
+      "seven": {
+        "correct": 7,
+        "wrong_claims": 8,
+        "determinate_claims": 15,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 8,
+        "conditional_tags": {
+          "correct": 7,
+          "incorrect": 8
+        }
+      },
+      "eight": {
+        "correct": 9,
+        "wrong_claims": 5,
+        "determinate_claims": 14,
+        "invalid": 0,
+        "abstain": 1,
+        "severe": 5,
+        "conditional_tags": {
+          "correct": 9,
+          "incorrect": 5,
+          "abstain": 1
+        }
+      },
+      "wins": 3,
+      "losses": 1,
+      "tied": 11,
+      "delta": 2,
+      "new_severe": 2,
+      "source_gains": 3,
+      "evaluable_sources": 6,
+      "leave_one_source_out_range": [
+        1,
+        3
+      ],
+      "paired_sign_p": 0.625,
+      "escalate": false
+    },
+    "p6": {
+      "cases": 4,
+      "evaluable": 4,
+      "uncertain": 0,
+      "seven": {
+        "correct": 4,
+        "wrong_claims": 0,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 4
+        }
+      },
+      "eight": {
+        "correct": 4,
+        "wrong_claims": 0,
+        "determinate_claims": 4,
+        "invalid": 0,
+        "abstain": 0,
+        "severe": 0,
+        "conditional_tags": {
+          "correct": 4
+        }
+      },
+      "wins": 0,
+      "losses": 0,
+      "tied": 4,
+      "delta": 0,
+      "new_severe": 0,
+      "source_gains": 0,
+      "evaluable_sources": 1,
+      "leave_one_source_out_range": null,
+      "paired_sign_p": 1.0,
+      "escalate": false
+    }
+  }
+}
