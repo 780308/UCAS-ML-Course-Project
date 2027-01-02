@@ -1,6 +1,10 @@
 # Project status
 
-Updated 2027-01-01, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
+Updated 2027-01-02, Asia/Shanghai. Read this file with [AGENTS.md](AGENTS.md). Update it when verified facts or decisions change. Cite dated records for results and keep historical measurements separate from current availability.
+
+## Evidence guide · 2027-01-02
+
+The [r15–r19 retrospective](research/records/20270102-course-04-findings.md) connects the paired annotation checks to the two withheld selections and the final v04 baseline. It preserves the original decisions and separates the 1,000 training rows from their 331 evidence units. The latest documented handoff and pending training checks follow.
 
 ## Current action · 2027-01-01 · Phase 4 · Course-04 r19
 

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="326" viewBox="0 0 940 326" role="img" aria-labelledby="title desc">
+  <title id="title">Correct responses on 38 paired cases</title>
+  <desc id="desc">The 8B lead shrank from 15 to 7 answers after a single outer Markdown fence was removed. Both scores use the same saved responses.</desc>
+  <rect width="940" height="326" rx="12" fill="#f5f8fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#162e42">
+    <text x="30" y="39" font-size="23" font-weight="bold">Correct responses on 38 paired cases</text>
+    <text x="30" y="66" font-size="15" fill="#42596a">40 real cases per model. Two cases lacked an agreed reference.</text>
+    <text x="841" y="66" font-size="14" font-weight="bold" text-anchor="middle">8B lead</text>
+    <text x="30" y="126" font-size="16" font-weight="bold">Registered parser</text>
+    <text x="30" y="150" font-size="14" fill="#42596a">Primary result</text>
+    <text x="246" y="122" font-size="16" font-weight="bold" text-anchor="end">7B</text>
+    <rect x="261" y="106" width="456" height="22" rx="3" fill="#dce5ee"/>
+    <rect x="261" y="106" width="108" height="22" rx="3" fill="#336497"/>
+    <text x="738" y="122" font-size="17" font-weight="bold">9</text>
+    <text x="246" y="158" font-size="16" font-weight="bold" text-anchor="end">8B</text>
+    <rect x="261" y="142" width="456" height="22" rx="3" fill="#dce5ee"/>
+    <rect x="261" y="142" width="288" height="22" rx="3" fill="#087769"/>
+    <text x="738" y="158" font-size="17" font-weight="bold">24</text>
+    <text x="841" y="143" font-size="25" font-weight="bold" text-anchor="middle" fill="#087769">+15</text>
+    <path d="M30 186 H910" stroke="#c9d4e0"/>
+    <text x="30" y="229" font-size="16" font-weight="bold">Fence removed</text>
+    <text x="30" y="253" font-size="14" fill="#42596a">Post hoc sensitivity</text>
+    <text x="246" y="225" font-size="16" font-weight="bold" text-anchor="end">7B</text>
+    <rect x="261" y="209" width="456" height="22" rx="3" fill="#dce5ee"/>
+    <rect x="261" y="209" width="216" height="22" rx="3" fill="#336497"/>
+    <text x="738" y="225" font-size="17" font-weight="bold">18</text>
+    <text x="246" y="261" font-size="16" font-weight="bold" text-anchor="end">8B</text>
+    <rect x="261" y="245" width="456" height="22" rx="3" fill="#dce5ee"/>
+    <rect x="261" y="245" width="300" height="22" rx="3" fill="#087769"/>
+    <text x="738" y="261" font-size="17" font-weight="bold">25</text>
+    <text x="841" y="246" font-size="25" font-weight="bold" text-anchor="middle" fill="#087769">+7</text>
+    <text x="30" y="303" font-size="14" fill="#42596a">Same saved outputs in both comparisons. Each full bar represents all 38 scorable cases.</text>
+  </g>
+</svg>

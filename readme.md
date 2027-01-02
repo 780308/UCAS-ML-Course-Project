@@ -1,6 +1,8 @@
 # UCAS Machine Learning Course Project
 
-> **Research branch** · [Results and reproduction guide](research/README.md) · [Venice 02 report](research/records/20261212-venice-02.md) · [Window comparison](research/records/20261212-venice-02-timeline.svg) · [Venice 01 report](research/records/20261212-venice-01.md)
+> **Course 04** · [How we selected 1,000 questions](research/records/20270102-course-04-findings.md) · [7B and 8B comparison](research/records/20270101-course-04-r18-01/model-report.md) · [Baseline audit](research/records/20270101-course-04-r19-01/production.md)
+>
+> [Results and reproduction guide](research/README.md) · [Venice 02 report](research/records/20261212-venice-02.md) · [Window comparison](research/records/20261212-venice-02-timeline.svg) · [Venice 01 report](research/records/20261212-venice-01.md)
 
 国科大机器学习课程大作业 · 视频空间理解与多模态模型微调
 

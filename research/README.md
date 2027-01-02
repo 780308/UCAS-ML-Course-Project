@@ -1,5 +1,7 @@
 # Evidence-based construction of spatial QA training data
 
+[**Results in context**](records/20270102-course-04-findings.md) · Why we kept the 7B annotator, what changed the motion labels and how two failed audits shaped the 1,000-question baseline.
+
 [Course 04 r19](records/20270101-course-04-r19-01/REPORT.md) · [r18 results](records/20270101-course-04-r18-01/REPORT.md) · [Earlier public snapshots](records/COURSE_HISTORY.md) · [r15 method handoff](records/20261231-course-04-r15-01/next.md)
 
 [Course 04 r16 and r17](records/20261231-course-04-r16-02/REPORT.md) · [Registered comparison](records/20261231-course-04-r16-02/protocol.md) · [Reproduction](records/20261231-course-04-r16-02/REPLAY.md) · [Aggregate checker](src/course_r17_arithmetic.py)
